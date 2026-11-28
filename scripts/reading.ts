@@ -6,7 +6,7 @@ type MakeBlock = (
 ) => object;
 
 export const advanceActor = 'AdvanceCue';
-export const advanceArt = '<path d="M2 4h16l-8 10z" fill="#273963"/>';
+export const advanceArt = '<path d="M3 5h24L15 22z" fill="#172344" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>';
 const readAdvance = {VARIABLE: ['次へ進む', 'lessonReadAdvance']};
 const clearMessage = 'reading:clear';
 const clearId = 'lesson_read_clear';
@@ -26,17 +26,26 @@ export function createReadingPacing(block: MakeBlock) {
     ];
   }
 
-  function install(name: string, blocks: Blocks) {
-    const isStage = name === 'Stage';
-    if (isStage || name === 'Pura' || name === 'Moko' || name === advanceActor) {
+  function installClickHandlers(targets: {isStage: boolean; blocks: Blocks}[]) {
+    // Scratch sends a stage click to the topmost sprite under the pointer, or to the stage.
+    for (const {isStage, blocks} of targets) {
       blocks.readerClick = {
         ...block(isStage ? 'event_whenstageclicked' : 'event_whenthisspriteclicked',
-          'readerAdvance', null, {}, {}, true),
+          'readerIfWaiting', null, {}, {}, true),
         x: 650, y: 45,
       };
-      blocks.readerAdvance = block('data_setvariableto', null, 'readerClick', {VALUE: numberInput(1)}, readAdvance);
+      blocks.readerIfWaiting = block('control_if', null, 'readerClick',
+        {CONDITION: [2, 'readerWaiting'], SUBSTACK: [2, 'readerAdvance']});
+      blocks.readerWaiting = block('operator_equals', null, 'readerIfWaiting',
+        {OPERAND1: [3, 'readerWaitingValue', [4, '0']], OPERAND2: numberInput(0)});
+      blocks.readerWaitingValue = block('data_variable', null, 'readerWaiting', {}, readAdvance);
+      blocks.readerAdvance = block('data_setvariableto', null, 'readerIfWaiting',
+        {VALUE: numberInput(1)}, readAdvance);
     }
+  }
 
+  function install(name: string, blocks: Blocks) {
+    const isStage = name === 'Stage';
     if (isStage || name === 'Pura' || name === 'Moko') {
       blocks.readerClear = {
         ...block('event_whenbroadcastreceived', 'readerClearDone', null, {},
@@ -76,12 +85,18 @@ export function createReadingPacing(block: MakeBlock) {
     blocks.blink = block('control_forever', null, 'blinkStart', {SUBSTACK: [2, 'lit']});
     blocks.lit = block('looks_seteffectto', 'visiblePause', 'blink', {VALUE: numberInput(0)}, ghost);
     blocks.visiblePause = block('control_wait', 'dim', 'lit', {DURATION: numberInput(0.55)});
-    blocks.dim = block('looks_seteffectto', 'dimPause', 'visiblePause', {VALUE: numberInput(80)}, ghost);
+    blocks.dim = block('looks_seteffectto', 'dimPause', 'visiblePause', {VALUE: numberInput(100)}, ghost);
     blocks.dimPause = block('control_wait', null, 'dim', {DURATION: numberInput(0.55)});
   }
 
   function installStage(stage: {blocks: Blocks; variables: Blocks; broadcasts: Blocks}) {
-    stage.variables.lessonReadAdvance = ['次へ進む', 0];
+    stage.variables.lessonReadAdvance = ['次へ進む', 1];
+    stage.blocks.readerReset = {
+      ...block('event_whenflagclicked', 'readerResetAdvance', null, {}, {}, true),
+      x: 650, y: 330,
+    };
+    stage.blocks.readerResetAdvance = block('data_setvariableto', null, 'readerReset',
+      {VALUE: numberInput(1)}, readAdvance);
     stage.broadcasts[clearId] = clearMessage;
     for (let index = 0; index < lines.length; index++) {
       stage.broadcasts['reading_' + index] = 'reading:' + index;
@@ -89,5 +104,5 @@ export function createReadingPacing(block: MakeBlock) {
     install('Stage', stage.blocks);
   }
 
-  return {wait, install, installStage};
+  return {wait, install, installStage, installClickHandlers};
 }
