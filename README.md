@@ -19,6 +19,6 @@ npm run prepare:app
 npm run build
 ```
 
-公式App 4.0.21のベースとbuilderを使います。台本から素材SVG、`story/pair-programming.k4.yml`、配布用SB3、生成記録を再生成します。GuideはEditorの組み込み機能を使います。
+公式App 4.0.39のベースとbuilderを使います。台本から素材SVG、`story/pair-programming.k4.yml`、配布用SB3、生成記録を再生成します。GuideはEditorの組み込み機能を使います。
 
 権利と素材の由来は [NOTICE.md](NOTICE.md)、公開Editorでの検証は [読み進め方の検証](verification/reader-pacing.json) にあります。
