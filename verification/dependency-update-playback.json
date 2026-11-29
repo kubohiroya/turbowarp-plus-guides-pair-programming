@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "headless": true,
+  "editorRevision": "bccf1c0fcac5707351ea7c7a1f4c01008de4a352",
+  "artifact": {
+    "filename": "pair-programming-4.0.sb3",
+    "bytes": 5230214,
+    "sha256": "7f0d17cb0c37dc8b9d2e767b062ee27bcb95988a143813b9a25a18eadd22fe26"
+  },
+  "guideOutcome": {
+    "result": "unavailable",
+    "reason": "missing-target",
+    "searchTarget": false
+  },
+  "projectSource": "Local SB3 supplied to the published Editor",
+  "checks": [
+    "rendered canvas pixels show at least two source-defined blink transitions (ghost 0/80) while both actors are hidden",
+    "upper-left background, avatar, and Space each advance a single read; holding the pointer down does not skip",
+    "existing Guide unavailable fallback reaches the quiz; compared separately with the base artifact",
+    "quiz and recap are readable without avatars; wrong answer retries and menu navigation still works",
+    "lower-right click advances while the cue is dimmed; blank clicks do not choose a menu item"
+  ]
+}
