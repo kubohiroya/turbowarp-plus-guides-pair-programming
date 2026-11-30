@@ -1,0 +1,23 @@
+{
+  "headless": true,
+  "editorRevision": "dc09164e1633a7fe6bd8badafd9bfc91a707ce57",
+  "artifact": {
+    "filename": "pair-programming-4.0.sb3",
+    "bytes": 2516414,
+    "sha256": "e1395d1fe524cdf2248d14d0ceb2aee17a99b1fb4e9faeb0e4923927ffdd67e2"
+  },
+  "stageVisuals": 6,
+  "observedDialogueCostumes": [
+    "MokoThink",
+    "PuraIdle",
+    "PuraExplain",
+    "PuraThink",
+    "MokoIdle",
+    "MokoExplain"
+  ],
+  "checks": [
+    "diagram, read pacing, expression switches",
+    "guide pointed at the actual Project search input and completed on click",
+    "wrong-answer retry, both celebrations, return to menu"
+  ]
+}

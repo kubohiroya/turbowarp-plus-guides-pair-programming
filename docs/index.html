@@ -29,35 +29,48 @@
 
 <section class="unit" id="roles">
 <h2>1. 二人で一つの作業</h2>
+<figure><img src="images/lesson/roles.svg" width="480" height="360" loading="lazy" alt="Git の作品フォルダ・作業する作品を開く。上部のペア操作・二人の参加者を選ぶ。作業を開始・操作する人・確認する人。"><figcaption>同じ画面で始める</figcaption></figure>
+<figure><img src="images/pair-entry.png" width="765" height="372" loading="lazy" alt="アカウント・ペアプロ画面。アカウント、ペアプロ、タイムラインのタブの下にドライバーとナビゲーターの選択欄がある"><figcaption>公開 Editor のペアプロ画面。アカウントをそろえた後、二人の役割を選びます。</figcaption></figure>
 <p>操作する人を<strong>ドライバー</strong>、行き先と見落としを確かめる人を<strong>ナビゲーター</strong>と呼びます。ドライバーは次にすることを言葉にします。ナビゲーターは「どこを変えるとそれが起きる？」「どう確かめる？」と問いかけます。二人で判断し、途中で役割を交代します。</p>
 <p>たとえば「星を増やす」と決めたら、片方がスプライト「ペア練習」を開き、もう片方がGキーから始まるかたまりを目で追います。</p>
+<p>Git 管理された作品フォルダを開き、上部の「ペアプログラミング」を押します。右上のアバターからも「アカウント・ペアプロ」を開けます。各参加者が GitHub で認証し、コミットに使う名前とメールを確認してから二人の役割を選びます。この講座の練習は認証なしで進められます。</p>
 </section>
 
 <section class="unit" id="goal">
 <h2>2. 確かめられる目標</h2>
+<figure><img src="images/lesson/goal.svg" width="480" height="360" loading="lazy" alt="入力・G キーを 1 回。変更前・星が 5 個。今回の期待・星が 6 個。"><figcaption>約束を一つ決める</figcaption></figure>
 <p>「星をもっと出す」を「Gキーを一度押すと、星が6個出る」に置き換えます。変更前にGキーを押して今は5個出ると確かめ、何を変えたら終わりかを二人で言葉にします。音や見た目の案は別にメモすると、今の作業に集中できます。</p>
+<p>実作業では、最初に取り組む変更を一つだけ決めます。タイムラインでは担当した作業を振り返れます。休憩時間は担当時間に含まれず、ページを離れて休憩になったときは明示的に再開します。</p>
 </section>
 
 <section class="unit" id="talk-edit">
 <h2>3. 声に出しながら直す</h2>
+<figure><img src="images/lesson/talk-edit.svg" width="480" height="360" loading="lazy" alt="星を並べる・「ペア練習」の呼び出し。個数 [5] → [6]・最初の入力欄だけ変更。間隔 [60]・2 番目の入力欄を確認。"><figcaption>この数値を指さす</figcaption></figure>
 <p>ドライバーは「『星を並べる』の最初の値を5から6にするよ」と伝え、ナビゲーターは「二つ目の間隔は60のまま」と確認します。操作後にGを一度押し、星が出るたびに数えます。見た目が変わったら、二人で気づいたことを話します。</p>
+<p>ペア作業中は、上部のペアボタンの横に現在のドライバー名が出ます。表示された役割を確認したうえで、操作するブロックと数値を声に出すと、同じ場所を見ながら進められます。</p>
 </section>
 
 <section class="unit" id="switch">
 <h2>4. 作業の区切りで交代</h2>
+<figure><img src="images/lesson/switch.svg" width="480" height="360" loading="lazy" alt="変更・個数を 6 にした。確認・G で星が 6 個出た。次の一手・重なるときは間隔を見る。"><figcaption>交代の前に渡すこと</figcaption></figure>
 <p>試運転が終わったところで役割を交換します。先ほどのドライバーが、何を変えたか、どう確かめたか、次に調べたいことを伝えます。</p>
 <blockquote><p>個数を6にした。Gを一度押して6個出た。次は、星が重なる場合に間隔を調べたい。</p></blockquote>
 <p>途中で交代する場合も「どこまで分かったか」を共有します。時間で交代するなら、先に二人で合図を決めます。</p>
+<p>「役割を交代」では、変更を引き継ぐ、記録してから交代する、記録して既存ブランチへ切り替える、の三つから選べます。</p>
 </section>
 
 <section class="unit" id="disagree">
 <h2>5. 意見が違ったら試す</h2>
+<figure><img src="images/lesson/disagree.svg" width="480" height="360" loading="lazy" alt="基準・同じコードで G。案 A・開始位置だけ左へ。案 B・元に戻し、間隔だけ狭める。"><figcaption>同じ入力で比べる</figcaption></figure>
 <p>「最初の位置を左に寄せる」と「星の間隔を狭める」に意見が分かれたときは、各案で何が起こると予想するかを言います。同じ状態から片方ずつ試し、数、重なり、画面の端に収まるかを比べます。案を試すたびに元の値に戻すと、どの変更で違いが出たか分かります。</p>
+<p>別案を長く試すときは、作業ブランチを使えます。いまの変更を記録してから切り替え、戻るブランチを二人で確認します。</p>
 </section>
 
 <section class="unit" id="handoff">
 <h2>6. 終わりに確認と記録</h2>
+<figure><img src="images/lesson/handoff.svg" width="480" height="360" loading="lazy" alt="変更・個数を 5 → 6。検証・G で 6 個を確認。履歴・共同作業のコミットを確認。"><figcaption>次の人に残す記録</figcaption></figure>
 <p>最後に二人で作品を動かし、何を変え、どう確かめたかを短く残します。次にやりたいことは別の行に書きます。離れた場所で画面共有する場合は、見ている版とスプライト名をそろえ、操作する人を交代するたびに引き継ぎます。</p>
+<p>共同コミットの前に、対象の作業区間、担当者、代表者、コミット本文を確認します。「タイムライン」では役割交代と担当時間を見直し、JSON に書き出せます。書き出した内容に名前やメールが入るため、共有前に確認します。Web のアカウント接続には設定済みの接続先が必要です。Editor のペア機能は同じ PC で使います。</p>
 </section>
 
 <section id="play">
@@ -69,7 +82,7 @@
 <li>会話を先へ進めたいときは、ステージにフォーカスを戻してSpaceを押します。クイズには選択肢を押して答えます。</li>
 </ol>
 <figure><img src="images/menu.png" alt="二人で一つの作業から終わりに確認と記録までを選ぶ6単元の目次"><figcaption>プラとモコの紙芝居の目次。</figcaption></figure>
-<p>一人でも視聴できます。2単元ではステージの外側に表示されるGuideが、検索欄のクリックまたはコードの変更を待ちます。値が正しいかは自分でGキーを押して確かめます。</p>
+<p>一人でも視聴できます。新レイアウトで作品検索が表示されているときは、第1単元の Guide が検索欄を指します。第3単元ではコードの編集領域を示します。実際の値は、G キーを押して星を数えて確認します。</p>
 </section>
 
 <section id="practice">
@@ -89,7 +102,7 @@
 <h2>参考資料</h2>
 <p><a href="https://agilealliance.org/glossary/pair-programming/">Agile Allianceのペアプログラミング解説</a></p>
 </section>
-<footer><p>Hiroya Kubo · Kamishibai App 4.0.21</p></footer>
+<footer><p>Hiroya Kubo · Kamishibai App 4.0.39</p></footer>
 <p>文章を読む場面ではプラとモコが隠れます。▼が点滅したらステージをクリックすると先へ進みます。Spaceでも進めます。</p>
 </main>
 </body>
