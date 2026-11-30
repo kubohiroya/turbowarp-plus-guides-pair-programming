@@ -28,7 +28,7 @@ export function createReadingPacing(block: MakeBlock) {
 
   function install(name: string, blocks: Blocks) {
     const isStage = name === 'Stage';
-    if (isStage || name === 'Pura' || name === 'Moko' || name === advanceActor) {
+    if (isStage || name === 'Pura' || name === 'Moko' || name === 'PairEntry' || name === advanceActor) {
       blocks.readerClick = {
         ...block(isStage ? 'event_whenstageclicked' : 'event_whenthisspriteclicked',
           'readerAdvance', null, {}, {}, true),

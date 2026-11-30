@@ -23,21 +23,21 @@
   },
   "artifact": {
     "filename": "pair-programming-4.0.sb3",
-    "bytes": 5230214,
-    "sha256": "7f0d17cb0c37dc8b9d2e767b062ee27bcb95988a143813b9a25a18eadd22fe26"
+    "bytes": 2516414,
+    "sha256": "e1395d1fe524cdf2248d14d0ceb2aee17a99b1fb4e9faeb0e4923927ffdd67e2"
   },
   "units": [
     {
       "unit": "roles",
-      "dialogueSeconds": 74
+      "dialogueSeconds": 84
     },
     {
       "unit": "goal",
-      "dialogueSeconds": 73
+      "dialogueSeconds": 75
     },
     {
       "unit": "talk-edit",
-      "dialogueSeconds": 77
+      "dialogueSeconds": 79
     },
     {
       "unit": "switch",
@@ -45,11 +45,11 @@
     },
     {
       "unit": "disagree",
-      "dialogueSeconds": 74
+      "dialogueSeconds": 73
     },
     {
       "unit": "handoff",
-      "dialogueSeconds": 80
+      "dialogueSeconds": 83
     }
   ]
 }

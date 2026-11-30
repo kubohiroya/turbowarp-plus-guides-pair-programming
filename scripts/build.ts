@@ -7,6 +7,8 @@ import {strFromU8, strToU8, unzipSync, zipSync} from 'fflate';
 import YAML from 'yaml';
 import {readAppRelease, appBasePath} from './app-dependency.ts';
 import {units} from '../story/lesson.ts';
+import {stageFigure} from './visual.ts';
+import {actorPose, addExpressionCostumes, dialoguePose, reactionPose, registerCast, type DialogueLine} from './dialogue.ts';
 import {advanceActor, advanceArt, createReadingPacing} from './reading.ts';
 
 const pacing = createReadingPacing(block);
@@ -54,17 +56,18 @@ async function button(id:string, label:string, caption:string, color='#6366df') 
 }
 const show=(actor:string,x:number,y:number,scale=100,skin=actors[actor])=>({[`${actor}.show`]:{skin,x,y,scale}});
 const hide=(actor:string)=>({[`${actor}.hide`]:{}});
-const cast=()=>[show('Pura',-135,-110,9.5),show('Moko',135,-110,9.5)];
+const cast=()=>[actorPose('Pura','Idle'),actorPose('Moko','Idle')];
 const hideCast=()=>[hide('Pura'),hide('Moko')];
 const showAdvance=()=>show(advanceActor,220,-151);
 const readBoard=()=>[...hideCast(),showAdvance(),...pacing.wait('Stage'),hide(advanceActor)];
 const noButtons=()=>Object.keys(actors).filter(a=>a!=='Pura'&&a!=='Moko').map(hide);
-function say(lines: readonly (readonly string[])[], key:string) {
+function say(lines: readonly DialogueLine[], key:string) {
   let seconds=0,characters=0;
-  const actions = lines.flatMap(([speaker,line])=>{
+  const actions = lines.flatMap(turn=>{
+    const [speaker,line] = turn;
     const duration=Math.max(4.5,Math.round((Array.from(line).length/6.2+1.4)*10)/10);
     seconds+=duration;characters+=Array.from(line).length;
-    return pacing.wait(speaker==='P'?'Pura':'Moko',line);
+    return [...reactionPose(turn), dialoguePose(turn), ...pacing.wait(speaker==='P'?'Pura':'Moko',line)];
   });
   timings[key]={dialogueSeconds:Math.round(seconds),characters};
   return [showAdvance(),...actions,hide(advanceActor)];
@@ -79,8 +82,9 @@ function nativeChoices(scenes:Record<string,any[]>,prefix:string) {
 
 async function createStory() {
   await mkdir(path.join(storyRoot,'assets'),{recursive:true}); await mkdir(output,{recursive:true});
-  art.PuraIdle={kind:'costume',target:'Pura',file:'assets/pura.png'};
-  art.MokoIdle={kind:'costume',target:'Moko',file:'assets/moko.png'};
+  registerCast((id, target, file) => {art[id] = {kind:'costume',target,file,center:[164,149.875]};});
+  art.PairEntry = {kind:'costume', target:'PairEntry', file:'assets/pair-entry.png', center:[222,112.5]};
+  actors.PairEntry = 'PairEntry';
   for (let i=0;i<units.length;i++) await button(`Unit${i+1}`,`${i+1}　${units[i].title}`,units[i].subtitle);
   await button('AnswerA','A','考えて選ぼう');await button('AnswerB','B','考えて選ぼう','#168b77');
   await button('NextUnit','次の単元へ','おすすめの順番で進む');await button('Menu','単元メニューへ','好きなところから学び直す','#168b77');
@@ -93,7 +97,13 @@ async function createStory() {
       if(key==='stage')used.add(value as string);
       if(key.endsWith('.show'))used.add((value as any).skin);
     }
-    return {...common,assets:Object.fromEntries(Object.entries(art).filter(([id])=>used.has(id))),cover:{backdrop},scenes};
+    const assets = Object.fromEntries(Object.entries(art).filter(([id]) => used.has(id))
+      .map(([id, {center: _center, ...asset}]) => {
+        const {kind, target} = asset;
+        // Actor costumes are already in the SB3 with their aligned rotation centers.
+        return [id, target === 'Pura' || target === 'Moko' || target === 'PairEntry' ? {kind, target, name:id} : asset];
+      }));
+    return {...common,assets,cover:{backdrop},scenes};
   };
   const courseUnits=course.units;
   const menuId=`${course.id}Menu`;
@@ -107,13 +117,26 @@ async function createStory() {
   fs.menu=[{stage:menuId},...noButtons(),hide('Pura'),hide('Moko'),...courseUnits.map((u,i)=>show(`Unit${i+1}`,i%2===0?-112:112,55-Math.floor(i/2)*67,100,menuSkins[i])),{touchInputToChangeScene:Object.fromEntries(courseUnits.map((u,i)=>[`Unit${i+1}`,`${u.id}_intro`]))},{goto:'menu'}];
   for(let i=0;i<courseUnits.length;i++) {
     const u=courseUnits[i];const key=`${course.id}_${u.id}`;
+    const figure = `Figure_${key}`;
+    const figureArt = stageFigure(u.id, u.title, text);
+    const pairEntry = u.id === 'roles';
+    const pairEntryArt = '<rect width="480" height="360" fill="#edf3fb"/><rect width="480" height="79" fill="#28365d"/>' +
+      text(u.title,19,29,12,'#dbe4ff',600) + text('ペア作業を始める場所',19,59,23,'white',700) +
+      text('上段のペアプログラミングを押すとこの画面が開く。',22,98,12) +
+      text('アカウントを追加し、ペアプロで二つの役割を選ぶ。',22,326,12) +
+      text('▼点滅中はステージをクリック／Space',19,348,12,'#53617e',500);
+    await svg(figure, pairEntry ? pairEntryArt : figureArt);
+    const publicFigure = figureArt.replace(text('▼点滅中はステージをクリック／Space',19,348,12,'#53617e',500), '');
+    await mkdir(path.join(root,'docs/images/lesson'), {recursive:true});
+    await writeFile(path.join(root,'docs/images/lesson',u.id+'.svg'),
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360"><g font-family="system-ui,sans-serif">'+publicFigure+'</g></svg>\n');
     const b=`Board_${key}`;await board(b,`${i+1} / ${u.title}`,u.board,course.title);
-    fs[`${u.id}_intro`]=[{stage:b},...noButtons(),...readBoard(),...cast(),...say(u.lines,key),...('guide'in u?[guide(key,u.guide)]:[]),{goto:`${u.id}_quiz`}];
+    fs[`${u.id}_intro`]=[{stage:figure},...noButtons(),...(pairEntry?[show('PairEntry',0,-28,94)]:[]),...readBoard(),hide('PairEntry'),{stage:b},...cast(),...say(u.lines,key),...('guide'in u?[guide(key,u.guide)]:[]),{goto:`${u.id}_quiz`}];
     const q=`Quiz_${key}`;await board(q,'ちょっと考えよう',[u.quiz.question,`A　${u.quiz.choices[0]}`,`B　${u.quiz.choices[1]}`],course.title);
     fs[`${u.id}_quiz`]=[{stage:q},...noButtons(),...hideCast(),show('AnswerA',-112,-57),show('AnswerB',112,-57),{touchInputToChangeScene:{AnswerA:`${u.id}_${u.quiz.correct===0?'yes':'retry'}`,AnswerB:`${u.id}_${u.quiz.correct===1?'yes':'retry'}`}},{goto:`${u.id}_quiz`}];
-    fs[`${u.id}_retry`]=[{stage:q},...noButtons(),...hideCast(),show('Pura',-135,-110,9.5),...say([['P',u.quiz.retry]],`${key}_retry`),{goto:`${u.id}_quiz`}];
+    fs[`${u.id}_retry`]=[{stage:q},...noButtons(),...hideCast(),...say([['P',u.quiz.retry,'Think']],`${key}_retry`),{goto:`${u.id}_quiz`}];
     const r=`Recap_${key}`;await board(r,'この単元の持ち帰り',u.takeaway,course.title);
-    fs[`${u.id}_yes`]=[{stage:r},...noButtons(),...readBoard(),show('Pura',-135,-110,9.5),...say([['P',u.quiz.why]],`${key}_yes`),...hideCast(),show('Menu',112,-57),...(i<5?[show('NextUnit',-112,-57)]:[]),{touchInputToChangeScene:{Menu:'menu',...(i<5?{NextUnit:`${courseUnits[i+1].id}_intro`}:{})}},{goto:'menu'}];
+    fs[`${u.id}_yes`]=[{stage:r},...noButtons(),...readBoard(),actorPose('Moko','Celebrate'),...say([['P',u.quiz.why,'Celebrate']],`${key}_yes`),...hideCast(),show('Menu',112,-57),...(i<5?[show('NextUnit',-112,-57)]:[]),{touchInputToChangeScene:{Menu:'menu',...(i<5?{NextUnit:`${courseUnits[i+1].id}_intro`}:{})}},{goto:'menu'}];
   }
   nativeChoices(fs,course.id);
   await writeFile(path.join(storyRoot,`${course.id}.k4.yml`),YAML.stringify(documentFor(fs,menuId),{lineWidth:0,aliasDuplicateObjects:false}));
@@ -160,7 +183,7 @@ async function actorBase(base:Uint8Array) {
     const assetId=hash(data,'md5'),md5ext=`${assetId}.${png?'png':'svg'}`;files[md5ext]=data;
     const blocks:Record<string,any>={};let y=40;
     pacing.install(name,blocks);
-    if(name!==advanceActor&&name!=='Pura'&&name!=='Moko'){
+    if(name!==advanceActor&&name!=='Pura'&&name!=='Moko'&&name!=='PairEntry'){
       blocks.clicked=block('event_whenthisspriteclicked','choose',null,{}, {},true);
       blocks.choose=block('data_setvariableto',null,'clicked',{VALUE:literal(name)},{VARIABLE:['教材の選択','lessonChoice']});
     }
@@ -172,6 +195,13 @@ async function actorBase(base:Uint8Array) {
     const costumes = [{name:asset,assetId,md5ext,dataFormat:png?'png':'svg',
       rotationCenterX:name===advanceActor?10:art[asset].center?.[0]??(png?656:105),rotationCenterY:name===advanceActor?9:art[asset].center?.[1]??(png?599.5:31),
       ...(png?{bitmapResolution:art[asset].center?1:2}:{})}];
+    costumes.push(...await addExpressionCostumes(name, async (costume, [rotationCenterX, rotationCenterY], bitmapResolution) => {
+      const bytes = await readFile(path.join(storyRoot, art[costume].file));
+      const assetId = hash(bytes, 'md5');
+      const md5ext = assetId + '.png';
+      files[md5ext] = bytes;
+      return {name:costume, assetId, md5ext, dataFormat:'png', rotationCenterX, rotationCenterY, bitmapResolution};
+    }));
     project.targets.push({isStage:false,name,variables:{},lists:{},broadcasts:{},blocks,comments:{},currentCostume:0,
       costumes,
       sounds:[],volume:100,layerOrder:layer++,visible:false,x:0,y:0,size:png?18:100,direction:90,draggable:false,rotationStyle:'don\'t rotate'});

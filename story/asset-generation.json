@@ -16,5 +16,46 @@
       "prompt": "Create an original second mascot to match the visual style of the provided blue-violet robot. A soft mint-green rounded cloud/bean creature with an orange neckerchief, expressive eyes, a cheeky curious smile. One hand scratches its head and the other open palm faces left, as a lovable comic partner in a Japanese educational dialogue. A clearly different silhouette from the robot. Polished two-dimensional cel-shaded illustration, bold clean outlines, full body with generous padding, readable at small sprite sizes, transparent background. No text, speech bubble, watermark, scenery, or recognizable existing character.",
       "reference": "assets/pura.png (style only)"
     }
-  ]
+  ],
+  "expressions": {
+    "date": "2026-12-01",
+    "tool": "OpenAI built-in image_gen.imagegen",
+    "reference": "assets/pura.png, assets/moko.png",
+    "prompt": "Change only the eyebrows, eyes, and mouth. Preserve the character’s identity, pose, proportions, colours, framing, accessories, outlines and true transparent background.",
+    "variants": {
+      "idle": "Relaxed eyebrows, attentive eyes, and a small closed curved smile.",
+      "explain": "Attentive, balanced eyebrows and a small open speaking mouth.",
+      "think": "Curious, one eyebrow lifted, eyes looking upward and an asymmetrical closed mouth.",
+      "surprise": "Delighted surprise, widened eyes, raised eyebrows and a round open mouth.",
+      "celebrate": "Joyful accomplishment, eyes closed into curved lines and a broad open smile."
+    },
+    "size": [
+      328,
+      300
+    ]
+  },
+  "editorCapture": {
+    "file": "assets/pair-entry.png",
+    "editorRevision": "dc09164e1633a7fe6bd8badafd9bfc91a707ce57",
+    "pairProgrammingVersion": "0.1.2",
+    "date": "2026-12-01",
+    "viewport": [
+      1440,
+      940
+    ],
+    "crop": [
+      267,
+      340,
+      444,
+      225
+    ],
+    "browser": "Chromium headless",
+    "locale": "ja-JP",
+    "pageFigureCrop": [
+      240,
+      284,
+      765,
+      372
+    ]
+  }
 }
