@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "id": "pair-programming-handoff",
+  "sprite": "assets/handoff.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "placement": {
+    "pura": {
+      "target": "code.workspace",
+      "side": "bottom"
+    },
+    "moko": {
+      "target": "code.workspace",
+      "side": "bottom"
+    }
+  },
+  "annotations": {
+    "want": {
+      "stamp": {
+        "src": "assets/moko-think.png",
+        "alt": "やりたいことを考えるモコ"
+      }
+    },
+    "clarify": {},
+    "answer": {},
+    "capability": {},
+    "feature-0": {},
+    "feature-1": {},
+    "feature-2": {},
+    "feature-3": {},
+    "feature-4": {},
+    "feature-5": {},
+    "feature-6": {},
+    "feature-7": {},
+    "feature-8": {},
+    "how": {},
+    "prepare": {
+      "placement": {
+        "pura": {
+          "target": "sprite.list",
+          "side": "bottom"
+        },
+        "moko": {
+          "target": "sprite.list",
+          "side": "bottom"
+        }
+      },
+      "links": [
+        {
+          "label": "この単元の詳しい操作と確認事項",
+          "url": "../index.html#talk-handoff"
+        },
+        {
+          "label": "機能ガイド：ペア作業とアカウント",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+        },
+        {
+          "label": "機能ガイド：GitHubの接続と作者",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+        },
+        {
+          "label": "機能ガイド：作品フォルダ",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        }
+      ]
+    },
+    "practice-0": {},
+    "practice-1": {
+      "placement": {
+        "pura": {
+          "target": "editor.pair",
+          "side": "bottom"
+        },
+        "moko": {
+          "target": "editor.pair",
+          "side": "bottom"
+        }
+      }
+    },
+    "practice-2": {
+      "placement": {
+        "pura": {
+          "target": "editor.account",
+          "side": "bottom"
+        },
+        "moko": {
+          "target": "editor.account",
+          "side": "bottom"
+        }
+      }
+    },
+    "practice-3": {},
+    "question": {},
+    "explanation": {},
+    "caution-0": {},
+    "caution-1": {},
+    "caution-2": {},
+    "takeaway": {
+      "stamp": {
+        "src": "assets/moko-celebrate.png",
+        "alt": "確認するポイントを整理したモコ"
+      },
+      "links": [
+        {
+          "label": "この単元の詳しい操作と確認事項",
+          "url": "../index.html#talk-handoff"
+        },
+        {
+          "label": "機能ガイド：ペア作業とアカウント",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+        },
+        {
+          "label": "機能ガイド：GitHubの接続と作者",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+        },
+        {
+          "label": "機能ガイド：作品フォルダ",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        }
+      ]
+    }
+  },
+  "operationWaits": {}
+}

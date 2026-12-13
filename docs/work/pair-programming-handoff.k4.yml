@@ -1,0 +1,163 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+# ▼が点滅したらステージをクリック／Space。実操作の待機は操作そのもので完了します。
+
+kamishibai: "4.0"
+variables:
+  title: ペアプログラミング：終わりに確認と記録
+  summary: 作業結果・参加者・未完了の確認を整理し、必要な範囲で履歴を共有できます。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    # 1 動機
+    - stage: motivationBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Moko.say:
+        stableId: want
+        text: ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。
+        waitFor: advance
+    - Pura.say:
+        stableId: clarify
+        text: 変更した内容と確認した結果、誰が参加したかを分けて渡したいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: answer
+        text: そう。送信する人の確認や、接続を終える手順も忘れたくない。
+        waitFor: advance
+    - goto: feature
+  feature:
+    # 2 機能
+    - stage: featureBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: capability
+        text: 作業結果・参加者・未完了の確認を整理し、必要な範囲で履歴を共有できます。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-0
+        text: 完成！ 結果は「モコがすごい」で記録しておくね。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-1
+        text: 次に読む人が再現できるようにしよう。「星の個数を5から6へ変えた。Gを1回押して6個を確認」なら分かるよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-2
+        text: まだ話したいことがあった。音は次回。それも別にメモする。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-3
+        text: 共同コミットの確認画面で、作業区間、二つの役割、代表者、実際に記録される名前と本文を見よう。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-4
+        text: 画面共有でもできる？ こっちは文字が小さくて、個数の欄が分からないんだけど。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-5
+        text: 画面共有でも話し合える。Editor のペア機能は同じ PC を使う仕組みで、画面共有から相手の操作はできないよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-6
+        text: 交代するときは相手が同じ版を開いたか確認するね。二つのコピーを同時に勝手に直さない。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-7
+        text: タイムラインには交代と担当時間が残るよ。JSON を渡す前に名前とメールを確認。送信するなら代表者と送信先も確かめよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-8
+        text: 前の版と比べられるし、次のペアにも続きが渡せる。星も仕事も、並びが見えたね！
+        waitFor: advance
+    - Moko.say:
+        stableId: how
+        text: 「終わりに確認と記録」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: practice
+  practice:
+    # 3 使い方
+    - stage: practiceBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-0
+        text: この単元の個数6を実行し、結果と未確認の条件を書こう。差分を読み、今回記録する範囲を選ぶ。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-1
+        text: ペアの作業時間と役割履歴を確認し、コミットに使う代表者・名前・メールを読み合わせるね。途中で記録した区間と、未記録の区間を区別する。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-2
+        text: 共有先へ送る場合は、代表者の接続とpush許可、リポジトリと枝を送信前に確認しよう。開始済みの送信は途中でアカウントを切り替えても送信者が変わるとは限らない。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-3
+        text: 終了時は作業を一時停止し、必要なら個別または全員の接続を解除するね。送信中に解除した場合は、相手側ですでに受理されたか結果を確認する。引き継ぎには変更・確認・次の作業を残す。
+        waitFor: advance
+    - goto: more
+  more:
+    # 4 補足
+    - stage: moreBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: question
+        text: |-
+          あとで再現しやすい完了メモは？
+          A：Gを一度押して星が6個出た
+          B：だいたい直った気がする
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: explanation
+        text: A。確認した操作と結果を残せば、引き継ぐ人も動作を確かめられる。残った作業は別に書こう。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-0
+        text: 作業履歴のJSONには名前やメールが含まれる。資格情報が含まれないことと、誰にでも共有してよいことは別だよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: caution-1
+        text: 履歴は作業場所ごとに保存される。古い記録をログイン名だけで同一人物と決めつけず、本人情報を確認する。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-2
+        text: 接続解除は作品・履歴・過去のコミットを消さない。Editorでの解除と、プロキシの接続停止やGitHub側の認可取り消しは別に確認する。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          最後に二人で試運転する
+          確認した操作と結果を残す
+          保存先と次の担当をそろえる
+        waitFor: advance
+assets:
+  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+  motivationBoard: { kind: backdrop, name: motivation }
+  featureBoard: { kind: backdrop, name: feature }
+  practiceBoard: { kind: backdrop, name: practice }
+  moreBoard: { kind: backdrop, name: more }
+actors: { Pura: PuraExplain, Moko: MokoThink }
+cover: { backdrop: motivationBoard }
+controls:
+  keymaps:
+    production:
+      Space: null
+      ArrowLeft: null
+      ArrowRight: null
+      ArrowUp: null
+      ArrowDown: null
