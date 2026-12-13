@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "id": "pair-programming-goal",
+  "title": "ペアプログラミング：確かめられる目標",
+  "summary": "二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。",
+  "sprite": "assets/goal.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "まず一つの操作について、前と後の違いを数字で合意したいのかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "うん。Gを一回動かすと星が5個から6個になることに絞りたい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "ぼくの目標は、星をきれいにして、音もつけて、ゲームをだいたい百倍楽しくすること！",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "やりたいことが増えたね。今回は「Gキーを1回押すと、出てくる星が5個から6個になる」に絞ろう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "六つ目の星に光る音は？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "次の候補に書いておこう。目標を小さくすると、いま何を変えたかと、何が原因かを説明しやすい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-4",
+          "actor": "moko",
+          "text": "じゃあ最初にGキーを1回。出てきた星を数えてみる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-5",
+          "actor": "pura",
+          "text": "うん。変更前に数えれば、いまの動きと期待との差を二人で共有できる。練習データの初期値は5だよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-6",
+          "actor": "moko",
+          "text": "直ったかどうかは「おおむね増えた」で判定！",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-7",
+          "actor": "pura",
+          "text": "6個になったか、間隔や消える動きは期待通りかを言葉で確かめよう。これを今回の作業区間の目標にする。休憩の時間は担当時間に入らないよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-8",
+          "actor": "moko",
+          "text": "一回でできる目標と、あとで試すアイデアを分けるんだね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「確かめられる目標」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-goal"
+            },
+            {
+              "label": "機能ガイド：ペア作業とアカウント",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+            },
+            {
+              "label": "機能ガイド：GitHubの接続と作者",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+            },
+            {
+              "label": "機能ガイド：作品フォルダ",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "今回の目標を「Gのかたまりを一回実行すると、表示した数が6になる」と二人で読もう。間隔と消える時間は今回の変更に含めない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "変更前のGをクリックし、表示した数5・間隔60をナビゲーターが読み上げるね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "ドライバーが呼び出しの5を6へ変更しよう。ナビゲーターは定義の中身や間隔まで変えていないか見る。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "同じGのかたまりを実行し、表示した数6と見た目を二人で確認するね。合意した条件と実際の結果を分けて残す。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "二人で確認しやすい目標は？\nA：Gを1回押すと星が6個出る\nB：ゲームをいい感じに直す\n自分の答えを考えてから「次」で説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "A。Gを1回押して、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "キー操作を試すときは実行画面にフォーカスを移す。作品に別のG処理がある場合は、コードのかたまりをクリックして対象を限定する。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "「もっとよくする」のような目標だけでは終わりを判断しにくい。入力・対象・期待する結果をそろえる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "操作した場所と結果を自分で確かめるね。\n変更前の動きを一緒に見る\n操作と期待する結果を言葉にする\n今回扱う変更を一つに絞る",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-goal"
+            },
+            {
+              "label": "機能ガイド：ペア作業とアカウント",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+            },
+            {
+              "label": "機能ガイド：GitHubの接続と作者",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+            },
+            {
+              "label": "機能ガイド：作品フォルダ",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "id": "pair-programming-handoff",
+  "title": "ペアプログラミング：終わりに確認と記録",
+  "summary": "作業結果・参加者・未完了の確認を整理し、必要な範囲で履歴を共有できます。",
+  "sprite": "assets/handoff.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "変更した内容と確認した結果、誰が参加したかを分けて渡したいのかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "そう。送信する人の確認や、接続を終える手順も忘れたくない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "作業結果・参加者・未完了の確認を整理し、必要な範囲で履歴を共有できます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "完成！ 結果は「モコがすごい」で記録しておくね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "次に読む人が再現できるようにしよう。「星の個数を5から6へ変えた。Gを1回押して6個を確認」なら分かるよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "まだ話したいことがあった。音は次回。それも別にメモする。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "共同コミットの確認画面で、作業区間、二つの役割、代表者、実際に記録される名前と本文を見よう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-4",
+          "actor": "moko",
+          "text": "画面共有でもできる？ こっちは文字が小さくて、個数の欄が分からないんだけど。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-5",
+          "actor": "pura",
+          "text": "画面共有でも話し合える。Editor のペア機能は同じ PC を使う仕組みで、画面共有から相手の操作はできないよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-6",
+          "actor": "moko",
+          "text": "交代するときは相手が同じ版を開いたか確認するね。二つのコピーを同時に勝手に直さない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-7",
+          "actor": "pura",
+          "text": "タイムラインには交代と担当時間が残るよ。JSON を渡す前に名前とメールを確認。送信するなら代表者と送信先も確かめよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-8",
+          "actor": "moko",
+          "text": "前の版と比べられるし、次のペアにも続きが渡せる。星も仕事も、並びが見えたね！",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「終わりに確認と記録」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-handoff"
+            },
+            {
+              "label": "機能ガイド：ペア作業とアカウント",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+            },
+            {
+              "label": "機能ガイド：GitHubの接続と作者",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+            },
+            {
+              "label": "機能ガイド：作品フォルダ",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "この単元の個数6を実行し、結果と未確認の条件を書こう。差分を読み、今回記録する範囲を選ぶ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "ペアの作業時間と役割履歴を確認し、コミットに使う代表者・名前・メールを読み合わせるね。途中で記録した区間と、未記録の区間を区別する。",
+          "placement": {
+            "pura": {
+              "target": "editor.pair",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "editor.pair",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "共有先へ送る場合は、代表者の接続とpush許可、リポジトリと枝を送信前に確認しよう。開始済みの送信は途中でアカウントを切り替えても送信者が変わるとは限らない。",
+          "placement": {
+            "pura": {
+              "target": "editor.account",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "editor.account",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "終了時は作業を一時停止し、必要なら個別または全員の接続を解除するね。送信中に解除した場合は、相手側ですでに受理されたか結果を確認する。引き継ぎには変更・確認・次の作業を残す。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "あとで再現しやすい完了メモは？\nA：Gを一度押して星が6個出た\nB：だいたい直った気がする\n自分の答えを考えてから「次」で説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "A。確認した操作と結果を残せば、引き継ぐ人も動作を確かめられる。残った作業は別に書こう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "作業履歴のJSONには名前やメールが含まれる。資格情報が含まれないことと、誰にでも共有してよいことは別だよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "履歴は作業場所ごとに保存される。古い記録をログイン名だけで同一人物と決めつけず、本人情報を確認する。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-2",
+          "actor": "pura",
+          "text": "接続解除は作品・履歴・過去のコミットを消さない。Editorでの解除と、プロキシの接続停止やGitHub側の認可取り消しは別に確認する。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "操作した場所と結果を自分で確かめるね。\n最後に二人で試運転する\n確認した操作と結果を残す\n保存先と次の担当をそろえる",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-handoff"
+            },
+            {
+              "label": "機能ガイド：ペア作業とアカウント",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+            },
+            {
+              "label": "機能ガイド：GitHubの接続と作者",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+            },
+            {
+              "label": "機能ガイド：作品フォルダ",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-13",
+  "issue": "https://github.com/kubohiroya/turbowarp-plus-guides-intro/issues/5#issuecomment-7661821655",
+  "course": "pair-programming",
+  "base": "c2a39146bdd0658e537ccb323e93ab22fbf19a8f",
+  "branch": "feat/guide/structured-lessons",
+  "guideBase": "a8f7142424fd8d1ed70645f6a53278f482a22551",
+  "guideHostSHA256": "713bfb8ab245c76c92db31f6bdf3c58c196e60adea2053462b20d0449e8947c1",
+  "editorBase": "32cd7e555616198e3995e9c2055a1e13848a876d",
+  "scratchGui": "ee8b44bfc8a40aa9afd62e459c6801216d7d01eb",
+  "scratchVm": "bf7040f667a15bd93b0149085311bd1655a9af1a",
+  "static": {
+    "course": "pair-programming",
+    "lessons": 6,
+    "sections": 24,
+    "steps": 147,
+    "references": 48,
+    "blocks": 168,
+    "status": "passed"
+  },
+  "nativeUnits": [
+    {
+      "id": "pair-programming-roles",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0
+      }
+    },
+    {
+      "id": "pair-programming-goal",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0
+      }
+    },
+    {
+      "id": "pair-programming-talk-edit",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0
+      }
+    },
+    {
+      "id": "pair-programming-switch",
+      "status": "passed",
+      "observed": {
+        "表示した数": 6,
+        "最後の個数": 6,
+        "最後の間隔": 60,
+        "クローンか": 0
+      }
+    },
+    {
+      "id": "pair-programming-disagree",
+      "status": "passed",
+      "observed": {
+        "表示した数": 6,
+        "最後の個数": 6,
+        "最後の間隔": 60,
+        "クローンか": 0
+      }
+    },
+    {
+      "id": "pair-programming-handoff",
+      "status": "passed",
+      "observed": {
+        "表示した数": 6,
+        "最後の個数": 6,
+        "最後の間隔": 60,
+        "クローンか": 0
+      }
+    }
+  ],
+  "generatedManifestSHA256": "d8272790f371c7da37eb11ac445a138abcad6a9d219569dfa607776ac3fb11c9",
+  "scope": "共通画面、実VMへの追加・選択、実ピクセル、使い方セクションの案内先、練習コードの値、停止と再オン、既存作品の保持をヘッドレスで確認。GitHub認証・push・別の人によるプレイテストなど外部操作の完了は主張しない。",
+  "publication": "未実施"
+}

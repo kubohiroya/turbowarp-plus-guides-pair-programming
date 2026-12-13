@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pair-programming-roles",
+    "fixture": "assets/roles.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "pair-programming-goal",
+    "fixture": "assets/goal.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "pair-programming-talk-edit",
+    "fixture": "assets/talk-edit.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "pair-programming-switch",
+    "fixture": "assets/switch.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 6,
+      "最後の個数": 6,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "pair-programming-disagree",
+    "fixture": "assets/disagree.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 6,
+      "最後の個数": 6,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "pair-programming-handoff",
+    "fixture": "assets/handoff.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 6,
+      "最後の個数": 6,
+      "最後の間隔": 60
+    }
+  }
+]
