@@ -1,0 +1,163 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+# ▼が点滅したらステージをクリック／Space。実操作の待機は操作そのもので完了します。
+
+kamishibai: "4.0"
+variables:
+  title: ペアプログラミング：作業の区切りで交代
+  summary: 作業の区切りと未記録の変更を確認し、目的に合った交代方法を選べます。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    # 1 動機
+    - stage: motivationBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Moko.say:
+        stableId: want
+        text: 交代ボタンを押したら、途中の変更がなくなるのではと心配になった。
+        waitFor: advance
+    - Pura.say:
+        stableId: clarify
+        text: 変更を保つだけの交代と、記録してからの交代を選びたいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: answer
+        text: そう。次の人が作業状態を理解してから交代したい。
+        waitFor: advance
+    - goto: feature
+  feature:
+    # 2 機能
+    - stage: featureBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: capability
+        text: 作業の区切りと未記録の変更を確認し、目的に合った交代方法を選べます。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-0
+        text: そろそろ交代？ はい、どうぞ！ たぶん何か変えたので見てね。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-1
+        text: 受け取る前に、今の状態を三つだけ教えて。何を変えた？ 何を確認した？ 次は何をする？
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-2
+        text: 個数を6にした。Gで出現を数えた。次は、星が重なるなら間隔を見直す。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-3
+        text: 助かる。ではプラがドライバー、モコがナビゲーター。修正は試運転まで終わったから、ここで交代しやすいね。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-4
+        text: 今度はぼくが「間隔を触ると個数も変わりそう？」って確認する係。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-5
+        text: もし調査の途中なら、どこまで分かったかを伝える。「まだ再現できていない」も大事な情報だよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-6
+        text: 時間で交代してもいい？
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-7
+        text: 「役割を交代」には、そのまま続ける、記録してから交代する、記録して既存ブランチへ切り替える、の三つがあるよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-8
+        text: 渡すのはマウスだけじゃない。現在地も一緒に渡すんだ。
+        waitFor: advance
+    - Moko.say:
+        stableId: how
+        text: 「作業の区切りで交代」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: practice
+  practice:
+    # 3 使い方
+    - stage: practiceBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-0
+        text: この単元は個数6から始まるよ。Gのかたまりを実行して数と間隔60を確認し、残っている作業を二人で説明しよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-1
+        text: ペア画面で、変更を保持して交代するか、保存・記録して交代するかを選ぶね。別の既存ブランチへ移る方法を使う場合は、その枝名も確認する。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-2
+        text: 記録する方法では、差分・作者・対象を確認してから進めよう。操作が失敗した場合は役割が変わったか、保存やコミットがどこまで成功したかを結果から読む。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-3
+        text: 交代後のドライバー名と現在の枝を二人で確認するね。新しいドライバーが、個数6のコードと次の作業を説明できたら再開する。
+        waitFor: advance
+    - goto: more
+  more:
+    # 4 補足
+    - stage: moreBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: question
+        text: |-
+          役割を交代するとき、先に何を渡す？
+          A：変更・確認結果・次の一手
+          B：「たぶんできた」だけ
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: explanation
+        text: A。作業の状態を短く共有すると、操作を受け取った人が同じ目標を続けられる。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-0
+        text: 交代に失敗しても、その前に成功したコミットまで消えるとは限らない。結果を確認せず同じ記録を重ねない。
+        waitFor: advance
+    - Moko.say:
+        stableId: caution-1
+        text: 別タブへ移って自動一時停止した時間は、作業時間と分けられる。戻ったら画面の状態を確認し、明示的に再開する。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-2
+        text: 代表者や選択中のアカウントの変更は役割交代と別。過去のコミットの作者を書き換える操作ではない。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          作業の切れ目で交代する
+          変更と確認結果を言葉にする
+          次に調べることをそろえる
+        waitFor: advance
+assets:
+  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+  motivationBoard: { kind: backdrop, name: motivation }
+  featureBoard: { kind: backdrop, name: feature }
+  practiceBoard: { kind: backdrop, name: practice }
+  moreBoard: { kind: backdrop, name: more }
+actors: { Pura: PuraExplain, Moko: MokoThink }
+cover: { backdrop: motivationBoard }
+controls:
+  keymaps:
+    production:
+      Space: null
+      ArrowLeft: null
+      ArrowRight: null
+      ArrowUp: null
+      ArrowDown: null

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "pair-programming",
+  "title": "プラとモコのペアプログラミング講座",
+  "summary": "二人の役割・交代・記録と、アカウントや送信者の違いを実際の画面で確かめます。",
+  "legacyName": "pair-programming",
+  "extraSources": [],
+  "lessons": [
+    {
+      "id": "pair-programming-roles",
+      "unit": "roles",
+      "file": "roles.json",
+      "source": "lessons/pair-programming-roles.k4.yml",
+      "presentation": "lessons/pair-programming-roles.presentation.json"
+    },
+    {
+      "id": "pair-programming-goal",
+      "unit": "goal",
+      "file": "goal.json",
+      "source": "lessons/pair-programming-goal.k4.yml",
+      "presentation": "lessons/pair-programming-goal.presentation.json"
+    },
+    {
+      "id": "pair-programming-talk-edit",
+      "unit": "talk-edit",
+      "file": "talk-edit.json",
+      "source": "lessons/pair-programming-talk-edit.k4.yml",
+      "presentation": "lessons/pair-programming-talk-edit.presentation.json"
+    },
+    {
+      "id": "pair-programming-switch",
+      "unit": "switch",
+      "file": "switch.json",
+      "source": "lessons/pair-programming-switch.k4.yml",
+      "presentation": "lessons/pair-programming-switch.presentation.json"
+    },
+    {
+      "id": "pair-programming-disagree",
+      "unit": "disagree",
+      "file": "disagree.json",
+      "source": "lessons/pair-programming-disagree.k4.yml",
+      "presentation": "lessons/pair-programming-disagree.presentation.json"
+    },
+    {
+      "id": "pair-programming-handoff",
+      "unit": "handoff",
+      "file": "handoff.json",
+      "source": "lessons/pair-programming-handoff.k4.yml",
+      "presentation": "lessons/pair-programming-handoff.presentation.json"
+    }
+  ]
+}

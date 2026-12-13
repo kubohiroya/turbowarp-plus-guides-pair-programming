@@ -1,0 +1,160 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+# ▼が点滅したらステージをクリック／Space。実操作の待機は操作そのもので完了します。
+
+kamishibai: "4.0"
+variables:
+  title: ペアプログラミング：声に出しながら直す
+  summary: 操作の前に意図を伝え、相手が差分と実行結果を確認できるように進められます。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    # 1 動機
+    - stage: motivationBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Moko.say:
+        stableId: want
+        text: 黙って数値を変えたら、相手が何を直したか分からなくなった。
+        waitFor: advance
+    - Pura.say:
+        stableId: clarify
+        text: ドライバーが変更を宣言し、ナビゲーターが見る場所を共有したいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: answer
+        text: そう。「どの5を6にするか」から声に出して確認したい。
+        waitFor: advance
+    - goto: feature
+  feature:
+    # 2 機能
+    - stage: featureBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: capability
+        text: 操作の前に意図を伝え、相手が差分と実行結果を確認できるように進められます。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-0
+        text: ドライバーのモコです。星を増やすために、えーと、間隔を60から600にします！
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-1
+        text: 個数と間隔、どっちを変えると六つ出ると思う？ 呼び出しブロックの定義を見てみよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-2
+        text: 「星を並べる」の最初は個数。二つ目は間隔。口に出したら、何を変えるかはっきりしたよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-3
+        text: 上のペアボタンの横に、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-4
+        text: では個数を6に、間隔は60のまま。プラ、確認してね。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-5
+        text: 変えたらGキーを一度押す。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-6
+        text: 無言で全部直してから発表すると、なぜ変えたか忘れても相手は教えてくれないね。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-7
+        text: 一つ変えたときに一緒に見る方が早いこともある。今はブロックの数値を一つだけ変えてみよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-8
+        text: 講座用スプライトを開くよ。遊ぶ人はドライバー役、画面のプラはナビゲーター役！
+        waitFor: advance
+    - Moko.say:
+        stableId: how
+        text: 「声に出しながら直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: practice
+  practice:
+    # 3 使い方
+    - stage: practiceBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-0
+        text: ナビゲーターが「呼び出しの個数5を6へ、間隔60はそのまま」と対象と目的を説明しよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-1
+        text: ドライバーが講座用スプライトを選び、Gの呼び出しの最初の数値を指してから変更するね。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-2
+        text: ナビゲーターは変更した入力欄と定義の対応を読み、Gを一回実行して表示した数6を確認しよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-3
+        text: 結果が違ったら、どの値になったかを先に伝えるね。相手の操作を奪わず、初期状態と変更した場所を一緒に読み直す。
+        waitFor: advance
+    - broadcastMessageAndWait: 講座の操作を確かめる
+    - goto: more
+  more:
+    # 4 補足
+    - stage: moreBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: question
+        text: |-
+          個数を増やしたいとき、何を伝える？
+          A：何も言わず、二つの値を変える
+          B：個数を6、間隔はそのまま
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: explanation
+        text: B。何を変えるかと、何を保つかを声に出すと、相手が操作を確かめられる。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-0
+        text: 相手の思考を推測して評価するより、対象のブロック・入力・観測した値を具体的に伝える。
+        waitFor: advance
+    - Moko.say:
+        stableId: caution-1
+        text: この単元も初期値5から始まる。前の単元で直したコードが自動的に引き継がれるとは限らない。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          操作の意図を短く話す
+          わからないところは質問する
+          一つ変更したら一緒に試運転する
+        waitFor: advance
+assets:
+  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+  motivationBoard: { kind: backdrop, name: motivation }
+  featureBoard: { kind: backdrop, name: feature }
+  practiceBoard: { kind: backdrop, name: practice }
+  moreBoard: { kind: backdrop, name: more }
+actors: { Pura: PuraExplain, Moko: MokoThink }
+cover: { backdrop: motivationBoard }
+controls:
+  keymaps:
+    production:
+      Space: null
+      ArrowLeft: null
+      ArrowRight: null
+      ArrowUp: null
+      ArrowDown: null

@@ -1,49 +1,73 @@
 {
   "version": 1,
   "course": "pair-programming",
-  "title": "ペアプログラミング",
+  "title": "プラとモコのペアプログラミング講座",
   "lessons": [
     {
       "id": "pair-programming-roles",
       "unit": "roles",
+      "file": "roles.json",
+      "source": "lessons/pair-programming-roles.k4.yml",
+      "presentation": "lessons/pair-programming-roles.presentation.json",
       "title": "ペアプログラミング：二人で一つの作業",
       "summary": "ドライバー・ナビゲーター・代表者・接続中のアカウントを区別できます。",
-      "file": "roles.json"
+      "project": "../work/pair-programming-roles-4.0.sb3",
+      "script": "../work/pair-programming-roles.k4.yml"
     },
     {
       "id": "pair-programming-goal",
       "unit": "goal",
+      "file": "goal.json",
+      "source": "lessons/pair-programming-goal.k4.yml",
+      "presentation": "lessons/pair-programming-goal.presentation.json",
       "title": "ペアプログラミング：確かめられる目標",
       "summary": "二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。",
-      "file": "goal.json"
+      "project": "../work/pair-programming-goal-4.0.sb3",
+      "script": "../work/pair-programming-goal.k4.yml"
     },
     {
       "id": "pair-programming-talk-edit",
       "unit": "talk-edit",
+      "file": "talk-edit.json",
+      "source": "lessons/pair-programming-talk-edit.k4.yml",
+      "presentation": "lessons/pair-programming-talk-edit.presentation.json",
       "title": "ペアプログラミング：声に出しながら直す",
       "summary": "操作の前に意図を伝え、相手が差分と実行結果を確認できるように進められます。",
-      "file": "talk-edit.json"
+      "project": "../work/pair-programming-talk-edit-4.0.sb3",
+      "script": "../work/pair-programming-talk-edit.k4.yml"
     },
     {
       "id": "pair-programming-switch",
       "unit": "switch",
+      "file": "switch.json",
+      "source": "lessons/pair-programming-switch.k4.yml",
+      "presentation": "lessons/pair-programming-switch.presentation.json",
       "title": "ペアプログラミング：作業の区切りで交代",
       "summary": "作業の区切りと未記録の変更を確認し、目的に合った交代方法を選べます。",
-      "file": "switch.json"
+      "project": "../work/pair-programming-switch-4.0.sb3",
+      "script": "../work/pair-programming-switch.k4.yml"
     },
     {
       "id": "pair-programming-disagree",
       "unit": "disagree",
+      "file": "disagree.json",
+      "source": "lessons/pair-programming-disagree.k4.yml",
+      "presentation": "lessons/pair-programming-disagree.presentation.json",
       "title": "ペアプログラミング：意見が違ったら試す",
       "summary": "複数の案を一つずつ試し、同じ観測条件で比較して選べます。",
-      "file": "disagree.json"
+      "project": "../work/pair-programming-disagree-4.0.sb3",
+      "script": "../work/pair-programming-disagree.k4.yml"
     },
     {
       "id": "pair-programming-handoff",
       "unit": "handoff",
+      "file": "handoff.json",
+      "source": "lessons/pair-programming-handoff.k4.yml",
+      "presentation": "lessons/pair-programming-handoff.presentation.json",
       "title": "ペアプログラミング：終わりに確認と記録",
       "summary": "作業結果・参加者・未完了の確認を整理し、必要な範囲で履歴を共有できます。",
-      "file": "handoff.json"
+      "project": "../work/pair-programming-handoff-4.0.sb3",
+      "script": "../work/pair-programming-handoff.k4.yml"
     }
   ]
 }

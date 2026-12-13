@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "course": "pair-programming",
+  "baseCommit": "b8d14e4f7720fba676e48e033b9dafd51a230a84",
+  "branch": "codex/guide/all-tutorial-dsl",
+  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "lessons": 6,
+  "sections": 24,
+  "speeches": 147,
+  "references": 48,
+  "wordingChanges": 12,
+  "contentParity": "All original speech IDs, actors, order, stamps, links and placement retained; only documented wording adapted to native playback.",
+  "practiceSprites": "Original practice target JSON and every asset matched the pre-migration git contents.",
+  "staticChecks": {
+    "talk": "passed",
+    "dslTests": 6,
+    "gitDiffCheck": "passed"
+  },
+  "headless": {
+    "editorCommit": "88477f07cbf7d0799e987595a18998cbaf904126",
+    "guiCommit": "ee8b44bfc8a40aa9afd62e459c6801216d7d01eb",
+    "artifacts": [
+      {
+        "course": "pair-programming",
+        "artifact": "pair-programming-roles-4.0.sb3",
+        "source": "story/lessons/pair-programming-roles.k4.yml",
+        "sha256": "f3aa27acb58b5b2103ce936092a246b19add7fb60a87ea6c2d78a83ba4112a4e",
+        "fullFlow": true,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "pair-programming",
+        "artifact": "pair-programming-talk-edit-4.0.sb3",
+        "source": "story/lessons/pair-programming-talk-edit.k4.yml",
+        "sha256": "6a11b4aa07f03217b301f84fd98fb327b581e1108f73cd8deea11d5ca528b1a9",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "pair-programming",
+        "artifact": "pair-programming-disagree-4.0.sb3",
+        "source": "story/lessons/pair-programming-disagree.k4.yml",
+        "sha256": "ec0ceda993356f4114813fa2295ffac6483f300a0cbacb85d5b3c2b1c3d29c01",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "pair-programming",
+        "artifact": "pair-programming-4.0.sb3",
+        "source": "story/pair-programming.k4.yml",
+        "sha256": "e6fb818e1db36153cf5d645d46c7c77cdcfcc3c31c18b40f56c05dc845d5ac7e",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "pair-programming",
+        "artifact": "pair-programming-goal-4.0.sb3",
+        "source": "story/lessons/pair-programming-goal.k4.yml",
+        "sha256": "c7c764e35aed6e02c9a3ceb6b46ae4378df77d5fd29d13f0838f54cf2da9ca64",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "pair-programming",
+        "artifact": "pair-programming-switch-4.0.sb3",
+        "source": "story/lessons/pair-programming-switch.k4.yml",
+        "sha256": "b89aeca900427a88294ca8679828ded321527661aa9aa364366da1fc14ab1a4e",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "pair-programming",
+        "artifact": "pair-programming-handoff-4.0.sb3",
+        "source": "story/lessons/pair-programming-handoff.k4.yml",
+        "sha256": "0a4ceeeb45cf614b33faf6708809c76a20f83cb512cddb55337dc837460b71e4",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      }
+    ],
+    "errors": [],
+    "scope": "Every unit and combined course: editable source, direct start, default triangle, stable pair. Full dialogue playback for the first unit of each course and keyword search.",
+    "documentEditor": {
+      "version": "0.4.1",
+      "shasum": "3e7a81de8421cdfb6018bd808b71dbe0dbf9602a",
+      "integrity": "sha512-jmBlO5OY6YfiqOySCmQk97k8nBN2qgHYGLfyfteSu+eW4tgiCTzCDeI6+73RKW3ZDTggWL2RP6AwxsvijfTngw==",
+      "runtimeFilesMatchLocalPreview": true,
+      "provenance": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@kubohiroya%2fturbowarp-document-editor@0.4.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      }
+    },
+    "previewSnapshot": "1797150744198-c0657051"
+  },
+  "runtime": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "publication": "Built from the published App package and official SB3; every archive matches the headless-tested bytes. PR and Pages publication are tracked in GitHub.",
+  "publishedArtifactParity": {
+    "appRelease": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.91",
+    "appCommit": "4be764e233247b71897928ad0dd59a82592902b2",
+    "allCourseArchivesMatchBrowserTestedBytes": true,
+    "sha256": {
+      "pair-programming-roles-4.0.sb3": "f3aa27acb58b5b2103ce936092a246b19add7fb60a87ea6c2d78a83ba4112a4e",
+      "pair-programming-goal-4.0.sb3": "c7c764e35aed6e02c9a3ceb6b46ae4378df77d5fd29d13f0838f54cf2da9ca64",
+      "pair-programming-talk-edit-4.0.sb3": "6a11b4aa07f03217b301f84fd98fb327b581e1108f73cd8deea11d5ca528b1a9",
+      "pair-programming-switch-4.0.sb3": "b89aeca900427a88294ca8679828ded321527661aa9aa364366da1fc14ab1a4e",
+      "pair-programming-disagree-4.0.sb3": "ec0ceda993356f4114813fa2295ffac6483f300a0cbacb85d5b3c2b1c3d29c01",
+      "pair-programming-handoff-4.0.sb3": "0a4ceeeb45cf614b33faf6708809c76a20f83cb512cddb55337dc837460b71e4",
+      "pair-programming-4.0.sb3": "e6fb818e1db36153cf5d645d46c7c77cdcfcc3c31c18b40f56c05dc845d5ac7e"
+    }
+  }
+}
