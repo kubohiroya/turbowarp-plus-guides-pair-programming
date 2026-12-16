@@ -2,114 +2,120 @@
   "version": 1,
   "course": "pair-programming",
   "app": {
-    "version": "4.0.91",
-    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
-    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "version": "4.0.102",
+    "baseSha256": "5f4b558b2e2ee140d07f9e5ff9972cb105b5a1ad728896a5434a851875e0729f",
+    "runtimeSha256": "79b0cb408c2f8ef72bf7bfa97e3501657059a1183ff68889ab13dd4d7283c718",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "pair-programming-roles-4.0.sb3",
-      "bytes": 1847830,
-      "sha256": "f3aa27acb58b5b2103ce936092a246b19add7fb60a87ea6c2d78a83ba4112a4e",
+      "bytes": 1856041,
+      "sha256": "8b1e27889613aff56b30553504ccd3e5bec7fe216f0e6bf30334e9fadd8720eb",
       "source": "story/lessons/pair-programming-roles.k4.yml",
-      "sourceSha256": "b72fd1e3dffb6fb4b70c5867dae662ea4e4fd6bc67c20c273cf96e088bfcc709",
+      "sourceSha256": "35f3adc7888fbfbe615e054254c40fb7c007a5a65de26c96a4f482a0c3157acb",
       "sections": 4,
       "speeches": 25,
       "targets": [
         "Stage",
         "講座：二人で一つの作業",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 1
     },
     {
       "filename": "pair-programming-goal-4.0.sb3",
-      "bytes": 1846689,
-      "sha256": "c7c764e35aed6e02c9a3ceb6b46ae4378df77d5fd29d13f0838f54cf2da9ca64",
+      "bytes": 1855115,
+      "sha256": "98708c45c3be1e30f1a6e98c9b56489183c0f75cb4c7280bf66c58bae1754792",
       "source": "story/lessons/pair-programming-goal.k4.yml",
-      "sourceSha256": "e08b760847b761151f14789048f3941f0d343721e8249c6312b383e8f4f40977",
+      "sourceSha256": "3ac0d401eabc37a2d43853155c0bf53949eec89d4ad78834a47922861fc04a5b",
       "sections": 4,
       "speeches": 24,
       "targets": [
         "Stage",
         "講座：確かめられる目標",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "pair-programming-talk-edit-4.0.sb3",
-      "bytes": 1847309,
-      "sha256": "6a11b4aa07f03217b301f84fd98fb327b581e1108f73cd8deea11d5ca528b1a9",
+      "bytes": 1855482,
+      "sha256": "2e724fdba695f05b73e7569efb8eb431329099af0e8058729ab71362a23a0aee",
       "source": "story/lessons/pair-programming-talk-edit.k4.yml",
-      "sourceSha256": "08fc2a77e19ed542907054b516b4ebdccc2c84cca8d49aec0877ea8fd017b127",
+      "sourceSha256": "fff0304d4c9e4d2c2aa55a4186667d8e27588a903b1f03f190690b8590b2b6cb",
       "sections": 4,
       "speeches": 24,
       "targets": [
         "Stage",
         "講座：声に出しながら直す",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 1
     },
     {
       "filename": "pair-programming-switch-4.0.sb3",
-      "bytes": 1847140,
-      "sha256": "b89aeca900427a88294ca8679828ded321527661aa9aa364366da1fc14ab1a4e",
+      "bytes": 1855557,
+      "sha256": "c12b9106b566078c45ef2060c9733ad33269c02c2d49a42db3130136b1ee495d",
       "source": "story/lessons/pair-programming-switch.k4.yml",
-      "sourceSha256": "69c9659e62ea548390738cff8ceb0be54d5625b6306bcc0a536580731308c452",
+      "sourceSha256": "822f845712ef4829715fad981cfc434df6fbd6c669464930cccc16e432df63eb",
       "sections": 4,
       "speeches": 25,
       "targets": [
         "Stage",
         "講座：作業の区切りで交代",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "pair-programming-disagree-4.0.sb3",
-      "bytes": 1846682,
-      "sha256": "ec0ceda993356f4114813fa2295ffac6483f300a0cbacb85d5b3c2b1c3d29c01",
+      "bytes": 1855092,
+      "sha256": "ba5dc95d3576e35ff2bf7002ee591f7cc349552514f99150de62f0289672683b",
       "source": "story/lessons/pair-programming-disagree.k4.yml",
-      "sourceSha256": "47f91c938c854a68ebf2fc5a314b77b96a847899246e4f15b81b5de3f8bf0d8c",
+      "sourceSha256": "fe0ec7b0e29c9e990664ea4f7e6ad11208d4b7cc84d35a8ef28ffd9a865d61a6",
       "sections": 4,
       "speeches": 24,
       "targets": [
         "Stage",
         "講座：意見が違ったら試す",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "pair-programming-handoff-4.0.sb3",
-      "bytes": 1847549,
-      "sha256": "0a4ceeeb45cf614b33faf6708809c76a20f83cb512cddb55337dc837460b71e4",
+      "bytes": 1855988,
+      "sha256": "c2d75486061a0a344ad6a502f9421782797dad060b43b71f9e38f3ed563b2755",
       "source": "story/lessons/pair-programming-handoff.k4.yml",
-      "sourceSha256": "4e2f3d4a8bbcd0ff1b53350f5ed305b583b5942a9a01208c55d19099a3d0ba84",
+      "sourceSha256": "0bbdf47bc25e23b07a0179d6b9f27f179388856c142e0244c919ff3872573677",
       "sections": 4,
       "speeches": 25,
       "targets": [
         "Stage",
         "講座：終わりに確認と記録",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "pair-programming-4.0.sb3",
-      "bytes": 1893437,
-      "sha256": "e6fb818e1db36153cf5d645d46c7c77cdcfcc3c31c18b40f56c05dc845d5ac7e",
+      "bytes": 1897729,
+      "sha256": "21c4650130480591284443e3131fb776b2f0f361f1e637738dfacc6451c9b5f7",
       "source": "story/pair-programming.k4.yml",
-      "sourceSha256": "6aa38213a0ba88912b5b1192a34e77e8d93d6b7d44560282b2b3a2adcdba5622",
+      "sourceSha256": "d146d2ca412aa90059cec2eec3beee6f3a43fb0296c8e08c5fa86e67ae7ce7cd",
       "sections": 24,
       "speeches": 147,
       "targets": [
@@ -121,7 +127,8 @@
         "講座：意見が違ったら試す",
         "講座：終わりに確認と記録",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 2
     }

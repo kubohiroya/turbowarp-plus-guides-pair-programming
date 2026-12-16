@@ -12,104 +12,132 @@ variables:
 scenes:
   motivation:
     # 1 動機
-    - stage: motivationBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
+        styles: [moko]
         stableId: want
         text: 六つ目の星が右へはみ出すとき、間隔を縮めるか開始位置を動かすかで意見が割れた。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: clarify
         text: 好みだけで決めず、一つずつ変えて両端の位置を比べたいのかな？
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: answer
         text: うん。星6個を保ち、全部見える案を二人で選びたい。
         waitFor: advance
     - goto: feature
   feature:
     # 2 機能
-    - stage: featureBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: capability
         text: 複数の案を一つずつ試し、同じ観測条件で比較して選べます。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-0
         text: 星が窮屈だ。全部ちょっと左へ寄せよう。ぼくは左派！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-1
         text: ぼくは間隔を少し狭める案。どちらでも6個が収まるか、まずそれぞれの予想を話そう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-2
         text: 開始位置を左へ動かすと、最後の星も左にずれる。左端からはみ出ないか気になるな。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-3
         text: 間隔を狭くすると、最初の星は同じ位置。最後は内側へ寄るけど、星が重ならないか見よう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-4
         text: 両方同時に直せば二人の意見が通る！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-5
         text: 何が効いたか分からなくなるよ。まず間隔だけ60から50にしてGで試す。次に値を戻し、開始位置だけ試す。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-6
         text: 比べるものは、星が6個出るか、重ならないか、画面に収まるか。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-7
         text: 長く試す案は作業ブランチを分ける手もある。切り替える前に変更を記録して、戻る先を確認しよう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-8
         text: 議論に勝つより、何が起きたか同じ画面で見られる方が助かるね。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: how
         text: 「意見が違ったら試す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
   practice:
     # 3 使い方
-    - stage: practiceBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-0
         text: 個数6・間隔60のGを実行し、どの星が見切れるかを二人で確認しよう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-1
         text: 間隔だけを60から50へ変えて実行するね。個数と開始位置を変えず、両端が見えるか記録する。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-2
         text: 間隔を60へ戻してから、定義の開始位置x=-40を別の値へ変えて試そう。同時に二か所を変えない。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-3
         text: 二つの案の結果を並べ、今回の条件に合う方を選ぶね。採用しなかった値を戻し、最後に同じGで確認する。
         waitFor: advance
     - goto: more
   more:
     # 4 補足
-    - stage: moreBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: question
         text: |-
           開始位置と間隔の案を比べるには？
@@ -118,19 +146,23 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: explanation
         text: B。変える値を一つにして、同じキー操作と同じ確認項目で比べれば、二人で結果を読める。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: caution-0
         text: 案を比較する間に、個数や消える時間まで変えると理由を切り分けにくくなる。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: caution-1
         text: ナビゲーターは答えを命令する役ではない。観測した結果と次に試す案を伝え、ドライバーと判断する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles: [moko]
         stableId: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -138,17 +170,22 @@ scenes:
           一度に一つだけ変更して比べる
           観察結果から次の一手を決める
         waitFor: advance
+bubbleStyles:
+  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+  pura: { fillColor: '#cfe2ff' }
+  moko: { fillColor: '#d3f1c8' }
+textStyles:
+  # 上部の見出し。単元名と場面名は variables から表示します。
+  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
   MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-  motivationBoard: { kind: backdrop, name: motivation }
-  featureBoard: { kind: backdrop, name: feature }
-  practiceBoard: { kind: backdrop, name: practice }
-  moreBoard: { kind: backdrop, name: more }
-actors: { Pura: PuraExplain, Moko: MokoThink }
-cover: { backdrop: motivationBoard }
+  board: { kind: backdrop, name: board }
+  Heading: { kind: costume, target: Heading, name: Heading }
+actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+cover: { backdrop: board }
 controls:
   keymaps:
     production:

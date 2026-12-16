@@ -12,104 +12,132 @@ variables:
 scenes:
   motivation:
     # 1 動機
-    - stage: motivationBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
+        styles: [moko]
         stableId: want
         text: 見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: clarify
         text: まず一つの操作について、前と後の違いを数字で合意したいのかな？
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: answer
         text: うん。Gを一回動かすと星が5個から6個になることに絞りたい。
         waitFor: advance
     - goto: feature
   feature:
     # 2 機能
-    - stage: featureBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: capability
         text: 二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-0
         text: ぼくの目標は、星をきれいにして、音もつけて、ゲームをだいたい百倍楽しくすること！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-1
         text: やりたいことが増えたね。今回は「Gキーを1回押すと、出てくる星が5個から6個になる」に絞ろう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-2
         text: 六つ目の星に光る音は？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-3
         text: 次の候補に書いておこう。目標を小さくすると、いま何を変えたかと、何が原因かを説明しやすい。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-4
         text: じゃあ最初にGキーを1回。出てきた星を数えてみる。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-5
         text: うん。変更前に数えれば、いまの動きと期待との差を二人で共有できる。練習データの初期値は5だよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-6
         text: 直ったかどうかは「おおむね増えた」で判定！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-7
         text: 6個になったか、間隔や消える動きは期待通りかを言葉で確かめよう。これを今回の作業区間の目標にする。休憩の時間は担当時間に入らないよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-8
         text: 一回でできる目標と、あとで試すアイデアを分けるんだね。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: how
         text: 「確かめられる目標」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
   practice:
     # 3 使い方
-    - stage: practiceBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-0
         text: 今回の目標を「Gのかたまりを一回実行すると、表示した数が6になる」と二人で読もう。間隔と消える時間は今回の変更に含めない。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-1
         text: 変更前のGをクリックし、表示した数5・間隔60をナビゲーターが読み上げるね。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-2
         text: ドライバーが呼び出しの5を6へ変更しよう。ナビゲーターは定義の中身や間隔まで変えていないか見る。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-3
         text: 同じGのかたまりを実行し、表示した数6と見た目を二人で確認するね。合意した条件と実際の結果を分けて残す。
         waitFor: advance
     - goto: more
   more:
     # 4 補足
-    - stage: moreBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: question
         text: |-
           二人で確認しやすい目標は？
@@ -118,19 +146,23 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: explanation
         text: A。Gを1回押して、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: caution-0
         text: キー操作を試すときは実行画面にフォーカスを移す。作品に別のG処理がある場合は、コードのかたまりをクリックして対象を限定する。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: caution-1
         text: 「もっとよくする」のような目標だけでは終わりを判断しにくい。入力・対象・期待する結果をそろえる。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles: [moko]
         stableId: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -138,17 +170,22 @@ scenes:
           操作と期待する結果を言葉にする
           今回扱う変更を一つに絞る
         waitFor: advance
+bubbleStyles:
+  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+  pura: { fillColor: '#cfe2ff' }
+  moko: { fillColor: '#d3f1c8' }
+textStyles:
+  # 上部の見出し。単元名と場面名は variables から表示します。
+  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
   MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-  motivationBoard: { kind: backdrop, name: motivation }
-  featureBoard: { kind: backdrop, name: feature }
-  practiceBoard: { kind: backdrop, name: practice }
-  moreBoard: { kind: backdrop, name: more }
-actors: { Pura: PuraExplain, Moko: MokoThink }
-cover: { backdrop: motivationBoard }
+  board: { kind: backdrop, name: board }
+  Heading: { kind: costume, target: Heading, name: Heading }
+actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+cover: { backdrop: board }
 controls:
   keymaps:
     production:
