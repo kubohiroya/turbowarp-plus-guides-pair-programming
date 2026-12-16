@@ -12,94 +12,119 @@ variables:
 scenes:
   motivation:
     # 1 動機
-    - stage: motivationBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
+        styles: [moko]
         stableId: want
         text: 二人でコードを直したいけれど、画面のアカウントと作業する人が同じなのか迷った。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: clarify
         text: キーボードを操作する役と、コミットや送信に使う本人情報を分けたいのかな？
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: answer
         text: そう。誰が何をするかと、誰の名前で記録するかを確認したい。
         waitFor: advance
     - goto: feature
   feature:
     # 2 機能
-    - stage: featureBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: capability
         text: ドライバー・ナビゲーター・代表者・接続中のアカウントを区別できます。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-0
         text: ペアプログラミングだ！ プラは左半分、ぼくは右半分。マウスを二つつなごう！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-1
         text: 今日は一つの作品の、一つの作業を一緒に進めよう。上のペアボタンから始められる。Git の作品フォルダを開いて、二人の役割を選ぶよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-2
         text: じゃあぼくがドライバー。プラは助手席でおやつを食べる係？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-3
         text: それぞれの GitHub アカウントを追加して、コミットに載せる名前とメールを確認するよ。「星が出る処理はどこ？」「どの動きで直ったと分かる？」と一緒に確かめるよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-4
         text: ドライバーは言われた通りにクリックするだけ？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-5
         text: ドライバーは操作の意図を話し、ナビゲーターは確認する。右上のアバターからアカウントも管理できるよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-6
         text: 今日の作品は、Gキーで星を並べる「星あつめ」。まず、そのコードを探します！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-7
         text: 講座用スプライトの黄色い帽子から、星を並べる呼び出しまでたどろう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-8
         text: コードを読む練習は認証なしでできるよ。実際のペア記録や本人情報の確認を行うときは、作品フォルダと参加者の接続を準備するんだ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: how
         text: 「二人で一つの作業」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
   practice:
     # 3 使い方
-    - stage: practiceBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-0
         text: エディタ上部のペアボタンを開こう。作品フォルダが未選択なら、案内に従って練習用のGit管理フォルダを開く。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-1
         text: 参加者ごとにGitHub接続を追加し、記録に使う名前とメールを本人と確認するね。最初は読み取り用でよく、pushの許可は実際に送信するときに別途確認する。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-2
         text: ドライバーとナビゲーターを選び、役割を二人で読み合わせよう。上部のアカウントを切り替える操作と、ペア内の役割交代は別だよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-3
         text: 講座用スプライトのGの帽子から「星を並べる 5 60」まで、ナビゲーターが場所を説明し、ドライバーが選ぶね。実行して5個になるか二人で確認する。
         waitFor: advance
@@ -107,10 +132,13 @@ scenes:
     - goto: more
   more:
     # 4 補足
-    - stage: moreBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: question
         text: |-
           ペアで一つの修正をするとき、どちら？
@@ -119,23 +147,28 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: explanation
         text: B。ドライバーが操作し、ナビゲーターが目標と確認を支える。どちらも考える役だよ。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: caution-0
         text: ペア機能は同じPC・同じ画面での作業を記録するもの。遠隔の同時編集や、参加者ごとの別作業ツリーが自動で用意されるわけではない。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: caution-1
         text: 代表者の候補は作業時間などから提示されるが、確認した代表者を勝手に変更するものではない。表示された本人情報を確認する。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: caution-2
         text: コミットの作者・実行者には代表者の情報、Drivers/Navigatorsには作業区間の参加者、Co-authored-byには他の参加者の情報が使われる。各行を誰が書いたかの証明ではない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles: [moko]
         stableId: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -143,17 +176,22 @@ scenes:
           操作の担当と確認の担当を置く
           二人で考え、役割を交代できる
         waitFor: advance
+bubbleStyles:
+  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+  pura: { fillColor: '#cfe2ff' }
+  moko: { fillColor: '#d3f1c8' }
+textStyles:
+  # 上部の見出し。単元名と場面名は variables から表示します。
+  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
   MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-  motivationBoard: { kind: backdrop, name: motivation }
-  featureBoard: { kind: backdrop, name: feature }
-  practiceBoard: { kind: backdrop, name: practice }
-  moreBoard: { kind: backdrop, name: more }
-actors: { Pura: PuraExplain, Moko: MokoThink }
-cover: { backdrop: motivationBoard }
+  board: { kind: backdrop, name: board }
+  Heading: { kind: costume, target: Heading, name: Heading }
+actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+cover: { backdrop: board }
 controls:
   keymaps:
     production:
