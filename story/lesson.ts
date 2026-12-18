@@ -15,7 +15,7 @@ export const units = [
       ['M', 'この教材は認証なしで練習できる。まず作品検索を指すガイドを見てみよう。', 'Explain'],
     ],
     guide: {actor: 'Pura', target:'project.search', action:'click',
-      message:'検索欄をクリック。名前で処理を探せるよ。クリックで続くよ。省略はステージを押してSpace。'},
+      message:'検索欄をクリック。名前で処理を探せるよ。クリックで続くよ。'},
     quiz: {
       question:'ペアで一つの修正をするとき、どちら？',
       choices:['二人で同時に別の場所を編集', '片方が操作し、二人で判断'],

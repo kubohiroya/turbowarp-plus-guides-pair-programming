@@ -1,5 +1,5 @@
 # この単元の正本。会話・場面・操作の順序をここで編集します。
-# ▼が点滅したらステージをクリック／Space。実操作の待機は操作そのもので完了します。
+# ステージをクリックして進みます。Space で一時停止・再生します。操作の指示が出たら、その操作を行ってください。
 
 kamishibai: "4.0"
 variables:
@@ -143,7 +143,7 @@ scenes:
           二人で確認しやすい目標は？
           A：Gを1回押すと星が6個出る
           B：ゲームをいい感じに直す
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -189,7 +189,6 @@ cover: { backdrop: board }
 controls:
   keymaps:
     tutorial:
-      Space: null
       ArrowLeft: history.previousAction
       ArrowRight: navigation.nextAction
       ArrowUp: history.previousScene
