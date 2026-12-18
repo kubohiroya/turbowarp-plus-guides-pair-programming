@@ -218,7 +218,7 @@ scenes:
           ペアで一つの修正をするとき、どちら？
           A：二人で同時に別の場所を編集
           B：片方が操作し、二人で判断
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -469,7 +469,7 @@ scenes:
           二人で確認しやすい目標は？
           A：Gを1回押すと星が6個出る
           B：ゲームをいい感じに直す
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -715,7 +715,7 @@ scenes:
           個数を増やしたいとき、何を伝える？
           A：何も言わず、二つの値を変える
           B：個数を6、間隔はそのまま
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -960,7 +960,7 @@ scenes:
           役割を交代するとき、先に何を渡す？
           A：変更・確認結果・次の一手
           B：「たぶんできた」だけ
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1211,7 +1211,7 @@ scenes:
           開始位置と間隔の案を比べるには？
           A：両方を同時に変えて終わる
           B：一つずつ変え、同じ条件で試す
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1456,7 +1456,7 @@ scenes:
           あとで再現しやすい完了メモは？
           A：Gを一度押して星が6個出た
           B：だいたい直った気がする
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1533,7 +1533,6 @@ cover:
 controls:
   keymaps:
     tutorial:
-      Space: null
       ArrowLeft: history.previousAction
       ArrowRight: navigation.nextAction
       ArrowUp: history.previousScene
