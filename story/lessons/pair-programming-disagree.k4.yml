@@ -118,7 +118,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -165,12 +165,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: caution-0
-        text: 案を比較する間に、個数や消える時間まで変えると理由を切り分けにくくなる。
+        text: 実際のGit作品なら、同じ出発点から案ごとにブランチを用意して比べられるよ。交代画面で移れるのは既存のブランチだよ。今の練習は数値を元に戻すだけで十分だね。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         stableId: caution-1
-        text: ナビゲーターは答えを命令する役ではない。観測した結果と次に試す案を伝え、ドライバーと判断する。
+        text: 間隔だけを変えた案と、開始位置だけを変えた案を同じGで比べるね。数を6個に保ったまま、どちらなら全部の星が見えるかな。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:

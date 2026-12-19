@@ -55,7 +55,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: capability
-        text: 操作の前に意図を伝え、相手が差分と実行結果を確認できるように進められます。
+        text: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中は上のボタンの横にドライバーの名前が出るんだ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -85,7 +85,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-5
-        text: 変えたらGキーを一度押す。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。
+        text: 変えたら黄色いGのブロックを一度クリックしよう。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -118,7 +118,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -166,7 +166,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: caution-0
-        text: 相手の思考を推測して評価するより、対象のブロック・入力・観測した値を具体的に伝える。
+        text: 上の名前が省略されていたら、ボタンにポインターを合わせて二人の役割を見よう。休憩の印が出ていたら、再開してから続きを話そう。
         waitFor: advance
     - Moko.say:
         styles: [moko]

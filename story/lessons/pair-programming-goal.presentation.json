@@ -72,6 +72,10 @@
         {
           "label": "機能ガイド：作品フォルダ",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        },
+        {
+          "label": "目標と結果を作業区間に残す",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#timeline"
         }
       ]
     },
@@ -104,6 +108,10 @@
         {
           "label": "機能ガイド：作品フォルダ",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        },
+        {
+          "label": "目標と結果を作業区間に残す",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#timeline"
         }
       ]
     }

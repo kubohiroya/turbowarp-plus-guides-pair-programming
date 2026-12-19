@@ -87,7 +87,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-roles__capability
-        text: ドライバー・ナビゲーター・代表者・接続中のアカウントを区別できます。
+        text: 今操作する人はドライバー、横で確かめる人はナビゲーターだよ。二人の変更を誰の名前で記録するかは、別に代表者を選べるよ。
         waitFor: advance
     - Moko.say:
         styles:
@@ -111,7 +111,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-roles__feature-3
-        text: それぞれの GitHub アカウントを追加して、コミットに載せる名前とメールを確認するよ。「星が出る処理はどこ？」「どの動きで直ったと分かる？」と一緒に確かめるよ。
+        text: ナビゲーターには「星が出る処理はどこ？」「何を見れば直ったと分かる？」と声をかけてほしいな。名前を記録するときは、それぞれが自分の接続を確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
@@ -129,7 +129,7 @@ scenes:
         styles:
           - moko
         stableId: pair-programming-roles__feature-6
-        text: 今日の作品は、Gキーで星を並べる「星あつめ」。まず、そのコードを探します！
+        text: 黄色いGのブロックの下に、星を並べる処理があるんだね。どの数字が星の個数か、ぼくが説明するよ。
         waitFor: advance
     - Pura.say:
         styles:
@@ -176,25 +176,25 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-roles__prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: pair-programming-roles__practice-0
-        text: エディタ上部のペアボタンを開こう。作品フォルダが未選択なら、案内に従って練習用のGit管理フォルダを開く。
+        text: 練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: pair-programming-roles__practice-1
-        text: 参加者ごとにGitHub接続を追加し、記録に使う名前とメールを本人と確認するね。最初は読み取り用でよく、pushの許可は実際に送信するときに別途確認する。
+        text: 本番ではGit管理した作品フォルダを開くんだね。二人が自分のGitHubアカウントを追加して、コミットに載せる名前とメールを一人ずつ確かめるよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: pair-programming-roles__practice-2
-        text: ドライバーとナビゲーターを選び、役割を二人で読み合わせよう。上部のアカウントを切り替える操作と、ペア内の役割交代は別だよ。
+        text: 「ペアプロ」でドライバーとナビゲーターを選び、開始したら上の名前を見よう。参加するだけならプッシュ用に接続する必要はないよ。
         waitFor: advance
     - Moko.say:
         styles:
@@ -339,7 +339,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-goal__capability
-        text: 二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。
+        text: 目標を一つの操作と見える結果で決めると、交代した後も同じ条件で試せるよ。ペア作業中なら、その目標をタイムラインのメモに残せるんだ。
         waitFor: advance
     - Moko.say:
         styles:
@@ -351,7 +351,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-goal__feature-1
-        text: やりたいことが増えたね。今回は「Gキーを1回押すと、出てくる星が5個から6個になる」に絞ろう。
+        text: やりたいことが増えたね。今回は「Gのブロックを1回動かすと、出てくる星が5個から6個になる」に絞ろう。
         waitFor: advance
     - Moko.say:
         styles:
@@ -369,7 +369,7 @@ scenes:
         styles:
           - moko
         stableId: pair-programming-goal__feature-4
-        text: じゃあ最初にGキーを1回。出てきた星を数えてみる。
+        text: じゃあ最初にGのブロックを1回動かすね。出てきた星を数えてみる。
         waitFor: advance
     - Pura.say:
         styles:
@@ -428,7 +428,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-goal__prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles:
@@ -483,7 +483,7 @@ scenes:
         stableId: pair-programming-goal__question
         text: |-
           二人で確認しやすい目標は？
-          A：Gを1回押すと星が6個出る
+          A：Gのブロックを1回動かすと星が6個出る
           B：ゲームをいい感じに直す
           自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
@@ -491,19 +491,19 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-goal__explanation
-        text: A。Gを1回押して、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
+        text: A。Gのブロックを1回動かして、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: pair-programming-goal__caution-0
-        text: キー操作を試すときは実行画面にフォーカスを移す。作品に別のG処理がある場合は、コードのかたまりをクリックして対象を限定する。
+        text: 講座の再生中は、キーボードを押すと会話が進むことがあるよ。黄色いブロックをクリックすれば、その下につながった処理だけを試せるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: pair-programming-goal__caution-1
-        text: 「もっとよくする」のような目標だけでは終わりを判断しにくい。入力・対象・期待する結果をそろえる。
+        text: 「Gのブロックを1回動かすと星が6個出た」とメモするよ。いつ交代して、誰がどこまで確かめたかも、作業区間と一緒に振り返れるね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -584,7 +584,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-talk-edit__capability
-        text: 操作の前に意図を伝え、相手が差分と実行結果を確認できるように進められます。
+        text: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中は上のボタンの横にドライバーの名前が出るんだ。
         waitFor: advance
     - Moko.say:
         styles:
@@ -620,7 +620,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-talk-edit__feature-5
-        text: 変えたらGキーを一度押す。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。
+        text: 変えたら黄色いGのブロックを一度クリックしよう。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。
         waitFor: advance
     - Moko.say:
         styles:
@@ -673,7 +673,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-talk-edit__prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles:
@@ -743,7 +743,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-talk-edit__caution-0
-        text: 相手の思考を推測して評価するより、対象のブロック・入力・観測した値を具体的に伝える。
+        text: 上の名前が省略されていたら、ボタンにポインターを合わせて二人の役割を見よう。休憩の印が出ていたら、再開してから続きを話そう。
         waitFor: advance
     - Moko.say:
         styles:
@@ -919,7 +919,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-switch__prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles:
@@ -931,19 +931,19 @@ scenes:
         styles:
           - moko
         stableId: pair-programming-switch__practice-1
-        text: ペア画面で、変更を保持して交代するか、保存・記録して交代するかを選ぶね。別の既存ブランチへ移る方法を使う場合は、その枝名も確認する。
+        text: 今の変更を引き継ぐならそのまま交代、ここまでを残すならコミットして交代、別の案を試すならコミットして既存のブランチに移るんだね。今回は口で交代しよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: pair-programming-switch__practice-2
-        text: 記録する方法では、差分・作者・対象を確認してから進めよう。操作が失敗した場合は役割が変わったか、保存やコミットがどこまで成功したかを結果から読む。
+        text: 実際に記録するときは対象と作者を確認してね。ブランチの切り替えに失敗したら、役割が変わっていないことと、先にコミットができていないかを確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: pair-programming-switch__practice-3
-        text: 交代後のドライバー名と現在の枝を二人で確認するね。新しいドライバーが、個数6のコードと次の作業を説明できたら再開する。
+        text: 交代後のドライバー名と現在のブランチを二人で確認するね。新しいドライバーが、個数6のコードと次の作業を説明できたら再開する。
         waitFor: advance
     - goto: pair-programming-switch__more
   pair-programming-switch__more:
@@ -994,7 +994,7 @@ scenes:
         styles:
           - moko
         stableId: pair-programming-switch__caution-1
-        text: 別タブへ移って自動一時停止した時間は、作業時間と分けられる。戻ったら画面の状態を確認し、明示的に再開する。
+        text: 別タブへ移ると休憩になるんだね。画面に戻ったら二人の準備ができたところで「再開」を押すよ。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1170,7 +1170,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-disagree__prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1239,13 +1239,13 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-disagree__caution-0
-        text: 案を比較する間に、個数や消える時間まで変えると理由を切り分けにくくなる。
+        text: 実際のGit作品なら、同じ出発点から案ごとにブランチを用意して比べられるよ。交代画面で移れるのは既存のブランチだよ。今の練習は数値を元に戻すだけで十分だね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: pair-programming-disagree__caution-1
-        text: ナビゲーターは答えを命令する役ではない。観測した結果と次に試す案を伝え、ドライバーと判断する。
+        text: 間隔だけを変えた案と、開始位置だけを変えた案を同じGで比べるね。数を6個に保ったまま、どちらなら全部の星が見えるかな。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1338,7 +1338,7 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-handoff__feature-1
-        text: 次に読む人が再現できるようにしよう。「星の個数を5から6へ変えた。Gを1回押して6個を確認」なら分かるよ。
+        text: 次に読む人が再現できるようにしよう。「星の個数を5から6へ変えた。Gのブロックを1回動かして6個を確認」なら分かるよ。
         waitFor: advance
     - Moko.say:
         styles:
@@ -1415,31 +1415,31 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-handoff__prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: pair-programming-handoff__practice-0
-        text: この単元の個数6を実行し、結果と未確認の条件を書こう。差分を読み、今回記録する範囲を選ぶ。
+        text: 「星を並べる」の個数が6になっていることを確かめて実行し、結果と未確認の条件を書こう。差分を読み、今回記録する範囲を選ぶ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: pair-programming-handoff__practice-1
-        text: ペアの作業時間と役割履歴を確認し、コミットに使う代表者・名前・メールを読み合わせるね。途中で記録した区間と、未記録の区間を区別する。
+        text: タイムラインで対象区間と役割を振り返るね。別の変更を後に残すなら、次のコミットにも関係する区間を含めよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: pair-programming-handoff__practice-2
-        text: 共有先へ送る場合は、代表者の接続とpush許可、リポジトリと枝を送信前に確認しよう。開始済みの送信は途中でアカウントを切り替えても送信者が変わるとは限らない。
+        text: 実際の記録では代表者が作者とコミッターになるよ。本文に両方の役割と共同作者が載るか確かめよう。プッシュには送る人の権限も必要だよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: pair-programming-handoff__practice-3
-        text: 終了時は作業を一時停止し、必要なら個別または全員の接続を解除するね。送信中に解除した場合は、相手側ですでに受理されたか結果を確認する。引き継ぎには変更・確認・次の作業を残す。
+        text: 今日は送信しないで、確認した結果と次に試すことをメモするね。実際のペア作業が終わったら終了して、共有端末なら各自の接続も確認するよ。
         waitFor: advance
     - goto: pair-programming-handoff__more
   pair-programming-handoff__more:
@@ -1470,7 +1470,7 @@ scenes:
         stableId: pair-programming-handoff__question
         text: |-
           あとで再現しやすい完了メモは？
-          A：Gを一度押して星が6個出た
+          A：Gのブロックを一度動かして星が6個出た
           B：だいたい直った気がする
           自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
@@ -1490,7 +1490,7 @@ scenes:
         styles:
           - moko
         stableId: pair-programming-handoff__caution-1
-        text: 履歴は作業場所ごとに保存される。古い記録をログイン名だけで同一人物と決めつけず、本人情報を確認する。
+        text: 記録は作業場所ごとなんだね。二人の時間を振り返るときは休憩を除いて、同じ区間を二重に数えないんだ。
         waitFor: advance
     - Pura.say:
         styles:

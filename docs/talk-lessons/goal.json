@@ -80,7 +80,7 @@
         {
           "id": "capability",
           "actor": "pura",
-          "text": "二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。",
+          "text": "目標を一つの操作と見える結果で決めると、交代した後も同じ条件で試せるよ。ペア作業中なら、その目標をタイムラインのメモに残せるんだ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -110,7 +110,7 @@
         {
           "id": "feature-1",
           "actor": "pura",
-          "text": "やりたいことが増えたね。今回は「Gキーを1回押すと、出てくる星が5個から6個になる」に絞ろう。",
+          "text": "やりたいことが増えたね。今回は「Gのブロックを1回動かすと、出てくる星が5個から6個になる」に絞ろう。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -155,7 +155,7 @@
         {
           "id": "feature-4",
           "actor": "moko",
-          "text": "じゃあ最初にGキーを1回。出てきた星を数えてみる。",
+          "text": "じゃあ最初にGのブロックを1回動かすね。出てきた星を数えてみる。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -251,7 +251,7 @@
         {
           "id": "prepare",
           "actor": "pura",
-          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。",
+          "text": "練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -278,6 +278,10 @@
             {
               "label": "機能ガイド：作品フォルダ",
               "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            },
+            {
+              "label": "目標と結果を作業区間に残す",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#timeline"
             }
           ]
         },
@@ -350,7 +354,7 @@
         {
           "id": "question",
           "actor": "pura",
-          "text": "二人で確認しやすい目標は？\nA：Gを1回押すと星が6個出る\nB：ゲームをいい感じに直す\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
+          "text": "二人で確認しやすい目標は？\nA：Gのブロックを1回動かすと星が6個出る\nB：ゲームをいい感じに直す\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -365,7 +369,7 @@
         {
           "id": "explanation",
           "actor": "pura",
-          "text": "A。Gを1回押して、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。",
+          "text": "A。Gのブロックを1回動かして、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -380,7 +384,7 @@
         {
           "id": "caution-0",
           "actor": "pura",
-          "text": "キー操作を試すときは実行画面にフォーカスを移す。作品に別のG処理がある場合は、コードのかたまりをクリックして対象を限定する。",
+          "text": "講座の再生中は、キーボードを押すと会話が進むことがあるよ。黄色いブロックをクリックすれば、その下につながった処理だけを試せるよ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -395,7 +399,7 @@
         {
           "id": "caution-1",
           "actor": "moko",
-          "text": "「もっとよくする」のような目標だけでは終わりを判断しにくい。入力・対象・期待する結果をそろえる。",
+          "text": "「Gのブロックを1回動かすと星が6個出た」とメモするよ。いつ交代して、誰がどこまで確かめたかも、作業区間と一緒に振り返れるね。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -441,6 +445,10 @@
             {
               "label": "機能ガイド：作品フォルダ",
               "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            },
+            {
+              "label": "目標と結果を作業区間に残す",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#timeline"
             }
           ]
         }

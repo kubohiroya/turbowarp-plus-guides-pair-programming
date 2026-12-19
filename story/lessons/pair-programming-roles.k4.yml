@@ -55,7 +55,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: capability
-        text: ドライバー・ナビゲーター・代表者・接続中のアカウントを区別できます。
+        text: 今操作する人はドライバー、横で確かめる人はナビゲーターだよ。二人の変更を誰の名前で記録するかは、別に代表者を選べるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -75,7 +75,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-3
-        text: それぞれの GitHub アカウントを追加して、コミットに載せる名前とメールを確認するよ。「星が出る処理はどこ？」「どの動きで直ったと分かる？」と一緒に確かめるよ。
+        text: ナビゲーターには「星が出る処理はどこ？」「何を見れば直ったと分かる？」と声をかけてほしいな。名前を記録するときは、それぞれが自分の接続を確認しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -90,7 +90,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         stableId: feature-6
-        text: 今日の作品は、Gキーで星を並べる「星あつめ」。まず、そのコードを探します！
+        text: 黄色いGのブロックの下に、星を並べる処理があるんだね。どの数字が星の個数か、ぼくが説明するよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -118,22 +118,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         stableId: practice-0
-        text: エディタ上部のペアボタンを開こう。作品フォルダが未選択なら、案内に従って練習用のGit管理フォルダを開く。
+        text: 練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         stableId: practice-1
-        text: 参加者ごとにGitHub接続を追加し、記録に使う名前とメールを本人と確認するね。最初は読み取り用でよく、pushの許可は実際に送信するときに別途確認する。
+        text: 本番ではGit管理した作品フォルダを開くんだね。二人が自分のGitHubアカウントを追加して、コミットに載せる名前とメールを一人ずつ確かめるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         stableId: practice-2
-        text: ドライバーとナビゲーターを選び、役割を二人で読み合わせよう。上部のアカウントを切り替える操作と、ペア内の役割交代は別だよ。
+        text: 「ペアプロ」でドライバーとナビゲーターを選び、開始したら上の名前を見よう。参加するだけならプッシュ用に接続する必要はないよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]

@@ -72,6 +72,10 @@
         {
           "label": "機能ガイド：作品フォルダ",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        },
+        {
+          "label": "役割表示と休憩からの再開",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#roles"
         }
       ]
     },
@@ -104,6 +108,10 @@
         {
           "label": "機能ガイド：作品フォルダ",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        },
+        {
+          "label": "役割表示と休憩からの再開",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#roles"
         }
       ]
     }

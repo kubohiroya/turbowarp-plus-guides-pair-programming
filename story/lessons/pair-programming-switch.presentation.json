@@ -72,6 +72,14 @@
         {
           "label": "機能ガイド：作品フォルダ",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        },
+        {
+          "label": "交代の三つの選択肢",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#switch"
+        },
+        {
+          "label": "休憩から再開する",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#roles"
         }
       ]
     },
@@ -116,6 +124,14 @@
         {
           "label": "機能ガイド：作品フォルダ",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        },
+        {
+          "label": "交代の三つの選択肢",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#switch"
+        },
+        {
+          "label": "休憩から再開する",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#roles"
         }
       ]
     }
