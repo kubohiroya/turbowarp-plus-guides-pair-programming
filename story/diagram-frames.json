@@ -1,0 +1,438 @@
+{
+  "inputs": "be23371c641193772c8523804dd51460fa97e045b534f1c3e163ba8c8e69358d",
+  "renderer": "9194208b0a08ac000fc4f628148e183c083d3be79df6ba71df5d811628a675bc",
+  "files": {
+    "assets/diagram-pair-programming-roles-0.gif": {
+      "input": "d7843d49bb13a54ae044441dc4513b2d7b8e1b45e4817f394eb9e1baf69d0e06",
+      "sha256": "ff6583f614021f17398ebcd60ec5248acd3c1f167875dfd5d86fef503cc5de7b",
+      "frames": [
+        [
+          800,
+          18407
+        ],
+        [
+          58874,
+          77689
+        ],
+        [
+          120858,
+          139017
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-roles-1.gif": {
+      "input": "9150f36fc99fdeea607745b20926d8bf32623a20717c24c5e11773997cbf7a58",
+      "sha256": "6713cc877522874a4544a6e871665be777c05807b2e5850118c868be54c1df20",
+      "frames": [
+        [
+          800,
+          16115
+        ],
+        [
+          33280,
+          51599
+        ],
+        [
+          74487,
+          94260
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-roles-2.gif": {
+      "input": "fe7249efbc6683e93d0e6984e91cc5ecd18fab380b76e3e8b9cf262ad26fc49a",
+      "sha256": "fdd6c8634d57fb6e7d3ca01cb76eb23013dddf4503b289dec3eae10a15990633",
+      "frames": [
+        [
+          800,
+          15792
+        ],
+        [
+          45665,
+          63483
+        ],
+        [
+          99599,
+          118640
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-roles-3.gif": {
+      "input": "fc0c89749ee41e1257f556cc972a64ffdb17137cab08f3f2a1a482753047dea2",
+      "sha256": "1822806accd3daaaa71f2762f590ef404ad231c25bb1594eba9edaa60791b6cf",
+      "frames": [
+        [
+          800,
+          17781
+        ],
+        [
+          50735,
+          69827
+        ],
+        [
+          109435,
+          128935
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-goal-0.gif": {
+      "input": "fdb586c56cb122a9d23e58bfa1d2e8f46e851ce451e854954df464a713f6d709",
+      "sha256": "061b8916c590d13e328a507502f0003f69f9fbd02409f3206062ab1ba3e05a9d",
+      "frames": [
+        [
+          800,
+          20128
+        ],
+        [
+          63131,
+          82146
+        ],
+        [
+          128755,
+          148651
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-goal-1.gif": {
+      "input": "b2527c3717f590ff9a0291d987f19b73659652ece215e1594591175f8caab434",
+      "sha256": "09b71ab8ed0d2f3db9041b8baddb0d4d7a8b70d061284189ee4f71b47df08a20",
+      "frames": [
+        [
+          800,
+          15904
+        ],
+        [
+          37903,
+          57321
+        ],
+        [
+          80678,
+          100455
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-goal-2.gif": {
+      "input": "32d06333abcfb2d3926b743207a1d40e7df483ae3d8f219dca17c3fe97fa49a7",
+      "sha256": "17623ed202f8720f21339f408a0bd4625acc5ebeaba65048d36afd8d81209a18",
+      "frames": [
+        [
+          800,
+          17109
+        ],
+        [
+          52953,
+          72456
+        ],
+        [
+          107064,
+          125226
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-goal-3.gif": {
+      "input": "07be01acf8a2d7abe5cee19c72e325ef4335c09463665623e2a84b5164474d1b",
+      "sha256": "6673d59e6ad6d32a337f8019fddd142ce2880453726615071b94327a64e28d80",
+      "frames": [
+        [
+          800,
+          19395
+        ],
+        [
+          53723,
+          73220
+        ],
+        [
+          114423,
+          134935
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-talk-edit-0.gif": {
+      "input": "5068e74e1f053a981eade84eb83b976ede483c0067fba227656a3822cbe6e315",
+      "sha256": "7f003b6dea9a0713562c5e0f91ce3727a01ab568be3f042c6a34889c79023fd7",
+      "frames": [
+        [
+          800,
+          19516
+        ],
+        [
+          56867,
+          75848
+        ],
+        [
+          117131,
+          135293
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-talk-edit-1.gif": {
+      "input": "fbc0a02b6256f7d11caab832756f6d2b20a5dcd0632b98a5dfb9c9dfb90833de",
+      "sha256": "90780c2b010f63a230888b206cc3e42bd05f151e23b541fec3ddfe3c35ee31ca",
+      "frames": [
+        [
+          800,
+          13904
+        ],
+        [
+          29767,
+          45542
+        ],
+        [
+          66170,
+          84710
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-talk-edit-2.gif": {
+      "input": "ae72881770bf3f1ad20612aeef3d1a6b2e732654321c83c01702a560fa1b58be",
+      "sha256": "9a0af530471313e49310b5f48f553d2aded696b1fc2f4f7f221a808b352b59d6",
+      "frames": [
+        [
+          800,
+          16600
+        ],
+        [
+          46165,
+          64396
+        ],
+        [
+          98655,
+          117825
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-talk-edit-3.gif": {
+      "input": "48924690841030071b2896b81405da782ab43ace07a2edb013b04efa5aa655fd",
+      "sha256": "7ad98fc7623c1a1063893a901e874af6a7a27410b171be201afa1ce7beb78db3",
+      "frames": [
+        [
+          800,
+          18757
+        ],
+        [
+          47471,
+          65730
+        ],
+        [
+          102471,
+          122079
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-switch-0.gif": {
+      "input": "d6c82aed5e3465d354f5a5cb8cf54a797239226060c93f4f2fd0ba3ca45f3919",
+      "sha256": "938c04a13c75beefcbcea4805b35dae47ea6ef88f13f9ddbb14a837fea19bbe7",
+      "frames": [
+        [
+          800,
+          20281
+        ],
+        [
+          62351,
+          81781
+        ],
+        [
+          122019,
+          141479
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-switch-1.gif": {
+      "input": "de921157392002ebcd25a1ef5fd8dfe54a4c86ee1519cfa42611fb59f4549d9b",
+      "sha256": "f7d23a2ec8d3e0bd207f148ce2d51fa56948091c07a1cbc1cce85babf8503fac",
+      "frames": [
+        [
+          800,
+          16841
+        ],
+        [
+          33274,
+          51529
+        ],
+        [
+          72045,
+          91224
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-switch-2.gif": {
+      "input": "12906073f118362b46029d5918081cd822901a1193d9b697faab327ed9d3f0c9",
+      "sha256": "4642611b7104df485a3ce55260d65c6e4e126275bfe02b24edc9341e53415852",
+      "frames": [
+        [
+          800,
+          20419
+        ],
+        [
+          50529,
+          68685
+        ],
+        [
+          102029,
+          121658
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-switch-3.gif": {
+      "input": "6c33207fb13560d4759fa88734c95da28f5b7b78762766885d74a846c61aea5c",
+      "sha256": "7a8e9a5603f71a25bc60f00c9aedf055418ebe8bad7d6dcf11eee8b8c7a19d65",
+      "frames": [
+        [
+          800,
+          20257
+        ],
+        [
+          54747,
+          75477
+        ],
+        [
+          111482,
+          132674
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-disagree-0.gif": {
+      "input": "9e981517e9a63751ed4c4c5d150ae52c4b253c3541097980d6659d2302ea1ea0",
+      "sha256": "8cb0965bab41d4e1f50c0cd6e074ae526dbeb41b66a9a17ba66e33dd82ed5636",
+      "frames": [
+        [
+          800,
+          19844
+        ],
+        [
+          60403,
+          80161
+        ],
+        [
+          122041,
+          141389
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-disagree-1.gif": {
+      "input": "387c2e0e2a27cf847eaaada8a969e7eb2fe4a8b4af7e730d45bde21a9b4d7b0d",
+      "sha256": "719a3f3055de62ffc37aea6e0423e5b071176e81b41745b8fe9b9d20a27d4b26",
+      "frames": [
+        [
+          800,
+          16039
+        ],
+        [
+          32904,
+          49866
+        ],
+        [
+          71534,
+          90481
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-disagree-2.gif": {
+      "input": "26b2c21e40ce2ecd2a242bea643e4fc10b0f6475a4443e8b1c8c41e93db5760d",
+      "sha256": "7dd5399ae28d8585b15fc3cd874a3228879333871bb26344d376644ebf449a8e",
+      "frames": [
+        [
+          800,
+          19044
+        ],
+        [
+          49871,
+          68049
+        ],
+        [
+          102242,
+          121832
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-disagree-3.gif": {
+      "input": "e9abb0724a757d911668b4d336cf8c7bd2ae7f12bc4a595655f36e2a4ed5f20a",
+      "sha256": "9385bcaece263b5ce29f1a0102b07fe58635526dfaaca520d276d92d892ad8d8",
+      "frames": [
+        [
+          800,
+          20372
+        ],
+        [
+          52828,
+          73052
+        ],
+        [
+          110447,
+          130906
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-handoff-0.gif": {
+      "input": "7b9314a6ebf7a482a2a8e456c73bc1ab061ac9b3c05b4a7a9e1c395283af648a",
+      "sha256": "3b4a99b7de3e4b49130230c183942aee6e066e0569a966c2c0dbe37fb21438dd",
+      "frames": [
+        [
+          800,
+          19730
+        ],
+        [
+          59444,
+          78724
+        ],
+        [
+          119673,
+          139742
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-handoff-1.gif": {
+      "input": "e39975d1906ced9deb96bc1742a04a8499ec5c80caa32d73c53b6e1a0f919e83",
+      "sha256": "2538351118a98badc35c81b5fd94c67b0f39a96dc6a2b234a8a1d1d1b908f8c7",
+      "frames": [
+        [
+          800,
+          16099
+        ],
+        [
+          33364,
+          51479
+        ],
+        [
+          69545,
+          87924
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-handoff-2.gif": {
+      "input": "036695005ecdb38bc0a55d3769dd71dd03b4c71176f75cbb2610e9ec2b472e29",
+      "sha256": "adcd5737107e2f7a0fac14ac3b4be22d3e7f9ff1519905607b0e1cdb68729b35",
+      "frames": [
+        [
+          800,
+          19872
+        ],
+        [
+          51968,
+          71437
+        ],
+        [
+          103615,
+          123241
+        ]
+      ]
+    },
+    "assets/diagram-pair-programming-handoff-3.gif": {
+      "input": "53b24bb027357ea14d3ef45980d6670175b9d6eed5445fa3556480d385e3df5f",
+      "sha256": "7fee63e980220a57712da88dae128c1f5d57ae83ce6ae9561c761752ff070c29",
+      "frames": [
+        [
+          800,
+          20055
+        ],
+        [
+          51712,
+          71447
+        ],
+        [
+          107567,
+          128798
+        ]
+      ]
+    }
+  }
+}

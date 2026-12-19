@@ -23,12 +23,16 @@ export function lessonWorkspace(project: any, providerId: string, documentId: st
     return {version: 1, savedAt: Date.UTC(2026, 11, 13), slices: {workspace: {
         version: 1, project: signature,
         grid: {root: {type: 'branch', data: [{type: 'leaf', data: {
-            id: 'lesson-group', views: ['lesson-source', 'lesson-practice'], activeView: 'lesson-source'
+            id: 'lesson-group', views: ['lesson-source', 'lesson-practice'], activeView: 'lesson-practice'
         }, size: 660}, {type: 'leaf', data: {id: 'lesson-stage', views: ['tw-plus-stage-display'],
             activeView: 'tw-plus-stage-display'}, size: 340}], size: 700}, width: 1000, height: 700, orientation: 'HORIZONTAL'},
         activeGroup: 'lesson-group', editingView: 'lesson-practice',
         panels: {'lesson-source': {kind: 'document', providerId, documentId},
-            'lesson-practice': {kind: 'sprite', name: practiceName, stage: false, section: 0},
+            'lesson-practice': {
+                kind: 'sprite', name: practiceName, stage: false, section: 0,
+                // Keep the first stack below the category bar and fit the practice area on a laptop.
+                pane: {code: {scale: 0.625, x: 0, y: 50}}
+            },
             'tw-plus-stage-display': {kind: 'stage'}},
         stageDrawer: {open: false, selected: false, pinned: false, width: 490}
     }}};

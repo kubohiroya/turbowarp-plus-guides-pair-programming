@@ -11,8 +11,9 @@ export function starPractice(course: string, unit: string, title: string, count 
         repeat(b.argument('個数'), [clone(), block('motion_changexby', {DX: b.argument('間隔')}), b.change('表示した数', 1)])
     ]);
     b.stack([b.key('g'), when(equals(b.read('クローンか'), 0), [arrange(count, 60)])]);
-    if (alternative) b.stack([b.key('h'), when(equals(b.read('クローンか'), 0), [arrange(3, 60)])], 30, 260);
-    b.stack([block('control_start_as_clone'), b.set('クローンか', 1), block('looks_show'), wait(1.8), block('control_delete_this_clone')], 30, 460);
-    b.note('Gのかたまりをコード画面でクリックして実行します。呼び出しの個数と間隔を一つずつ変更して比べます。変数はこのスプライト専用です。');
+    if (alternative) b.stack([b.key('h'), when(equals(b.read('クローンか'), 0), [arrange(3, 60)])], 30, 288);
+    b.stack([block('control_start_as_clone'), b.set('クローンか', 1), block('looks_show'), wait(1.8), block('control_delete_this_clone')], 30, alternative ? 536 : 290);
+    b.note('Gのかたまりをコード画面でクリックして実行します。呼び出しの個数と間隔を一つずつ変更して比べます。変数はこのスプライト専用です。',
+        {x: 411, y: 608, width: 390, height: 162});
     return {builder: b, target: b.target, check: {key: 'g', variables: {'表示した数': count, '最後の個数': count, '最後の間隔': 60}}};
 }

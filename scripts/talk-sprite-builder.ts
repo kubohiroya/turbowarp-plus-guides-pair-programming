@@ -72,8 +72,8 @@ export class SpriteBuilder {
     stack(specs: Block[], x = 30, y = 40) {
         const id = this.sequence(specs, null); if (id) Object.assign(this.target.blocks[id], {x, y}); return id;
     }
-    note(text: string, x = 820, y = 30) {
-        this.target.comments[this.id('note')] = {blockId: null, x, y, width: 270, height: 150, minimized: false, text};
+    note(text: string, bounds: {x: number; y: number; width: number; height: number}) {
+        this.target.comments[this.id('note')] = {blockId: null, ...bounds, minimized: false, text};
     }
 }
 
