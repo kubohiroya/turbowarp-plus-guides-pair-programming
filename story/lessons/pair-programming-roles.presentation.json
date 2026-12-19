@@ -72,6 +72,18 @@
         {
           "label": "機能ガイド：作品フォルダ",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        },
+        {
+          "label": "ペア作業の始め方",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#start"
+        },
+        {
+          "label": "アカウントを追加する",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#accounts"
+        },
+        {
+          "label": "再接続するときの本人確認",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#identity"
         }
       ]
     },
@@ -138,6 +150,18 @@
         {
           "label": "機能ガイド：作品フォルダ",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+        },
+        {
+          "label": "ペア作業の始め方",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#start"
+        },
+        {
+          "label": "アカウントを追加する",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#accounts"
+        },
+        {
+          "label": "再接続するときの本人確認",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#identity"
         }
       ]
     }

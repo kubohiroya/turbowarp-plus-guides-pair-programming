@@ -251,7 +251,7 @@
         {
           "id": "prepare",
           "actor": "pura",
-          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。",
+          "text": "練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -278,6 +278,14 @@
             {
               "label": "機能ガイド：作品フォルダ",
               "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            },
+            {
+              "label": "交代の三つの選択肢",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#switch"
+            },
+            {
+              "label": "休憩から再開する",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#roles"
             }
           ]
         },
@@ -299,7 +307,7 @@
         {
           "id": "practice-1",
           "actor": "moko",
-          "text": "ペア画面で、変更を保持して交代するか、保存・記録して交代するかを選ぶね。別の既存ブランチへ移る方法を使う場合は、その枝名も確認する。",
+          "text": "今の変更を引き継ぐならそのまま交代、ここまでを残すならコミットして交代、別の案を試すならコミットして既存のブランチに移るんだね。今回は口で交代しよう。",
           "placement": {
             "pura": {
               "target": "editor.pair",
@@ -314,7 +322,7 @@
         {
           "id": "practice-2",
           "actor": "pura",
-          "text": "記録する方法では、差分・作者・対象を確認してから進めよう。操作が失敗した場合は役割が変わったか、保存やコミットがどこまで成功したかを結果から読む。",
+          "text": "実際に記録するときは対象と作者を確認してね。ブランチの切り替えに失敗したら、役割が変わっていないことと、先にコミットができていないかを確認しよう。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -329,7 +337,7 @@
         {
           "id": "practice-3",
           "actor": "moko",
-          "text": "交代後のドライバー名と現在の枝を二人で確認するね。新しいドライバーが、個数6のコードと次の作業を説明できたら再開する。",
+          "text": "交代後のドライバー名と現在のブランチを二人で確認するね。新しいドライバーが、個数6のコードと次の作業を説明できたら再開する。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -395,7 +403,7 @@
         {
           "id": "caution-1",
           "actor": "moko",
-          "text": "別タブへ移って自動一時停止した時間は、作業時間と分けられる。戻ったら画面の状態を確認し、明示的に再開する。",
+          "text": "別タブへ移ると休憩になるんだね。画面に戻ったら二人の準備ができたところで「再開」を押すよ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -456,6 +464,14 @@
             {
               "label": "機能ガイド：作品フォルダ",
               "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            },
+            {
+              "label": "交代の三つの選択肢",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#switch"
+            },
+            {
+              "label": "休憩から再開する",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#roles"
             }
           ]
         }

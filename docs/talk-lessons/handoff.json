@@ -110,7 +110,7 @@
         {
           "id": "feature-1",
           "actor": "pura",
-          "text": "次に読む人が再現できるようにしよう。「星の個数を5から6へ変えた。Gを1回押して6個を確認」なら分かるよ。",
+          "text": "次に読む人が再現できるようにしよう。「星の個数を5から6へ変えた。Gのブロックを1回動かして6個を確認」なら分かるよ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -251,7 +251,7 @@
         {
           "id": "prepare",
           "actor": "pura",
-          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。",
+          "text": "練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -278,13 +278,37 @@
             {
               "label": "機能ガイド：作品フォルダ",
               "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            },
+            {
+              "label": "代表者の候補を確認する",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#representative"
+            },
+            {
+              "label": "共同コミットの本文を読む",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#commit"
+            },
+            {
+              "label": "送信するアカウントを確認する",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#push"
+            },
+            {
+              "label": "記録の書き出しと共有",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#privacy"
+            },
+            {
+              "label": "共有端末で利用を終える",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#signout"
+            },
+            {
+              "label": "Web版とDesktop版の利用条件",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#limits"
             }
           ]
         },
         {
           "id": "practice-0",
           "actor": "pura",
-          "text": "この単元の個数6を実行し、結果と未確認の条件を書こう。差分を読み、今回記録する範囲を選ぶ。",
+          "text": "「星を並べる」の個数が6になっていることを確かめて実行し、結果と未確認の条件を書こう。差分を読み、今回記録する範囲を選ぶ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -299,7 +323,7 @@
         {
           "id": "practice-1",
           "actor": "moko",
-          "text": "ペアの作業時間と役割履歴を確認し、コミットに使う代表者・名前・メールを読み合わせるね。途中で記録した区間と、未記録の区間を区別する。",
+          "text": "タイムラインで対象区間と役割を振り返るね。別の変更を後に残すなら、次のコミットにも関係する区間を含めよう。",
           "placement": {
             "pura": {
               "target": "editor.pair",
@@ -314,7 +338,7 @@
         {
           "id": "practice-2",
           "actor": "pura",
-          "text": "共有先へ送る場合は、代表者の接続とpush許可、リポジトリと枝を送信前に確認しよう。開始済みの送信は途中でアカウントを切り替えても送信者が変わるとは限らない。",
+          "text": "実際の記録では代表者が作者とコミッターになるよ。本文に両方の役割と共同作者が載るか確かめよう。プッシュには送る人の権限も必要だよ。",
           "placement": {
             "pura": {
               "target": "editor.account",
@@ -329,7 +353,7 @@
         {
           "id": "practice-3",
           "actor": "moko",
-          "text": "終了時は作業を一時停止し、必要なら個別または全員の接続を解除するね。送信中に解除した場合は、相手側ですでに受理されたか結果を確認する。引き継ぎには変更・確認・次の作業を残す。",
+          "text": "今日は送信しないで、確認した結果と次に試すことをメモするね。実際のペア作業が終わったら終了して、共有端末なら各自の接続も確認するよ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -350,7 +374,7 @@
         {
           "id": "question",
           "actor": "pura",
-          "text": "あとで再現しやすい完了メモは？\nA：Gを一度押して星が6個出た\nB：だいたい直った気がする\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
+          "text": "あとで再現しやすい完了メモは？\nA：Gのブロックを一度動かして星が6個出た\nB：だいたい直った気がする\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -395,7 +419,7 @@
         {
           "id": "caution-1",
           "actor": "moko",
-          "text": "履歴は作業場所ごとに保存される。古い記録をログイン名だけで同一人物と決めつけず、本人情報を確認する。",
+          "text": "記録は作業場所ごとなんだね。二人の時間を振り返るときは休憩を除いて、同じ区間を二重に数えないんだ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -456,6 +480,30 @@
             {
               "label": "機能ガイド：作品フォルダ",
               "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+            },
+            {
+              "label": "代表者の候補を確認する",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#representative"
+            },
+            {
+              "label": "共同コミットの本文を読む",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#commit"
+            },
+            {
+              "label": "送信するアカウントを確認する",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#push"
+            },
+            {
+              "label": "記録の書き出しと共有",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#privacy"
+            },
+            {
+              "label": "共有端末で利用を終える",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#signout"
+            },
+            {
+              "label": "Web版とDesktop版の利用条件",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#limits"
             }
           ]
         }

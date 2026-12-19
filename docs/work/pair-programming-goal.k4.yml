@@ -55,7 +55,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: capability
-        text: 二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。
+        text: 目標を一つの操作と見える結果で決めると、交代した後も同じ条件で試せるよ。ペア作業中なら、その目標をタイムラインのメモに残せるんだ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -65,7 +65,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: やりたいことが増えたね。今回は「Gキーを1回押すと、出てくる星が5個から6個になる」に絞ろう。
+        text: やりたいことが増えたね。今回は「Gのブロックを1回動かすと、出てくる星が5個から6個になる」に絞ろう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -80,7 +80,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         stableId: feature-4
-        text: じゃあ最初にGキーを1回。出てきた星を数えてみる。
+        text: じゃあ最初にGのブロックを1回動かすね。出てきた星を数えてみる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -118,7 +118,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。コードの練習は一人でも認証なしでできる。ペアの記録やアカウント連携には、対応する接続環境とGit管理した作品フォルダ、参加者それぞれのGitHubアカウントが必要だよ。
+        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -153,24 +153,24 @@ scenes:
         stableId: question
         text: |-
           二人で確認しやすい目標は？
-          A：Gを1回押すと星が6個出る
+          A：Gのブロックを1回動かすと星が6個出る
           B：ゲームをいい感じに直す
           自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         stableId: explanation
-        text: A。Gを1回押して、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
+        text: A。Gのブロックを1回動かして、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         stableId: caution-0
-        text: キー操作を試すときは実行画面にフォーカスを移す。作品に別のG処理がある場合は、コードのかたまりをクリックして対象を限定する。
+        text: 講座の再生中は、キーボードを押すと会話が進むことがあるよ。黄色いブロックをクリックすれば、その下につながった処理だけを試せるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         stableId: caution-1
-        text: 「もっとよくする」のような目標だけでは終わりを判断しにくい。入力・対象・期待する結果をそろえる。
+        text: 「Gのブロックを1回動かすと星が6個出た」とメモするよ。いつ交代して、誰がどこまで確かめたかも、作業区間と一緒に振り返れるね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
