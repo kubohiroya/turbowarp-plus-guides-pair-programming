@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: ペアプログラミング：作業の区切りで交代
   summary: 作業の区切りと未記録の変更を確認し、目的に合った交代方法を選べます。
@@ -65,7 +68,17 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: 受け取る前に、今の状態を三つだけ教えて。何を変えた？ 何を確認した？ 次は何をする？
+        text:
+          - "受け取る前に、今の状態を三つだけ教えて。"
+          - span: {text: "何を変えた？", style: keyword}
+          - " "
+          - span: {text: "何を確認した？", style: keyword}
+          - " "
+          - span: {text: "次は何をする？", style: keyword}
+        figure:
+          asset: figure_pair_programming_switch
+          alt: "作業の区切りで交代の説明図"
+          caption: "作業の区切りで交代"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -195,6 +208,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_pair_programming_switch:
+    kind: image
+    file: figures/switch.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: ペアプログラミング：意見が違ったら試す
   summary: 複数の案を一つずつ試し、同じ観測条件で比較して選べます。
@@ -65,7 +68,14 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: ぼくは間隔を少し狭める案。どちらでも6個が収まるか、まずそれぞれの予想を話そう。
+        text:
+          - "ぼくは間隔を少し狭める案。どちらでも6個が収まるか、まず"
+          - span: {text: "それぞれの予想", style: keyword}
+          - "を話そう。"
+        figure:
+          asset: figure_pair_programming_disagree
+          alt: "意見が違ったら試すの説明図"
+          caption: "意見が違ったら試す"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -190,6 +200,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_pair_programming_disagree:
+    kind: image
+    file: figures/disagree.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
