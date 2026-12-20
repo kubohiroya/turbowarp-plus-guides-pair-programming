@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
+import {addGuideNavigation} from './guide-navigation.mjs';
 import {readFile, writeFile, readdir} from 'node:fs/promises';
 import path from 'node:path';
 import {prepareDiagrams} from './diagram-index.mjs';
@@ -41,9 +42,10 @@ export async function buildLessonPages(root: string, course: any, lessons: any[]
 }
 
 export async function recordTalkBuild(root: string, course: any, lessons: any[]) {
+    await addGuideNavigation(root, course.id);
     const output = path.join(root, 'docs/talk-lessons');
     const sha = (bytes: Uint8Array) => createHash('sha256').update(bytes).digest('hex');
-    const sources = ['story/diagrams.tsv', 'story/diagram-frames.json', 'scripts/diagram-index.mjs',
+    const sources = ['scripts/guide-navigation.mjs', 'story/diagrams.tsv', 'story/diagram-frames.json', 'scripts/diagram-index.mjs',
         'story/course.json', ...lessons.flatMap(({entry}: any) => ['story/' + entry.source, 'story/' + entry.presentation]),
         ...['build-talk-lessons.ts', 'build-talk-assets.ts', 'build-lesson-pages.ts', 'lesson-dsl.ts'].map(s => 'scripts/' + s),
         ...['pura-explain.png', 'moko-think.png', 'moko-celebrate.png'].map(s => 'story/assets/' + s),
