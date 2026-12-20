@@ -1,436 +1,436 @@
 {
-  "inputs": "be23371c641193772c8523804dd51460fa97e045b534f1c3e163ba8c8e69358d",
-  "renderer": "9194208b0a08ac000fc4f628148e183c083d3be79df6ba71df5d811628a675bc",
+  "inputs": "e5fba9a55a3268aea57fa99730c683e144340028ee5b7b7312ebd306e9d5889d",
+  "renderer": "f17fb199746d98b5b93704f7a9ec1d63d24cbe6ef8ecd0260e90802c5fdf736e",
   "files": {
     "assets/diagram-pair-programming-roles-0.gif": {
-      "input": "d7843d49bb13a54ae044441dc4513b2d7b8e1b45e4817f394eb9e1baf69d0e06",
-      "sha256": "ff6583f614021f17398ebcd60ec5248acd3c1f167875dfd5d86fef503cc5de7b",
+      "input": "bd090a12f8439e3a3df2027a25d17c0f3b5764c6e271a851994b916416ec9d2b",
+      "sha256": "21a0214033ca1079f15f07fb7660c561d899a9e8a1574b42101e67c8d7d174eb",
       "frames": [
         [
           800,
-          18407
+          18396
         ],
         [
-          58874,
-          77689
+          58921,
+          77725
         ],
         [
-          120858,
-          139017
+          121078,
+          139242
         ]
       ]
     },
     "assets/diagram-pair-programming-roles-1.gif": {
-      "input": "9150f36fc99fdeea607745b20926d8bf32623a20717c24c5e11773997cbf7a58",
-      "sha256": "6713cc877522874a4544a6e871665be777c05807b2e5850118c868be54c1df20",
+      "input": "32d4fbd57b5360e92aaf182e004a5fe729fcbcaaf27ad8b40563e0728097ab28",
+      "sha256": "1df96bc86fd8dd3de64460023d5d6f56869375b05b64d54f24ec032e2f6a9fed",
       "frames": [
         [
           800,
-          16115
+          16913
         ],
         [
-          33280,
-          51599
+          34834,
+          53252
         ],
         [
-          74487,
-          94260
+          72531,
+          91978
         ]
       ]
     },
     "assets/diagram-pair-programming-roles-2.gif": {
-      "input": "fe7249efbc6683e93d0e6984e91cc5ecd18fab380b76e3e8b9cf262ad26fc49a",
-      "sha256": "fdd6c8634d57fb6e7d3ca01cb76eb23013dddf4503b289dec3eae10a15990633",
+      "input": "f745c85f02b3d986318de91dae409455c59545075acf8b4ca87331e57b4bd317",
+      "sha256": "7d0962e3a288c4f3c20663b46f39e4a8cd23d78dfb230b33b5cc97ec8a2155ca",
       "frames": [
         [
           800,
-          15792
+          15639
         ],
         [
-          45665,
-          63483
+          45514,
+          63774
         ],
         [
-          99599,
-          118640
+          98786,
+          118207
         ]
       ]
     },
     "assets/diagram-pair-programming-roles-3.gif": {
-      "input": "fc0c89749ee41e1257f556cc972a64ffdb17137cab08f3f2a1a482753047dea2",
-      "sha256": "1822806accd3daaaa71f2762f590ef404ad231c25bb1594eba9edaa60791b6cf",
+      "input": "27cb47160d46d9a761e0d4b358af9165d24d08d04a279a8ff47455de337ceac1",
+      "sha256": "c66c751a83e422015ce32883281008b7eba2fd8f57b8fbbc4a94b2441247fa43",
       "frames": [
         [
           800,
-          17781
+          16250
         ],
         [
-          50735,
-          69827
+          33605,
+          52199
         ],
         [
-          109435,
-          128935
+          72669,
+          90979
         ]
       ]
     },
     "assets/diagram-pair-programming-goal-0.gif": {
-      "input": "fdb586c56cb122a9d23e58bfa1d2e8f46e851ce451e854954df464a713f6d709",
-      "sha256": "061b8916c590d13e328a507502f0003f69f9fbd02409f3206062ab1ba3e05a9d",
+      "input": "28087b246e6e17c26d3a3fb8171879e489bb1d2dbd62ba5cb550abe06f6e558e",
+      "sha256": "696438ef1268ee8500b181eb60268974bee0e6612144e2efeac9f9398143da32",
       "frames": [
         [
           800,
-          20128
+          19950
         ],
         [
-          63131,
-          82146
+          58507,
+          77558
         ],
         [
-          128755,
-          148651
+          124380,
+          144282
         ]
       ]
     },
     "assets/diagram-pair-programming-goal-1.gif": {
-      "input": "b2527c3717f590ff9a0291d987f19b73659652ece215e1594591175f8caab434",
-      "sha256": "09b71ab8ed0d2f3db9041b8baddb0d4d7a8b70d061284189ee4f71b47df08a20",
+      "input": "5bec34b62f562ad330f323a5b0c5b87260b73c0498bc59f2376d5a16fab41a93",
+      "sha256": "52bc6bea9d8c472cd7369c454bcdd227d31a6c9a3bb16191b4c05f6247476d8f",
       "frames": [
         [
           800,
-          15904
+          16772
         ],
         [
-          37903,
-          57321
+          37783,
+          57331
         ],
         [
-          80678,
-          100455
+          79638,
+          99936
         ]
       ]
     },
     "assets/diagram-pair-programming-goal-2.gif": {
-      "input": "32d06333abcfb2d3926b743207a1d40e7df483ae3d8f219dca17c3fe97fa49a7",
-      "sha256": "17623ed202f8720f21339f408a0bd4625acc5ebeaba65048d36afd8d81209a18",
+      "input": "61557206f2af97b0eb87751df061c6d7b7fa784c975aceebd0fd193c5b694a8f",
+      "sha256": "071f50f8c57a6c1b763ae2c9a2fab0ec917aa7431ea72be4cce1c5737ad6bd07",
       "frames": [
         [
           800,
-          17109
+          18389
         ],
         [
-          52953,
-          72456
+          45726,
+          64272
         ],
         [
-          107064,
-          125226
+          93526,
+          111130
         ]
       ]
     },
     "assets/diagram-pair-programming-goal-3.gif": {
-      "input": "07be01acf8a2d7abe5cee19c72e325ef4335c09463665623e2a84b5164474d1b",
-      "sha256": "6673d59e6ad6d32a337f8019fddd142ce2880453726615071b94327a64e28d80",
+      "input": "128a12538c94013cb1e04197d86f9fbe6759a06b9fcfd7879f80e2ae18d0d2f4",
+      "sha256": "e6e20d2997a0203ad87aaf2d17648824c2fff084d1f3edd571ddab163c15cf2a",
       "frames": [
         [
           800,
-          19395
+          17207
         ],
         [
-          53723,
-          73220
+          37880,
+          56254
         ],
         [
-          114423,
-          134935
+          74357,
+          93033
         ]
       ]
     },
     "assets/diagram-pair-programming-talk-edit-0.gif": {
-      "input": "5068e74e1f053a981eade84eb83b976ede483c0067fba227656a3822cbe6e315",
-      "sha256": "7f003b6dea9a0713562c5e0f91ce3727a01ab568be3f042c6a34889c79023fd7",
+      "input": "59cd9516be7e366cd6542626709146321700e4279a6c6d753eae7bd1c2e8bca2",
+      "sha256": "77a3f19c6c45bf9470f42ee822381f3b8cbd6a971bb025401157867256eaf7e7",
       "frames": [
         [
           800,
           19516
         ],
         [
-          56867,
-          75848
+          56793,
+          75790
         ],
         [
-          117131,
-          135293
+          117113,
+          135275
         ]
       ]
     },
     "assets/diagram-pair-programming-talk-edit-1.gif": {
-      "input": "fbc0a02b6256f7d11caab832756f6d2b20a5dcd0632b98a5dfb9c9dfb90833de",
-      "sha256": "90780c2b010f63a230888b206cc3e42bd05f151e23b541fec3ddfe3c35ee31ca",
+      "input": "56eb8b116c82c3f4ba3f4abaccb5fb2b30c8699781ea170879459427a965424f",
+      "sha256": "a55daeda75bbdf9fa425df602c1668e59b2cd70b156a616c95bbcad44b0ff358",
       "frames": [
         [
           800,
-          13904
+          14681
         ],
         [
-          29767,
-          45542
+          30769,
+          47342
         ],
         [
-          66170,
-          84710
+          64148,
+          82014
         ]
       ]
     },
     "assets/diagram-pair-programming-talk-edit-2.gif": {
-      "input": "ae72881770bf3f1ad20612aeef3d1a6b2e732654321c83c01702a560fa1b58be",
-      "sha256": "9a0af530471313e49310b5f48f553d2aded696b1fc2f4f7f221a808b352b59d6",
+      "input": "ad0f8f79989bf460c74d5e5bc232433f0131bb571fa5692ff116218a71830c14",
+      "sha256": "90562b2cea027313988d132d305dbe071f61f402fb7e944c9c7242f9e97dca40",
       "frames": [
         [
           800,
-          16600
+          17556
         ],
         [
-          46165,
-          64396
+          47779,
+          65864
         ],
         [
-          98655,
-          117825
+          92235,
+          110173
         ]
       ]
     },
     "assets/diagram-pair-programming-talk-edit-3.gif": {
-      "input": "48924690841030071b2896b81405da782ab43ace07a2edb013b04efa5aa655fd",
-      "sha256": "7ad98fc7623c1a1063893a901e874af6a7a27410b171be201afa1ce7beb78db3",
+      "input": "6b7b5d6f8f1cbb6c0e814b960e3b424b8c4aea2c5027278c07ecf5c54185b460",
+      "sha256": "f5d769fbe2f832e851638bfff059e0ae38caedde5b8657dad01250b2122d4d32",
       "frames": [
         [
           800,
-          18757
+          17243
         ],
         [
-          47471,
-          65730
+          33390,
+          51137
         ],
         [
-          102471,
-          122079
+          71074,
+          89494
         ]
       ]
     },
     "assets/diagram-pair-programming-switch-0.gif": {
-      "input": "d6c82aed5e3465d354f5a5cb8cf54a797239226060c93f4f2fd0ba3ca45f3919",
-      "sha256": "938c04a13c75beefcbcea4805b35dae47ea6ef88f13f9ddbb14a837fea19bbe7",
+      "input": "fcc2f842428c61af7eb6b0118b438d357aeb1337b17b4aad41708b02bf2fcbd4",
+      "sha256": "2a0810cc34ad54f4587309f033600121021e4d6bbc18e19a8747801912d5a19d",
       "frames": [
         [
           800,
-          20281
+          21883
         ],
         [
-          62351,
-          81781
+          34083,
+          56122
         ],
         [
-          122019,
-          141479
+          86365,
+          105961
         ]
       ]
     },
     "assets/diagram-pair-programming-switch-1.gif": {
-      "input": "de921157392002ebcd25a1ef5fd8dfe54a4c86ee1519cfa42611fb59f4549d9b",
-      "sha256": "f7d23a2ec8d3e0bd207f148ce2d51fa56948091c07a1cbc1cce85babf8503fac",
+      "input": "7665e1ad71a4c973c306006b0ca2ab3e54740cb7259d13b518e5aea2bd886f79",
+      "sha256": "8bdf2b88f02200e16c332c5be45b8a67e3bd84d3d89da7947b399bda6d21ee4f",
       "frames": [
         [
           800,
-          16841
+          15870
         ],
         [
-          33274,
-          51529
+          30494,
+          48558
         ],
         [
-          72045,
-          91224
+          64666,
+          83583
         ]
       ]
     },
     "assets/diagram-pair-programming-switch-2.gif": {
-      "input": "12906073f118362b46029d5918081cd822901a1193d9b697faab327ed9d3f0c9",
-      "sha256": "4642611b7104df485a3ce55260d65c6e4e126275bfe02b24edc9341e53415852",
+      "input": "10fd7a939ff940a1bbbe7b58c571c9e6a9a31dc2bd1aae7b6b0c359b8514ab87",
+      "sha256": "7ada735f070e5c8d0574f073a168d27bfa6d9b2e43c2480429047500454c984d",
       "frames": [
         [
           800,
-          20419
+          18456
         ],
         [
-          50529,
-          68685
+          47696,
+          65348
         ],
         [
-          102029,
-          121658
+          95183,
+          113434
         ]
       ]
     },
     "assets/diagram-pair-programming-switch-3.gif": {
-      "input": "6c33207fb13560d4759fa88734c95da28f5b7b78762766885d74a846c61aea5c",
-      "sha256": "7a8e9a5603f71a25bc60f00c9aedf055418ebe8bad7d6dcf11eee8b8c7a19d65",
+      "input": "da4de2f17a08f006782aec64ce9aeaed687a0ef4d6456629204ea0105fa266eb",
+      "sha256": "aa178a3e3c64a406826b0e6166059279dc277d2e621f2bdf29ca1ed91a88a3e7",
       "frames": [
         [
           800,
-          20257
+          18054
         ],
         [
-          54747,
-          75477
+          35804,
+          55318
         ],
         [
-          111482,
-          132674
+          76454,
+          95820
         ]
       ]
     },
     "assets/diagram-pair-programming-disagree-0.gif": {
-      "input": "9e981517e9a63751ed4c4c5d150ae52c4b253c3541097980d6659d2302ea1ea0",
-      "sha256": "8cb0965bab41d4e1f50c0cd6e074ae526dbeb41b66a9a17ba66e33dd82ed5636",
+      "input": "042c560fbf28e4bc1b29d83c993b7e09857ee71ebfd8d082d73d354bb697b544",
+      "sha256": "5706e979abb196b1930c237b60a5e8eddb84993436d0228354e84f61e231dbfc",
       "frames": [
         [
           800,
-          19844
+          16590
         ],
         [
-          60403,
-          80161
+          28618,
+          46494
         ],
         [
-          122041,
-          141389
+          56681,
+          74719
         ]
       ]
     },
     "assets/diagram-pair-programming-disagree-1.gif": {
-      "input": "387c2e0e2a27cf847eaaada8a969e7eb2fe4a8b4af7e730d45bde21a9b4d7b0d",
-      "sha256": "719a3f3055de62ffc37aea6e0423e5b071176e81b41745b8fe9b9d20a27d4b26",
+      "input": "4c8428a6b204794d7be274098c19ad285f063c36728b2529a30ec40fbef488d4",
+      "sha256": "d029f226badd62a9efc55ec9c940f4d5faba482b0d8f9bdb5a37825419b5ec1b",
       "frames": [
         [
           800,
-          16039
+          15438
         ],
         [
-          32904,
-          49866
+          30682,
+          47600
         ],
         [
-          71534,
-          90481
+          64472,
+          82838
         ]
       ]
     },
     "assets/diagram-pair-programming-disagree-2.gif": {
-      "input": "26b2c21e40ce2ecd2a242bea643e4fc10b0f6475a4443e8b1c8c41e93db5760d",
-      "sha256": "7dd5399ae28d8585b15fc3cd874a3228879333871bb26344d376644ebf449a8e",
+      "input": "0eda1ed812878e3b03a1289e20042c4fc11ad11ddd34ce81c0c4a379a1c93a83",
+      "sha256": "f9c0c00798b2a969ec5f9a3c7df541a971d56cbe248a6abf1733a8dabe33204c",
       "frames": [
         [
           800,
-          19044
+          17583
         ],
         [
-          49871,
-          68049
+          46832,
+          64564
         ],
         [
-          102242,
-          121832
+          98805,
+          118148
         ]
       ]
     },
     "assets/diagram-pair-programming-disagree-3.gif": {
-      "input": "e9abb0724a757d911668b4d336cf8c7bd2ae7f12bc4a595655f36e2a4ed5f20a",
-      "sha256": "9385bcaece263b5ce29f1a0102b07fe58635526dfaaca520d276d92d892ad8d8",
+      "input": "82b310402a0047fbf88c217b5cd86c7cf0bae8faa6230fa3e76d03fee8cc8ca8",
+      "sha256": "73d0a8fc49927a60cac26a9028e68c8584a56d766477446096004f9c021e444e",
       "frames": [
         [
           800,
-          20372
+          17814
         ],
         [
-          52828,
-          73052
+          35187,
+          53670
         ],
         [
-          110447,
-          130906
+          75186,
+          93337
         ]
       ]
     },
     "assets/diagram-pair-programming-handoff-0.gif": {
-      "input": "7b9314a6ebf7a482a2a8e456c73bc1ab061ac9b3c05b4a7a9e1c395283af648a",
-      "sha256": "3b4a99b7de3e4b49130230c183942aee6e066e0569a966c2c0dbe37fb21438dd",
+      "input": "057379117159ac8cba89d45d5700795ac4765639989dc1772c3deaa17d8fc93c",
+      "sha256": "a95431c1e1834e3c0b21da61bed57093960197e8e191db67af5d8017d3dd15b4",
       "frames": [
         [
           800,
-          19730
+          19751
         ],
         [
-          59444,
-          78724
+          59490,
+          78793
         ],
         [
-          119673,
-          139742
+          119865,
+          139951
         ]
       ]
     },
     "assets/diagram-pair-programming-handoff-1.gif": {
-      "input": "e39975d1906ced9deb96bc1742a04a8499ec5c80caa32d73c53b6e1a0f919e83",
-      "sha256": "2538351118a98badc35c81b5fd94c67b0f39a96dc6a2b234a8a1d1d1b908f8c7",
+      "input": "77bdb484db2ca0c30e161a302d5e104a17a286217a152cd78fcc9b9e180683d0",
+      "sha256": "66c7bcf045c00836ad541638a2ebdc5da3877ae6e37006504ba4d07b685ba812",
       "frames": [
         [
           800,
-          16099
+          16154
         ],
         [
-          33364,
-          51479
+          32755,
+          50571
         ],
         [
-          69545,
-          87924
+          68201,
+          86618
         ]
       ]
     },
     "assets/diagram-pair-programming-handoff-2.gif": {
-      "input": "036695005ecdb38bc0a55d3769dd71dd03b4c71176f75cbb2610e9ec2b472e29",
-      "sha256": "adcd5737107e2f7a0fac14ac3b4be22d3e7f9ff1519905607b0e1cdb68729b35",
+      "input": "07b3fbae71db45d5badd34b680ac2f25295398d2882a3fdebbeeb550a1e65660",
+      "sha256": "6198a7cf12682ebef8786a42f397779ed2c255be8d4785028c0b6ce3d6edbd20",
       "frames": [
         [
           800,
-          19872
+          19687
         ],
         [
-          51968,
-          71437
+          51261,
+          70194
         ],
         [
-          103615,
-          123241
+          104678,
+          124131
         ]
       ]
     },
     "assets/diagram-pair-programming-handoff-3.gif": {
-      "input": "53b24bb027357ea14d3ef45980d6670175b9d6eed5445fa3556480d385e3df5f",
-      "sha256": "7fee63e980220a57712da88dae128c1f5d57ae83ce6ae9561c761752ff070c29",
+      "input": "1b5cfe30625ffd399616fecc133141ccae204b2c95f184adc8a096d4f1d96562",
+      "sha256": "9a2692bffc94eb427f1c9137e064b3420a5c5cb0b24ab7d0ccd9437db18b540c",
       "frames": [
         [
           800,
-          20055
+          17652
         ],
         [
-          51712,
-          71447
+          34559,
+          52701
         ],
         [
-          107567,
-          128798
+          73613,
+          92874
         ]
       ]
     }
