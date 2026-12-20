@@ -4,6 +4,7 @@
   "course": "pair-programming",
   "lessons": 6,
   "sources": {
+    "story/assessment-checks.json": "e652d4c3155bc4d9cb001e8f8cdfd56dc0fadb5dca86884fc982ddf961b603e0",
     "scripts/guide-navigation.mjs": "be2490102128d4be70ecb305ce4119b892103891ba6bad480d0a768472956080",
     "story/diagrams.tsv": "e5fba9a55a3268aea57fa99730c683e144340028ee5b7b7312ebd306e9d5889d",
     "story/diagram-frames.json": "a0b3a52beda48d37a7e282656b384584891689d079cea41b56914084bfd1165f",
@@ -24,7 +25,7 @@
     "story/lessons/pair-programming-handoff.presentation.json": "63cddc7ca4a69d7fbf4b96df3b8876967110ac1bf57f7062202b5dba41eed968",
     "scripts/build-talk-lessons.ts": "8fe6fce25d095761f0bf4f9f681bf8cb272cb1de84c377ad8b1dae7ff2b95c4e",
     "scripts/build-talk-assets.ts": "5dc575a1fe790eeb380a013124b092877fd728348b319a95bf6895e514ba642b",
-    "scripts/build-lesson-pages.ts": "ae6fac4c73fb943fcb33de11d8629944210729cb379a63f900d27aa6176671bc",
+    "scripts/build-lesson-pages.ts": "4d3a418e55e87d22e5c67e5b3a811605ce9cf50d50aa7ac066b5244923a86e9e",
     "scripts/lesson-dsl.ts": "3fa63da96b8fc97692d6978891d200fde74a38b34f1b038faa642dc425a24f1b",
     "story/assets/pura-explain.png": "dba18c3e6a36ad4878ea00ef523facffec7242d4a045935d491852ccd17068c4",
     "story/assets/moko-think.png": "e63c011190b84cdc3acd0edc1737cde517c068e94cebe772e905f81203306831",
@@ -34,12 +35,12 @@
     "exercises/talk/practice.ts": "5c8e65fd9e135868f0fbb998aff7f6ab4a175f7942843dd3909da78c8202919b"
   },
   "files": {
-    "../practice-guide.html": "624bfc5dcbf0471fac34288ddecce5571c214a90a97766f7d2a63c81220eda48",
-    "../learning-path.html": "973f85b6e52cc1d7023a80c064451b0259b55b25b0541501fb1c0079c17657be",
+    "../practice-guide.html": "2ed61c4628424c05a2814b55084a8f8bcfee7dc7a3c6158091bb37c59d19e197",
+    "../learning-path.html": "28d9b57508a8856b37a20e887f5e4773c82c14bd2d1c657d9e41b593cf1ad93c",
     "diagram-index.js": "06c07dd598753a8385b68a3a46481b107eb8803a4be1b78cd48224a05628d69f",
     "diagram-index.css": "b70f93352b013233fd21de2c9ddfe6066efdc779af08651eb22341364e723b0c",
     "index.json": "8fe9e3b385cdd40ce986626adba7d4a797a035b8ded5a81f2140c7ed01ba9bd3",
-    "index.html": "e1b6deb6114d1c6d61812c04800b0ea6d1b482d3416b8b8c6c13d0fbc8258f05",
+    "index.html": "f89419f70f23c339cde8d8720091b9a17a21172a3109075e8f56b8a7f04c53de",
     "../index.html": "0100d3d0a4f8c4b7d3f8e2781fed38fc4493ca8b82af41bf80fad70bf33f0a53",
     "practice-checks.json": "b0043e9ff4ecebfb0e258392b2975dd461a63805514cc0499973d3ecd6d75f39",
     "roles.json": "92ac25f184d452db1cf9e938857d68e7c1febda2e8b91fc681646e095eb7dfdd",

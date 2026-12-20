@@ -1,0 +1,8 @@
+{
+  "pair-programming-roles": "同じ練習コードを使い、ドライバー・ナビゲーター・代表者・接続中の人が何を担当するか説明する。",
+  "pair-programming-goal": "星6個を目標に、変更前の数と期待値、二人で使う確認方法を記録する。",
+  "pair-programming-talk-edit": "変更箇所を先に説明して相手が確認し、実測が合わない場合に伝える内容を書く。",
+  "pair-programming-switch": "交代前の未記録変更と交代後の担当・ブランチ・再開する作業を確認する。模擬と実接続を区別する。",
+  "pair-programming-disagree": "同じ初期状態で二案を試し、同じ基準で比較して採用した理由を書く。",
+  "pair-programming-handoff": "作業結果・参加者・未確認・共有の可否を引き継ぎメモにする。"
+}
