@@ -69,12 +69,14 @@ function board() {
 const blankCostume = strToU8('<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"/>');
 
 /** Targets the Editor Guide registers (turbowarp-plus-editor-guide src/host.tsx); other names would show as unavailable. */
-// Editor Guide 0.11.0 targets (turbowarp-plus-editor-guide src/targets.ts).
+// Editor Guide 0.12.0 targets (turbowarp-plus-editor-guide src/targets.ts, plus code.zoom in src/point.ts).
 export const guideTargets = new Set(['editor.fileMenu', 'editor.editMenu', 'editor.codeMenu', 'editor.logo',
-    'editor.projectTitle', 'editor.runView', 'editor.pair', 'editor.account', 'editor.greenFlag', 'sprite.list',
-    'sprite.search', 'drawer.projectFolder', 'drawer.gitHistory', 'drawer.agents', 'project.search', 'panel.layout',
-    'panel.code', 'panel.functions', 'panel.calls', 'panel.costumes', 'panel.sounds', 'panel.variables',
-    'panel.messages', 'palette.categories', 'palette.variables', 'palette.menu', 'code.find', 'code.workspace']);
+    'editor.projectTitle', 'editor.runView', 'editor.stage', 'editor.runMenu', 'editor.displayMenu',
+    'editor.sourceTab', 'palette.events', 'palette.guide', 'tutorial.references', 'tutorial.notes',
+    'tutorial.toggle', 'editor.pair', 'editor.account', 'editor.greenFlag', 'sprite.list', 'sprite.search',
+    'drawer.projectFolder', 'drawer.gitHistory', 'drawer.agents', 'project.search', 'panel.layout', 'panel.code',
+    'panel.functions', 'panel.calls', 'panel.costumes', 'panel.sounds', 'panel.variables', 'panel.messages',
+    'palette.categories', 'palette.variables', 'palette.menu', 'code.find', 'code.workspace', 'code.zoom']);
 
 /** Keep broadcast identities separate when several practice sprites share a course. */
 export function isolatePractice(target: any, prefix: string) {
