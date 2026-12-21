@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
+        anchor: want
         text: 交代ボタンを押したら、途中の変更がなくなるのではと心配になった。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 変更を保つだけの交代と、記録してからの交代を選びたいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: そう。次の人が作業状態を理解してから交代したい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 作業の区切りと未記録の変更を確認し、目的に合った交代方法を選べます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: そろそろ交代？ はい、どうぞ！ たぶん何か変えたので見てね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "受け取る前に、今の状態を三つだけ教えて。"
           - span: {text: "何を変えた？", style: keyword}
@@ -82,42 +82,42 @@ scenes:
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-2
+        anchor: feature-2
         text: 個数を6にした。Gで出現を数えた。次は、星が重なるなら間隔を見直す。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-3
+        anchor: feature-3
         text: 助かる。ではプラがドライバー、モコがナビゲーター。修正は試運転まで終わったから、ここで交代しやすいね。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-4
+        anchor: feature-4
         text: 今度はぼくが「間隔を触ると個数も変わりそう？」って確認する係。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-5
+        anchor: feature-5
         text: もし調査の途中なら、どこまで分かったかを伝える。「まだ再現できていない」も大事な情報だよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-6
+        anchor: feature-6
         text: 時間で交代してもいい？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-7
+        anchor: feature-7
         text: 「役割を交代」には、そのまま続ける、記録してから交代する、記録して既存ブランチへ切り替える、の三つがあるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-8
+        anchor: feature-8
         text: 渡すのはマウスだけじゃない。現在地も一緒に渡すんだ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「作業の区切りで交代」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -130,27 +130,27 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         text: この単元は個数6から始まるよ。Gのかたまりを実行して数と間隔60を確認し、残っている作業を二人で説明しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: 今の変更を引き継ぐならそのまま交代、ここまでを残すならコミットして交代、別の案を試すならコミットして既存のブランチに移るんだね。今回は口で交代しよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 実際に記録するときは対象と作者を確認してね。ブランチの切り替えに失敗したら、役割が変わっていないことと、先にコミットができていないかを確認しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 交代後のドライバー名と現在のブランチを二人で確認するね。新しいドライバーが、個数6のコードと次の作業を説明できたら再開する。
         waitFor: advance
     - goto: more
@@ -163,7 +163,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           役割を交代するとき、先に何を渡す？
           A：変更・確認結果・次の一手
@@ -172,28 +172,28 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: A。作業の状態を短く共有すると、操作を受け取った人が同じ目標を続けられる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 交代に失敗しても、その前に成功したコミットまで消えるとは限らない。結果を確認せず同じ記録を重ねない。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: 別タブへ移ると休憩になるんだね。画面に戻ったら二人の準備ができたところで「再開」を押すよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-2
+        anchor: caution-2
         text: 代表者や選択中のアカウントの変更は役割交代と別。過去のコミットの作者を書き換える操作ではない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           作業の切れ目で交代する
