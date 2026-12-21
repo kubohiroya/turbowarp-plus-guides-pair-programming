@@ -1,9 +1,12 @@
 // SPDX-License-Identifier: MPL-2.0
 // Shared authoring helpers; lesson text and exercises stay in their owning course.
+import assert from 'node:assert/strict';
 export interface Block {opcode: string; inputs?: Record<string, unknown>; fields?: Record<string, unknown[]>;
-    mutation?: Record<string, unknown>; shadow?: boolean}
+    mutation?: Record<string, unknown>; shadow?: boolean; id?: string}
 export const block = (opcode: string, inputs: Record<string, unknown> = {}, fields: Record<string, unknown[]> = {},
     extra: Partial<Block> = {}): Block => ({opcode, inputs, fields, ...extra});
+/** Give a block a stable ID so a lesson line can point at it (`point: {block: id}`). */
+export const named = (id: string, spec: Block): Block => ({...spec, id});
 
 export class SpriteBuilder {
     target: any;
@@ -37,17 +40,21 @@ export class SpriteBuilder {
     key(value = 'g') {return block('event_whenkeypressed', {}, {KEY_OPTION: [value, null]});}
     say(value: unknown) {return block('looks_say', {MESSAGE: value});}
     argument(name: string) {return block('argument_reporter_string_number', {}, {VALUE: [name, null]});}
-    procedure(name: string, args: string[], defaults: Array<string | number>, body: Block[], x = 420, y = 40) {
-        const ids = args.map((_, i) => this.prefix + '-argument-' + name + '-' + i);
+    procedure(name: string, args: string[], defaults: Array<string | number>, body: Block[], x = 420, y = 40,
+        names: {definition?: string; inputs?: string[]} = {}) {
+        assert.ok(!names.inputs || names.inputs.length === args.length, name + ': one input name per argument');
+        const ids = names.inputs ?? args.map((_, i) => this.prefix + '-argument-' + name + '-' + i);
         const proccode = name + args.map(() => ' %s').join('');
         const mutation = {tagName: 'mutation', children: [], proccode, argumentids: JSON.stringify(ids), warp: 'false'};
         const prototype = block('procedures_prototype', Object.fromEntries(args.map((arg, i) => [ids[i], {...this.argument(arg), shadow: true}])), {},
             {shadow: true, mutation: {...mutation, argumentnames: JSON.stringify(args), argumentdefaults: JSON.stringify(defaults)}});
-        this.stack([block('procedures_definition', {custom_block: prototype}), ...body], x, y);
+        const definition = block('procedures_definition', {custom_block: prototype});
+        this.stack([names.definition ? named(names.definition, definition) : definition, ...body], x, y);
         return (...values: unknown[]) => block('procedures_call', Object.fromEntries(ids.map((id, i) => [id, values[i]])), {}, {mutation});
     }
     private compile(spec: Block, parent: string | null): string {
-        const id = this.id();
+        const id = spec.id ?? this.id();
+        assert.ok(!this.target.blocks[id], 'Duplicate block ID: ' + id);
         const result: any = {opcode: spec.opcode, next: null, parent, inputs: {}, fields: spec.fields || {}, shadow: !!spec.shadow, topLevel: parent === null};
         if (spec.mutation) result.mutation = spec.mutation;
         this.target.blocks[id] = result;

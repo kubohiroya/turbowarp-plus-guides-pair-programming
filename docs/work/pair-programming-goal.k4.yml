@@ -90,6 +90,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-4
+        point: {block: key}
         text: じゃあ最初にGのブロックを1回動かすね。出てきた星を数えてみる。
         waitFor: advance
     - Pura.say:
@@ -128,6 +129,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: prepare
+        point: {block: key}
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
@@ -138,11 +140,13 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-1
+        point: {block: key}
         text: 変更前のGをクリックし、表示した数5・間隔60をナビゲーターが読み上げるね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
+        point: {block: call, input: count}
         text: ドライバーが呼び出しの5を6へ変更しよう。ナビゲーターは定義の中身や間隔まで変えていないか見る。
         waitFor: advance
     - Moko.say:

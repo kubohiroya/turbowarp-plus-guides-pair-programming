@@ -252,6 +252,9 @@
           "id": "prepare",
           "actor": "pura",
           "text": "練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -309,6 +312,10 @@
           "id": "practice-0",
           "actor": "pura",
           "text": "「星を並べる」の個数が6になっていることを確かめて実行し、結果と未確認の条件を書こう。差分を読み、今回記録する範囲を選ぶ。",
+          "point": {
+            "block": "call",
+            "input": "count"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

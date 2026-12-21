@@ -141,6 +141,7 @@
           "id": "feature-3",
           "actor": "pura",
           "text": "上のペアボタンの横に、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。",
+          "point": "editor.pair",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -171,6 +172,9 @@
           "id": "feature-5",
           "actor": "pura",
           "text": "変えたら黄色いGのブロックを一度クリックしよう。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -252,6 +256,9 @@
           "id": "prepare",
           "actor": "pura",
           "text": "練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -304,6 +311,10 @@
           "id": "practice-1",
           "actor": "moko",
           "text": "ドライバーが講座用スプライトを選び、Gの呼び出しの最初の数値を指してから変更するね。",
+          "point": {
+            "block": "call",
+            "input": "count"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -319,6 +330,9 @@
           "id": "practice-2",
           "actor": "pura",
           "text": "ナビゲーターは変更した入力欄と定義の対応を読み、Gを一回実行して表示した数6を確認しよう。",
+          "point": {
+            "block": "def"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -385,6 +399,7 @@
           "id": "caution-0",
           "actor": "pura",
           "text": "上の名前が省略されていたら、ボタンにポインターを合わせて二人の役割を見よう。休憩の印が出ていたら、再開してから続きを話そう。",
+          "point": "editor.pair",
           "placement": {
             "pura": {
               "target": "code.workspace",

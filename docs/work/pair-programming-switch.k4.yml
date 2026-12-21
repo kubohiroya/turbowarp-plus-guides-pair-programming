@@ -131,11 +131,13 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: prepare
+        point: {block: key}
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
+        point: {block: key}
         text: この単元は個数6から始まるよ。Gのかたまりを実行して数と間隔60を確認し、残っている作業を二人で説明しよう。
         waitFor: advance
     - Moko.say:
@@ -151,6 +153,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
+        point: editor.pair
         text: 交代後のドライバー名と現在のブランチを二人で確認するね。新しいドライバーが、個数6のコードと次の作業を説明できたら再開する。
         waitFor: advance
     - goto: more

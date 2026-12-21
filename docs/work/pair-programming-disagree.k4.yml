@@ -95,6 +95,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-5
+        point: {block: call, input: gap}
         text: 何が効いたか分からなくなるよ。まず間隔だけ60から50にしてGで試す。次に値を戻し、開始位置だけ試す。
         waitFor: advance
     - Moko.say:
@@ -128,21 +129,25 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: prepare
+        point: {block: key}
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
+        point: {block: key}
         text: 個数6・間隔60のGを実行し、どの星が見切れるかを二人で確認しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
+        point: {block: call, input: gap}
         text: 間隔だけを60から50へ変えて実行するね。個数と開始位置を変えず、両端が見えるか記録する。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
+        point: {block: def}
         text: 間隔を60へ戻してから、定義の開始位置x=-40を別の値へ変えて試そう。同時に二か所を変えない。
         waitFor: advance
     - Moko.say:
