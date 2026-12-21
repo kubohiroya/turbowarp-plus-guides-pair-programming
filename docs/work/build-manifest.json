@@ -27,7 +27,7 @@
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
     "scripts/kamishibai-loader.ts": "779d7308f028f49beef6f6dde9198f88c717cabd03559b99f68e58c868f502d4",
-    "scripts/build-dsl-lessons.ts": "d57f29a05535bae84c12cb5ce6cfba248d6a0d11cd68601efca7d1e439bde651",
+    "scripts/build-dsl-lessons.ts": "1cf696694b119c05e6cab47c608f7f87ccaa35af4f4d1240cfadf81be9c0005a",
     "scripts/lesson-dsl.ts": "34542fcc5a92855cd891c7447fa8cbe6c0a2f693c798cd2d36021142478b734b",
     "story/course.json": "828422c492a3729fb24c000673b05378fe6ddf0acf8d71482e415d06356d501a",
     "story/lessons/pair-programming-roles.k4.yml": "db2a5e04e29c37c770d0cf2663406304def6ba97fb8afefa79e38b2bda28bbd5",
