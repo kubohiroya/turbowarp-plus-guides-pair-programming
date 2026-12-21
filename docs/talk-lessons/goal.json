@@ -156,6 +156,9 @@
           "id": "feature-4",
           "actor": "moko",
           "text": "じゃあ最初にGのブロックを1回動かすね。出てきた星を数えてみる。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -252,6 +255,9 @@
           "id": "prepare",
           "actor": "pura",
           "text": "練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -304,6 +310,9 @@
           "id": "practice-1",
           "actor": "moko",
           "text": "変更前のGをクリックし、表示した数5・間隔60をナビゲーターが読み上げるね。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -319,6 +328,10 @@
           "id": "practice-2",
           "actor": "pura",
           "text": "ドライバーが呼び出しの5を6へ変更しよう。ナビゲーターは定義の中身や間隔まで変えていないか見る。",
+          "point": {
+            "block": "call",
+            "input": "count"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

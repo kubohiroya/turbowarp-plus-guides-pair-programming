@@ -95,6 +95,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-5
+        point: editor.account
         text: ドライバーは操作の意図を話し、ナビゲーターは確認する。右上のアバターからアカウントも管理できるよ。
         waitFor: advance
     - Moko.say:
@@ -105,6 +106,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-7
+        point: {block: key}
         text: 講座用スプライトの黄色い帽子から、星を並べる呼び出しまでたどろう。
         waitFor: advance
     - Moko.say:
@@ -128,11 +130,13 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
+        point: {block: key}
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         stableId: practice-0
+        point: editor.pair
         text: 練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。
         waitFor: advance
     - Moko.say:
@@ -143,11 +147,13 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: practice-2
+        point: editor.pair
         text: 「ペアプロ」でドライバーとナビゲーターを選び、開始したら上の名前を見よう。参加するだけならプッシュ用に接続する必要はないよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         stableId: practice-3
+        point: {block: call}
         text: 講座用スプライトのGの帽子から「星を並べる 5 60」まで、ナビゲーターが場所を説明し、ドライバーが選ぶね。実行して5個になるか二人で確認する。
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる

@@ -68,6 +68,10 @@ function board() {
 /** The Heading actor starts blank; setText replaces its skin with the rendered heading. */
 const blankCostume = strToU8('<svg xmlns="http://www.w3.org/2000/svg" width="2" height="2"/>');
 
+/** Targets the Editor Guide registers (turbowarp-plus-editor-guide src/host.tsx); other names would show as unavailable. */
+export const guideTargets = new Set(['editor.fileMenu', 'editor.pair', 'editor.account', 'editor.greenFlag',
+    'sprite.list', 'project.search', 'code.find', 'code.workspace']);
+
 /** Keep broadcast identities separate when several practice sprites share a course. */
 export function isolatePractice(target: any, prefix: string) {
     const ids = new Map<string, string>();
@@ -121,17 +125,33 @@ export async function buildDslLessons() {
         stage.costumes.push(addAsset('board', board(), 'svg', [240, 180]));
         stage.currentCostume = stage.costumes.length - 1;
         Object.entries(job.waits).forEach(([message, spec], i) => installWait(stage, message, spec, i));
-        const spriteFiles = new Set<string>();
+        // The same sprite can serve several units. Bind cues to its actual isolated block IDs.
+        const spriteFiles = new Map<string, {name: string; prefix: string}>();
+        const guides = new Map<string, {name: string; prefix: string}>();
         for (const lesson of job.lessons) {
             const filename = lesson.manifest.sprite;
-            if (spriteFiles.has(filename)) continue;
-            spriteFiles.add(filename);
-            const archive = unzipSync(await readFile(path.join(root, 'docs/talk-lessons', filename)));
-            let sprite = JSON.parse(strFromU8(archive['sprite.json']));
-            if (job.combined) sprite = isolatePractice(sprite, lesson.entry.id + ':');
-            sprite.visible = false;
-            for (const [file, data] of Object.entries(archive)) if (file !== 'sprite.json') files[file] = data;
-            project.targets.push(sprite);
+            if (!spriteFiles.has(filename)) {
+                const archive = unzipSync(await readFile(path.join(root, 'docs/talk-lessons', filename)));
+                const source = JSON.parse(strFromU8(archive['sprite.json']));
+                const prefix = job.combined ? lesson.entry.id + ':' : '';
+                spriteFiles.set(filename, {name: source.name, prefix});
+                const sprite = prefix ? isolatePractice(source, prefix) : source;
+                sprite.visible = false;
+                for (const [file, data] of Object.entries(archive)) if (file !== 'sprite.json') files[file] = data;
+                project.targets.push(sprite);
+            }
+            const binding = spriteFiles.get(filename)!;
+            for (const section of lesson.manifest.sections) for (const {point} of section.steps) {
+                if (point === undefined) continue;
+                if (typeof point === 'string') assert.ok(guideTargets.has(point), lesson.entry.id + ': unknown guide target ' + point);
+                else {
+                    const target = project.targets.find((t: any) => t.name === binding.name);
+                    const block = target.blocks[binding.prefix + point.block];
+                    assert.ok(block && (!point.input || Object.hasOwn(block.inputs, point.input)),
+                        lesson.entry.id + ': missing practice block or input ' + JSON.stringify(point));
+                }
+                guides.set(lesson.entry.id, binding);
+            }
         }
         const practiceName = project.targets[1].name;
         for (const [actor, costume, filename] of [['Pura', 'PuraExplain', 'pura-explain.png'], ['Moko', 'MokoThink', 'moko-think.png']]) {
@@ -164,6 +184,19 @@ export async function buildDslLessons() {
                 dsl4NarrativeControl: true, dsl4TurboWarpActionSurface: true, dsl4SpeechAdvanceTypewriter: true},
             replaceExisting: true, distributionProfile: 'source', embeddedSourceDocuments: true});
         const built = unzipSync(result.bytes), builtProject = JSON.parse(strFromU8(built['project.json']));
+        if (guides.size) {
+            // Lines with `point` turn on the popout guide for this practice sprite.
+            const comments = Object.values(builtProject.targets[0].comments) as {text: string}[];
+            const marker = ' // _twconfig_';
+            const comment = comments.find(c => c.text.split('\n').some(line => line.endsWith(marker)));
+            assert.ok(comment, 'Missing chat configuration');
+            comment.text = comment.text.split('\n').map(line => {
+                if (!line.endsWith(marker)) return line;
+                const config = JSON.parse(line.slice(0, -marker.length));
+                config.plusPresentation.guidePractices = Object.fromEntries(guides);
+                return JSON.stringify(config) + marker;
+            }).join('\n');
+        }
         builtProject.extensionStorage.kubohiroyakamishibai4.components.kubohiroyakamishibairuntime4.application.startup = 'story';
         bindRuntime(builtProject, playback);
         built['project.json'] = strToU8(JSON.stringify(builtProject));

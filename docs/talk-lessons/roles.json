@@ -171,6 +171,7 @@
           "id": "feature-5",
           "actor": "pura",
           "text": "ドライバーは操作の意図を話し、ナビゲーターは確認する。右上のアバターからアカウントも管理できるよ。",
+          "point": "editor.account",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -201,6 +202,9 @@
           "id": "feature-7",
           "actor": "pura",
           "text": "講座用スプライトの黄色い帽子から、星を並べる呼び出しまでたどろう。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -252,6 +256,9 @@
           "id": "prepare",
           "actor": "pura",
           "text": "練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -297,6 +304,7 @@
           "id": "practice-0",
           "actor": "pura",
           "text": "練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。",
+          "point": "editor.pair",
           "placement": {
             "pura": {
               "target": "editor.pair",
@@ -327,6 +335,7 @@
           "id": "practice-2",
           "actor": "pura",
           "text": "「ペアプロ」でドライバーとナビゲーターを選び、開始したら上の名前を見よう。参加するだけならプッシュ用に接続する必要はないよ。",
+          "point": "editor.pair",
           "placement": {
             "pura": {
               "target": "editor.pair",
@@ -342,6 +351,9 @@
           "id": "practice-3",
           "actor": "moko",
           "text": "講座用スプライトのGの帽子から「星を並べる 5 60」まで、ナビゲーターが場所を説明し、ドライバーが選ぶね。実行して5個になるか二人で確認する。",
+          "point": {
+            "block": "call"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

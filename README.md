@@ -16,6 +16,14 @@
 
 練習用スプライトの隣にある `.k4.yml` タブで台本を編集・検証・適用できます。ファイルメニューからSB3を保存すると、編集した台本も作品内に保存されます。作品内の変更がリポジトリへ自動反映されることはありません。
 
+### とびだすガイドで操作場所を指す
+
+`Pura.say` または `Moko.say` の `text` と同じ深さに `point` を書くと、とびだすガイドがエディター上の操作場所を赤い矢印と点線枠で示します。`point` が1つ以上ある単元だけ、会話画面に「とびだすガイド」のチェックボックスが出ます。
+
+- 名前で指せる対象は、Editor Guide が登録している `editor.fileMenu`、`editor.pair`、`editor.account`、`editor.greenFlag`、`sprite.list`、`project.search`、`code.find`、`code.workspace` です。ほかの名前は生成時に止まります。
+- 練習用スプライトのブロックは `point: {block: call, input: count}` のように指します。ブロック ID は [exercises/talk/practice.ts](exercises/talk/practice.ts) などで `named('call', ...)` と付け、関数の入力名は `procedure(..., {inputs: ['count', 'gap']})` で付けます。`input` を省略するとブロック本体を囲みます。ブロックと入力名は生成時に照合します。
+- 指すのは操作する場所を伝える行です。答えを考えさせる問いかけの行や、自分で探してもらう行には付けません。
+
 ## 生成物と依存
 
 - `docs/work/<単元ID>-4.0.sb3`：単元ごとの台本・プラ・モコ・実際の練習コードを同梱。

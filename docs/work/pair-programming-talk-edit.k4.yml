@@ -86,6 +86,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-3
+        point: editor.pair
         text: 上のペアボタンの横に、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
         waitFor: advance
     - Moko.say:
@@ -96,6 +97,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-5
+        point: {block: key}
         text: 変えたら黄色いGのブロックを一度クリックしよう。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。
         waitFor: advance
     - Moko.say:
@@ -129,6 +131,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
+        point: {block: key}
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
@@ -139,11 +142,13 @@ scenes:
     - Moko.say:
         styles: [moko]
         stableId: practice-1
+        point: {block: call, input: count}
         text: ドライバーが講座用スプライトを選び、Gの呼び出しの最初の数値を指してから変更するね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         stableId: practice-2
+        point: {block: def}
         text: ナビゲーターは変更した入力欄と定義の対応を読み、Gを一回実行して表示した数6を確認しよう。
         waitFor: advance
     - Moko.say:
@@ -177,6 +182,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: caution-0
+        point: editor.pair
         text: 上の名前が省略されていたら、ボタンにポインターを合わせて二人の役割を見よう。休憩の印が出ていたら、再開してから続きを話そう。
         waitFor: advance
     - Moko.say:
