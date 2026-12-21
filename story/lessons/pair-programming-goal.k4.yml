@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。
+        text: "見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。「全部よくする」は、ぼくの新年の目標と同じくらい大きすぎた。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

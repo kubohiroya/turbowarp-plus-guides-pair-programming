@@ -30,20 +30,20 @@
     "scripts/build-dsl-lessons.ts": "c51f20214509a35749ec56a716f78606755e88191e4b1bb6ac69700475878040",
     "scripts/lesson-dsl.ts": "5abdd8af274e18ecf9ab948382ac4e100c5a7446148b0eb740277a1c57d2dbcf",
     "story/course.json": "828422c492a3729fb24c000673b05378fe6ddf0acf8d71482e415d06356d501a",
-    "story/lessons/pair-programming-roles.k4.yml": "e19fff2f3667f964efac033e8d79a3be0f1068bacb61533902704747dba8b872",
-    "story/lessons/pair-programming-goal.k4.yml": "0e6d723ab408fea65eecf12a869271e841a52f626319c49b3842e0929b0310d4",
-    "story/lessons/pair-programming-talk-edit.k4.yml": "7e60edc29c69986c772cc153acb5f0a496288025db928a3c54272625ba8f504f",
-    "story/lessons/pair-programming-switch.k4.yml": "cfa3d5cd3241bab144fbb02c65ae4a011f15b9823bdd5875e4e8ce9ef490290f",
-    "story/lessons/pair-programming-disagree.k4.yml": "5d8c6ddbae258e52a9fb1588c001681c4c059526e7b8c77cc339774fce317c2a",
-    "story/lessons/pair-programming-handoff.k4.yml": "9b301ac6edc02da33b8f4d656ccbcbee6faf84ed572f696167ce1f442f571096",
-    "story/pair-programming.k4.yml": "b770edb49e2a01de4c562949ac7681b473456cd88df0b39e48eddec8b3f80c2e"
+    "story/lessons/pair-programming-roles.k4.yml": "afd78c5ca08e572cd175d85e871166c86b0919fe35e75fe083c8d00456101c0b",
+    "story/lessons/pair-programming-goal.k4.yml": "36236ac61d4f1305bbb7cd45059de8d1ddb53b6908a19e99c7256b519af05fdd",
+    "story/lessons/pair-programming-talk-edit.k4.yml": "a09730c0b1b77aef695087b8b300bab94fdc2529b6096b9a6410cdd22614e59a",
+    "story/lessons/pair-programming-switch.k4.yml": "b5ced85b67a19b213c89f160231417ace63c30ae2c068e5a52796c40ec822cb7",
+    "story/lessons/pair-programming-disagree.k4.yml": "96a3f4598e547609cc58f61bb0495839e2e80ea1793dd4a6904866cfe66a39d2",
+    "story/lessons/pair-programming-handoff.k4.yml": "01f0ec6ac13ac9d714b4ada85cf39fa8ed495f7884dae7dfb54d0421ad63ddb8",
+    "story/pair-programming.k4.yml": "8dd6bfbbb807470f3aa09c44ddec4145158dcef69325b219709e7b110ead1c48"
   },
   "artifact": {
     "filename": "pair-programming-4.0.sb3",
-    "bytes": 322282,
-    "sha256": "005c4c97a74a08118abb05bf4879f3e8009715cc41724c3021304d2f66b94205",
+    "bytes": 322683,
+    "sha256": "9184372ef31e38e3c5197940b16bbe27bbf7ac8f31f545ee5ae64f7064443f05",
     "source": "story/pair-programming.k4.yml",
-    "sourceSha256": "b770edb49e2a01de4c562949ac7681b473456cd88df0b39e48eddec8b3f80c2e",
+    "sourceSha256": "8dd6bfbbb807470f3aa09c44ddec4145158dcef69325b219709e7b110ead1c48",
     "sections": 24,
     "speeches": 147,
     "targets": [
@@ -63,10 +63,10 @@
   "artifacts": [
     {
       "filename": "pair-programming-roles-4.0.sb3",
-      "bytes": 276139,
-      "sha256": "8c746792572a1e771028485d1c2569410742c1907478916849f09565477bbcc5",
+      "bytes": 276202,
+      "sha256": "91af7b2c782aaa8ccdc2acaddecfe5ce9588ba87b866e9c2b51cd42059a5f82c",
       "source": "story/lessons/pair-programming-roles.k4.yml",
-      "sourceSha256": "e19fff2f3667f964efac033e8d79a3be0f1068bacb61533902704747dba8b872",
+      "sourceSha256": "afd78c5ca08e572cd175d85e871166c86b0919fe35e75fe083c8d00456101c0b",
       "sections": 4,
       "speeches": 25,
       "targets": [
@@ -80,10 +80,10 @@
     },
     {
       "filename": "pair-programming-goal-4.0.sb3",
-      "bytes": 274831,
-      "sha256": "d9c24f41974c76c7097e03ef8ffd542304e4eeab06cac548e99cf4072e3335df",
+      "bytes": 274897,
+      "sha256": "8a91d9c3c6eb6954af8e20fbdebccae7c645a3cbc4fb28151626d1320206f93c",
       "source": "story/lessons/pair-programming-goal.k4.yml",
-      "sourceSha256": "0e6d723ab408fea65eecf12a869271e841a52f626319c49b3842e0929b0310d4",
+      "sourceSha256": "36236ac61d4f1305bbb7cd45059de8d1ddb53b6908a19e99c7256b519af05fdd",
       "sections": 4,
       "speeches": 24,
       "targets": [
@@ -97,10 +97,10 @@
     },
     {
       "filename": "pair-programming-talk-edit-4.0.sb3",
-      "bytes": 275641,
-      "sha256": "724dc9c9be59428d512c0cbf5347f219f2051746ee269213b2a517524b3a7aee",
+      "bytes": 275711,
+      "sha256": "a739a31246c8c252057004cfb3c276d7f46537e084291ea949407a07baeb14dc",
       "source": "story/lessons/pair-programming-talk-edit.k4.yml",
-      "sourceSha256": "7e60edc29c69986c772cc153acb5f0a496288025db928a3c54272625ba8f504f",
+      "sourceSha256": "a09730c0b1b77aef695087b8b300bab94fdc2529b6096b9a6410cdd22614e59a",
       "sections": 4,
       "speeches": 24,
       "targets": [
@@ -114,10 +114,10 @@
     },
     {
       "filename": "pair-programming-switch-4.0.sb3",
-      "bytes": 275166,
-      "sha256": "6c7ef383cd1b7d3bf161e38e8c9add6069da7a166c6899f80bbbf9b6ae42f6e1",
+      "bytes": 275225,
+      "sha256": "9c139915f03cc8c0b776626c5168ead35d0ee7081d4657cbfe81bb746826236c",
       "source": "story/lessons/pair-programming-switch.k4.yml",
-      "sourceSha256": "cfa3d5cd3241bab144fbb02c65ae4a011f15b9823bdd5875e4e8ce9ef490290f",
+      "sourceSha256": "b5ced85b67a19b213c89f160231417ace63c30ae2c068e5a52796c40ec822cb7",
       "sections": 4,
       "speeches": 25,
       "targets": [
@@ -131,10 +131,10 @@
     },
     {
       "filename": "pair-programming-disagree-4.0.sb3",
-      "bytes": 274903,
-      "sha256": "97945c52f9282cc80b40ed7e7dde26f011588360f789166edfc8c0b717e8641a",
+      "bytes": 274952,
+      "sha256": "96f65b9927914cf7229807b794ee63f2f00f3af6409bb47cd323111e20303fcc",
       "source": "story/lessons/pair-programming-disagree.k4.yml",
-      "sourceSha256": "5d8c6ddbae258e52a9fb1588c001681c4c059526e7b8c77cc339774fce317c2a",
+      "sourceSha256": "96a3f4598e547609cc58f61bb0495839e2e80ea1793dd4a6904866cfe66a39d2",
       "sections": 4,
       "speeches": 24,
       "targets": [
@@ -148,10 +148,10 @@
     },
     {
       "filename": "pair-programming-handoff-4.0.sb3",
-      "bytes": 275582,
-      "sha256": "69e727590c8b4ade2acfc5fdf539030715760921020d4f89e1fb576e252111ab",
+      "bytes": 275633,
+      "sha256": "70e16d42abaaa93ce987c7f8860ad955b4a5b0cb70e2f2bfb0953d24eba91ba8",
       "source": "story/lessons/pair-programming-handoff.k4.yml",
-      "sourceSha256": "9b301ac6edc02da33b8f4d656ccbcbee6faf84ed572f696167ce1f442f571096",
+      "sourceSha256": "01f0ec6ac13ac9d714b4ada85cf39fa8ed495f7884dae7dfb54d0421ad63ddb8",
       "sections": 4,
       "speeches": 25,
       "targets": [
@@ -165,10 +165,10 @@
     },
     {
       "filename": "pair-programming-4.0.sb3",
-      "bytes": 322282,
-      "sha256": "005c4c97a74a08118abb05bf4879f3e8009715cc41724c3021304d2f66b94205",
+      "bytes": 322683,
+      "sha256": "9184372ef31e38e3c5197940b16bbe27bbf7ac8f31f545ee5ae64f7064443f05",
       "source": "story/pair-programming.k4.yml",
-      "sourceSha256": "b770edb49e2a01de4c562949ac7681b473456cd88df0b39e48eddec8b3f80c2e",
+      "sourceSha256": "8dd6bfbbb807470f3aa09c44ddec4145158dcef69325b219709e7b110ead1c48",
       "sections": 24,
       "speeches": 147,
       "targets": [

@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 六つ目の星が右へはみ出すとき、間隔を縮めるか開始位置を動かすかで意見が割れた。
+        text: "六つ目の星が右へはみ出すとき、間隔を縮めるか開始位置を動かすかで意見が割れた。じゃんけんで決めたくなるけど、試して決めよう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 交代ボタンを押したら、途中の変更がなくなるのではと心配になった。
+        text: "交代ボタンを押したら、途中の変更がなくなるのではと心配になった。リレーでバトンを落とすみたいで、こわいもん。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
