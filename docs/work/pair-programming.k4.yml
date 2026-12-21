@@ -46,7 +46,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-roles__want
-        text: 二人でコードを直したいけれど、画面のアカウントと作業する人が同じなのか迷った。
+        text: 二人でコードを直したいけれど、画面のアカウントと作業する人が同じなのか迷った。ぼくのアカウントでプラが書いたら、ぼくが天才に見えちゃう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -307,7 +307,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-goal__want
-        text: 見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。
+        text: 見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。「全部よくする」は、ぼくの新年の目標と同じくらい大きすぎた。
         waitFor: advance
     - Pura.say:
         styles:
@@ -561,7 +561,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-talk-edit__want
-        text: 黙って数値を変えたら、相手が何を直したか分からなくなった。
+        text: 黙って数値を変えたら、相手が何を直したか分からなくなった。忍者みたいに黙って直すのは、ペアではやめておこう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -819,7 +819,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-switch__want
-        text: 交代ボタンを押したら、途中の変更がなくなるのではと心配になった。
+        text: 交代ボタンを押したら、途中の変更がなくなるのではと心配になった。リレーでバトンを落とすみたいで、こわいもん。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1086,7 +1086,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-disagree__want
-        text: 六つ目の星が右へはみ出すとき、間隔を縮めるか開始位置を動かすかで意見が割れた。
+        text: 六つ目の星が右へはみ出すとき、間隔を縮めるか開始位置を動かすかで意見が割れた。じゃんけんで決めたくなるけど、試して決めよう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1340,7 +1340,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-handoff__want
-        text: ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。
+        text: ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。「できた」だけの日記は、次の日のぼくも困るし。
         waitFor: advance
     - Pura.say:
         styles:

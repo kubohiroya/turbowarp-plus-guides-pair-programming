@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。
+        text: "ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。「できた」だけの日記は、次の日のぼくも困るし。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

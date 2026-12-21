@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 二人でコードを直したいけれど、画面のアカウントと作業する人が同じなのか迷った。
+        text: "二人でコードを直したいけれど、画面のアカウントと作業する人が同じなのか迷った。ぼくのアカウントでプラが書いたら、ぼくが天才に見えちゃう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

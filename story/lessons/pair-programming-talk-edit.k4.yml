@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 黙って数値を変えたら、相手が何を直したか分からなくなった。
+        text: "黙って数値を変えたら、相手が何を直したか分からなくなった。忍者みたいに黙って直すのは、ペアではやめておこう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
