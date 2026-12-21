@@ -99,7 +99,16 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-roles__feature-1
-        text: 今日は一つの作品の、一つの作業を一緒に進めよう。上のペアボタンから始められる。Git の作品フォルダを開いて、二人の役割を選ぶよ。
+        text:
+          - 今日は一つの作品の、一つの作業を一緒に進めよう。上のペアボタンから始められる。Git の作品フォルダを開いて、
+          - span:
+              text: 二人の役割
+              style: keyword
+          - を選ぶよ。
+        figure:
+          asset: figure_pair_programming_roles
+          alt: 二人で一つの作業の説明図
+          caption: 二人で一つの作業
         waitFor: advance
     - Moko.say:
         styles:
@@ -351,7 +360,16 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-goal__feature-1
-        text: やりたいことが増えたね。今回は「Gのブロックを1回動かすと、出てくる星が5個から6個になる」に絞ろう。
+        text:
+          - やりたいことが増えたね。今回は「Gのブロックを1回動かすと、
+          - span:
+              text: 出てくる星が5個から6個になる
+              style: keyword
+          - 」に絞ろう。
+        figure:
+          asset: figure_pair_programming_goal
+          alt: 確かめられる目標の説明図
+          caption: 確かめられる目標
         waitFor: advance
     - Moko.say:
         styles:
@@ -596,7 +614,19 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-talk-edit__feature-1
-        text: 個数と間隔、どっちを変えると六つ出ると思う？ 呼び出しブロックの定義を見てみよう。
+        text:
+          - span:
+              text: 個数と間隔
+              style: keyword
+          - "、どっちを変えると六つ出ると思う？ "
+          - span:
+              text: 呼び出しブロックの定義
+              style: keyword
+          - を見てみよう。
+        figure:
+          asset: figure_pair_programming_talk_edit
+          alt: 声に出しながら直すの説明図
+          caption: 声に出しながら直す
         waitFor: advance
     - Moko.say:
         styles:
@@ -842,7 +872,23 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-switch__feature-1
-        text: 受け取る前に、今の状態を三つだけ教えて。何を変えた？ 何を確認した？ 次は何をする？
+        text:
+          - 受け取る前に、今の状態を三つだけ教えて。
+          - span:
+              text: 何を変えた？
+              style: keyword
+          - " "
+          - span:
+              text: 何を確認した？
+              style: keyword
+          - " "
+          - span:
+              text: 次は何をする？
+              style: keyword
+        figure:
+          asset: figure_pair_programming_switch
+          alt: 作業の区切りで交代の説明図
+          caption: 作業の区切りで交代
         waitFor: advance
     - Moko.say:
         styles:
@@ -1093,7 +1139,16 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-disagree__feature-1
-        text: ぼくは間隔を少し狭める案。どちらでも6個が収まるか、まずそれぞれの予想を話そう。
+        text:
+          - ぼくは間隔を少し狭める案。どちらでも6個が収まるか、まず
+          - span:
+              text: それぞれの予想
+              style: keyword
+          - を話そう。
+        figure:
+          asset: figure_pair_programming_disagree
+          alt: 意見が違ったら試すの説明図
+          caption: 意見が違ったら試す
         waitFor: advance
     - Moko.say:
         styles:
@@ -1338,7 +1393,15 @@ scenes:
         styles:
           - pura
         stableId: pair-programming-handoff__feature-1
-        text: 次に読む人が再現できるようにしよう。「星の個数を5から6へ変えた。Gのブロックを1回動かして6個を確認」なら分かるよ。
+        text:
+          - span:
+              text: 次に読む人が再現できる
+              style: keyword
+          - ようにしよう。「星の個数を5から6へ変えた。Gのブロックを1回動かして6個を確認」なら分かるよ。
+        figure:
+          asset: figure_pair_programming_handoff
+          alt: 終わりに確認と記録の説明図
+          caption: 終わりに確認と記録
         waitFor: advance
     - Moko.say:
         styles:
@@ -1540,6 +1603,48 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  figure_pair_programming_roles:
+    kind: image
+    file: lessons/figures/roles.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_pair_programming_goal:
+    kind: image
+    file: lessons/figures/goal.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_pair_programming_talk_edit:
+    kind: image
+    file: lessons/figures/talk-edit.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_pair_programming_switch:
+    kind: image
+    file: lessons/figures/switch.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_pair_programming_disagree:
+    kind: image
+    file: lessons/figures/disagree.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_pair_programming_handoff:
+    kind: image
+    file: lessons/figures/handoff.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
 actors:
   Pura: PuraExplain
   Moko: MokoThink

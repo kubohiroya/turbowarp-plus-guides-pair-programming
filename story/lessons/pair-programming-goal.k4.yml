@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: ペアプログラミング：確かめられる目標
   summary: 二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。
@@ -65,7 +68,14 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: やりたいことが増えたね。今回は「Gのブロックを1回動かすと、出てくる星が5個から6個になる」に絞ろう。
+        text:
+          - "やりたいことが増えたね。今回は「Gのブロックを1回動かすと、"
+          - span: {text: "出てくる星が5個から6個になる", style: keyword}
+          - "」に絞ろう。"
+        figure:
+          asset: figure_pair_programming_goal
+          alt: "確かめられる目標の説明図"
+          caption: "確かめられる目標"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -190,6 +200,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_pair_programming_goal:
+    kind: image
+    file: figures/goal.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
