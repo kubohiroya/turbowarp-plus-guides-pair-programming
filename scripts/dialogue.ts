@@ -24,7 +24,7 @@ export function reactionPose([speaker, , , reaction]: DialogueLine) {
 export function registerCast(add: (id: string, actor: Actor, file: string) => void) {
   for (const actor of actors) {
     for (const expression of expressions) {
-      add(actor + expression, actor, 'assets/' + actor.toLowerCase() + '-' + expression.toLowerCase() + '.png');
+      add(actor + expression, actor, 'assets/' + actor.toLowerCase() + '-' + expression.toLowerCase() + '.svg');
     }
   }
 }
