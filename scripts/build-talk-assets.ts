@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
+import {drawingSize} from './cast-art.ts';
 import {createHash} from 'node:crypto';
 import {mkdir, readFile, writeFile, copyFile} from 'node:fs/promises';
 import path from 'node:path';
@@ -10,18 +11,18 @@ export async function buildTalkAssets(root: string, course: any, lessons: any[])
     await mkdir(assets, {recursive: true});
     const hash = (bytes: Uint8Array) => createHash('md5').update(bytes).digest('hex');
     const zip = (files: any) => zipSync(files, {mtime: new Date(1980, 0, 1)});
-    for (const [actor, filename, name] of [['pura', 'pura-explain.png', 'プラ（講座）'], ['moko', 'moko-think.png', 'モコ（講座）']]) {
+    for (const [actor, filename, name] of [['pura', 'pura-explain.svg', 'プラ（講座）'], ['moko', 'moko-think.svg', 'モコ（講座）']]) {
         const image = await readFile(path.join(root, 'story/assets', filename));
-        const assetId = hash(image), width = image.readUInt32BE(16), height = image.readUInt32BE(20);
+        const assetId = hash(image), [width, height] = drawingSize(image);
         const target = {isStage: false, name, variables: {}, lists: {}, broadcasts: {}, blocks: {}, comments: {},
-            currentCostume: 0, costumes: [{assetId, name, md5ext: assetId + '.png', dataFormat: 'png',
-                bitmapResolution: 2, rotationCenterX: width / 2, rotationCenterY: height / 2}], sounds: [], volume: 100,
-            visible: false, x: 0, y: 0, size: 18000 / Math.max(width, height), direction: 90,
+            currentCostume: 0, costumes: [{assetId, name, md5ext: assetId + '.svg', dataFormat: 'svg',
+                bitmapResolution: 1, rotationCenterX: width / 2, rotationCenterY: height / 2}], sounds: [], volume: 100,
+            visible: false, x: 0, y: 0, size: 9000 / Math.max(width, height), direction: 90,
             draggable: false, rotationStyle: "don't rotate"};
         await copyFile(path.join(root, 'story/assets', filename), path.join(assets, filename));
-        await writeFile(path.join(assets, actor + '.sprite3'), zip({'sprite.json': strToU8(JSON.stringify(target)), [assetId + '.png']: image}));
+        await writeFile(path.join(assets, actor + '.sprite3'), zip({'sprite.json': strToU8(JSON.stringify(target)), [assetId + '.svg']: image}));
     }
-    await copyFile(path.join(root, 'story/assets/moko-celebrate.png'), path.join(assets, 'moko-celebrate.png'));
+    await copyFile(path.join(root, 'story/assets/moko-celebrate.svg'), path.join(assets, 'moko-celebrate.svg'));
     if (course.id === 'intro') {
         for (const file of ['functions-practice.sprite3', 'keyword-search.sprite3']) {
             await copyFile(path.join(root, 'exercises/talk', file), path.join(assets, file));
