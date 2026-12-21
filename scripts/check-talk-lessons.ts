@@ -63,7 +63,7 @@ for (const item of index.lessons) {
         const sprite = JSON.parse(strFromU8(archive['sprite.json']));
         assert.equal(sprite.isStage, false); assert.equal(sprite.visible, false);
         assert.equal(Object.keys(sprite.blocks).length, 0);
-        for (const costume of sprite.costumes) assert.ok(archive[costume.md5ext]);
+        for (const costume of sprite.costumes) {assert.ok(archive[costume.md5ext]); assert.equal(costume.dataFormat, 'svg', 'Characters are drawings');}
     }
     const archive = unzipSync(await readFile(path.join(out, lesson.sprite)));
     const sprite = JSON.parse(strFromU8(archive['sprite.json']));

@@ -73,7 +73,7 @@ test('all unit conversations are generated from the editable DSL', async () => {
 
 test('authors can insert and edit a speech without a duplicate conversation source', () => {
     const lesson = lessons[0], document = structuredClone(lesson.document);
-    document.scenes.motivation.splice(6, 0, {'Moko.say': {stableId: 'new-question', text: '別の方法も試せる？', styles: ['moko'], waitFor: 'advance'}});
+    document.scenes.motivation.splice(6, 0, {'Moko.say': {anchor: 'new-question', text: '別の方法も試せる？', styles: ['moko'], waitFor: 'advance'}});
     const manifest = lessonManifest(document, lesson.presentation);
     assert.equal(manifest.sections[0].steps[1].text, '別の方法も試せる？');
     assert.deepEqual(manifest.sections[0].steps[1].placement, lesson.presentation.placement);
@@ -86,7 +86,7 @@ test('each speaker keeps its own bubble colour', () => {
         assert.deepEqual(document.bubbleStyles, {pura: {fillColor: '#cfe2ff'}, moko: {fillColor: '#d3f1c8'}});
     }
     const lesson = lessons[0], document = structuredClone(lesson.document);
-    document.scenes.motivation.splice(6, 0, {'Pura.say': {stableId: 'uncoloured', text: '色がないよ。', waitFor: 'advance'}});
+    document.scenes.motivation.splice(6, 0, {'Pura.say': {anchor: 'uncoloured', text: '色がないよ。', waitFor: 'advance'}});
     assert.throws(() => lessonManifest(document, lesson.presentation), /needs styles: \[pura\]/);
 });
 

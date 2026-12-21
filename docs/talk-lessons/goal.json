@@ -6,12 +6,12 @@
   "actors": {
     "pura": {
       "name": "プラ",
-      "icon": "assets/pura-explain.png",
+      "icon": "assets/pura-explain.svg",
       "sprite": "assets/pura.sprite3"
     },
     "moko": {
       "name": "モコ",
-      "icon": "assets/moko-think.png",
+      "icon": "assets/moko-think.svg",
       "sprite": "assets/moko.sprite3"
     }
   },
@@ -25,7 +25,7 @@
         {
           "id": "want",
           "actor": "moko",
-          "text": "見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。",
+          "text": "見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。「全部よくする」は、ぼくの新年の目標と同じくらい大きすぎた。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -37,7 +37,7 @@
             }
           },
           "stamp": {
-            "src": "assets/moko-think.png",
+            "src": "assets/moko-think.svg",
             "alt": "やりたいことを考えるモコ"
           }
         },
@@ -439,7 +439,7 @@
             }
           },
           "stamp": {
-            "src": "assets/moko-celebrate.png",
+            "src": "assets/moko-celebrate.svg",
             "alt": "確認するポイントを整理したモコ"
           },
           "links": [

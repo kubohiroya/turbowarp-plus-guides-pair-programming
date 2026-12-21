@@ -45,19 +45,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__want
-        text: 二人でコードを直したいけれど、画面のアカウントと作業する人が同じなのか迷った。
+        anchor: pair-programming-roles__want
+        text: 二人でコードを直したいけれど、画面のアカウントと作業する人が同じなのか迷った。ぼくのアカウントでプラが書いたら、ぼくが天才に見えちゃう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__clarify
+        anchor: pair-programming-roles__clarify
         text: キーボードを操作する役と、コミットや送信に使う本人情報を分けたいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__answer
+        anchor: pair-programming-roles__answer
         text: そう。誰が何をするかと、誰の名前で記録するかを確認したい。
         waitFor: advance
     - goto: pair-programming-roles__feature
@@ -86,19 +86,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__capability
+        anchor: pair-programming-roles__capability
         text: 今操作する人はドライバー、横で確かめる人はナビゲーターだよ。二人の変更を誰の名前で記録するかは、別に代表者を選べるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__feature-0
+        anchor: pair-programming-roles__feature-0
         text: ペアプログラミングだ！ プラは左半分、ぼくは右半分。マウスを二つつなごう！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__feature-1
+        anchor: pair-programming-roles__feature-1
         text:
           - 今日は一つの作品の、一つの作業を一緒に進めよう。上のペアボタンから始められる。Git の作品フォルダを開いて、
           - span:
@@ -113,38 +113,38 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__feature-2
+        anchor: pair-programming-roles__feature-2
         text: じゃあぼくがドライバー。プラは助手席でおやつを食べる係？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__feature-3
+        anchor: pair-programming-roles__feature-3
         text: ナビゲーターには「星が出る処理はどこ？」「何を見れば直ったと分かる？」と声をかけてほしいな。名前を記録するときは、それぞれが自分の接続を確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__feature-4
+        anchor: pair-programming-roles__feature-4
         text: ドライバーは言われた通りにクリックするだけ？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__feature-5
+        anchor: pair-programming-roles__feature-5
         point: editor.account
         text: ドライバーは操作の意図を話し、ナビゲーターは確認する。右上のアバターからアカウントも管理できるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__feature-6
+        anchor: pair-programming-roles__feature-6
         text: 黄色いGのブロックの下に、星を並べる処理があるんだね。どの数字が星の個数か、ぼくが説明するよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__feature-7
+        anchor: pair-programming-roles__feature-7
         point:
           block: key
         text: 講座用スプライトの黄色い帽子から、星を並べる呼び出しまでたどろう。
@@ -152,13 +152,13 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__feature-8
+        anchor: pair-programming-roles__feature-8
         text: コードを読む練習は認証なしでできるよ。実際のペア記録や本人情報の確認を行うときは、作品フォルダと参加者の接続を準備するんだ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__how
+        anchor: pair-programming-roles__how
         text: 「二人で一つの作業」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: pair-programming-roles__practice
@@ -187,7 +187,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__prepare
+        anchor: pair-programming-roles__prepare
         point:
           block: key
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
@@ -195,27 +195,27 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__practice-0
+        anchor: pair-programming-roles__practice-0
         point: editor.pair
         text: 練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__practice-1
+        anchor: pair-programming-roles__practice-1
         text: 本番ではGit管理した作品フォルダを開くんだね。二人が自分のGitHubアカウントを追加して、コミットに載せる名前とメールを一人ずつ確かめるよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__practice-2
+        anchor: pair-programming-roles__practice-2
         point: editor.pair
         text: 「ペアプロ」でドライバーとナビゲーターを選び、開始したら上の名前を見よう。参加するだけならプッシュ用に接続する必要はないよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__practice-3
+        anchor: pair-programming-roles__practice-3
         point:
           block: call
         text: 講座用スプライトのGの帽子から「星を並べる 5 60」まで、ナビゲーターが場所を説明し、ドライバーが選ぶね。実行して5個になるか二人で確認する。
@@ -247,7 +247,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__question
+        anchor: pair-programming-roles__question
         text: |-
           ペアで一つの修正をするとき、どちら？
           A：二人で同時に別の場所を編集
@@ -257,32 +257,32 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__explanation
+        anchor: pair-programming-roles__explanation
         text: B。ドライバーが操作し、ナビゲーターが目標と確認を支える。どちらも考える役だよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__caution-0
+        anchor: pair-programming-roles__caution-0
         text: ペア機能は同じPC・同じ画面での作業を記録するもの。遠隔の同時編集や、参加者ごとの別作業ツリーが自動で用意されるわけではない。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__caution-1
+        anchor: pair-programming-roles__caution-1
         text: 代表者の候補は作業時間などから提示されるが、確認した代表者を勝手に変更するものではない。表示された本人情報を確認する。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-roles__caution-2
+        anchor: pair-programming-roles__caution-2
         text: コミットの作者・実行者には代表者の情報、Drivers/Navigatorsには作業区間の参加者、Co-authored-byには他の参加者の情報が使われる。各行を誰が書いたかの証明ではない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-roles__takeaway
+        anchor: pair-programming-roles__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           同じ目標を見ながら作業する
@@ -315,19 +315,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__want
-        text: 見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。
+        anchor: pair-programming-goal__want
+        text: 見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。「全部よくする」は、ぼくの新年の目標と同じくらい大きすぎた。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__clarify
+        anchor: pair-programming-goal__clarify
         text: まず一つの操作について、前と後の違いを数字で合意したいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__answer
+        anchor: pair-programming-goal__answer
         text: うん。Gを一回動かすと星が5個から6個になることに絞りたい。
         waitFor: advance
     - goto: pair-programming-goal__feature
@@ -356,19 +356,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__capability
+        anchor: pair-programming-goal__capability
         text: 目標を一つの操作と見える結果で決めると、交代した後も同じ条件で試せるよ。ペア作業中なら、その目標をタイムラインのメモに残せるんだ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__feature-0
+        anchor: pair-programming-goal__feature-0
         text: ぼくの目標は、星をきれいにして、音もつけて、ゲームをだいたい百倍楽しくすること！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__feature-1
+        anchor: pair-programming-goal__feature-1
         text:
           - やりたいことが増えたね。今回は「Gのブロックを1回動かすと、
           - span:
@@ -383,19 +383,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__feature-2
+        anchor: pair-programming-goal__feature-2
         text: 六つ目の星に光る音は？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__feature-3
+        anchor: pair-programming-goal__feature-3
         text: 次の候補に書いておこう。目標を小さくすると、いま何を変えたかと、何が原因かを説明しやすい。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__feature-4
+        anchor: pair-programming-goal__feature-4
         point:
           block: key
         text: じゃあ最初にGのブロックを1回動かすね。出てきた星を数えてみる。
@@ -403,31 +403,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__feature-5
+        anchor: pair-programming-goal__feature-5
         text: うん。変更前に数えれば、いまの動きと期待との差を二人で共有できる。練習データの初期値は5だよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__feature-6
+        anchor: pair-programming-goal__feature-6
         text: 直ったかどうかは「おおむね増えた」で判定！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__feature-7
+        anchor: pair-programming-goal__feature-7
         text: 6個になったか、間隔や消える動きは期待通りかを言葉で確かめよう。これを今回の作業区間の目標にする。休憩の時間は担当時間に入らないよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__feature-8
+        anchor: pair-programming-goal__feature-8
         text: 一回でできる目標と、あとで試すアイデアを分けるんだね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__how
+        anchor: pair-programming-goal__how
         text: 「確かめられる目標」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: pair-programming-goal__practice
@@ -456,7 +456,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__prepare
+        anchor: pair-programming-goal__prepare
         point:
           block: key
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
@@ -464,13 +464,13 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__practice-0
+        anchor: pair-programming-goal__practice-0
         text: 今回の目標を「Gのかたまりを一回実行すると、表示した数が6になる」と二人で読もう。間隔と消える時間は今回の変更に含めない。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__practice-1
+        anchor: pair-programming-goal__practice-1
         point:
           block: key
         text: 変更前のGをクリックし、表示した数5・間隔60をナビゲーターが読み上げるね。
@@ -478,7 +478,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__practice-2
+        anchor: pair-programming-goal__practice-2
         point:
           block: call
           input: count
@@ -487,7 +487,7 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__practice-3
+        anchor: pair-programming-goal__practice-3
         text: 同じGのかたまりを実行し、表示した数6と見た目を二人で確認するね。合意した条件と実際の結果を分けて残す。
         waitFor: advance
     - goto: pair-programming-goal__more
@@ -516,7 +516,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__question
+        anchor: pair-programming-goal__question
         text: |-
           二人で確認しやすい目標は？
           A：Gのブロックを1回動かすと星が6個出る
@@ -526,26 +526,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__explanation
+        anchor: pair-programming-goal__explanation
         text: A。Gのブロックを1回動かして、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-goal__caution-0
+        anchor: pair-programming-goal__caution-0
         text: 講座の再生中は、キーボードを押すと会話が進むことがあるよ。黄色いブロックをクリックすれば、その下につながった処理だけを試せるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__caution-1
+        anchor: pair-programming-goal__caution-1
         text: 「Gのブロックを1回動かすと星が6個出た」とメモするよ。いつ交代して、誰がどこまで確かめたかも、作業区間と一緒に振り返れるね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-goal__takeaway
+        anchor: pair-programming-goal__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           変更前の動きを一緒に見る
@@ -578,19 +578,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__want
-        text: 黙って数値を変えたら、相手が何を直したか分からなくなった。
+        anchor: pair-programming-talk-edit__want
+        text: 黙って数値を変えたら、相手が何を直したか分からなくなった。忍者みたいに黙って直すのは、ペアではやめておこう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__clarify
+        anchor: pair-programming-talk-edit__clarify
         text: ドライバーが変更を宣言し、ナビゲーターが見る場所を共有したいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__answer
+        anchor: pair-programming-talk-edit__answer
         text: そう。「どの5を6にするか」から声に出して確認したい。
         waitFor: advance
     - goto: pair-programming-talk-edit__feature
@@ -619,19 +619,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__capability
+        anchor: pair-programming-talk-edit__capability
         text: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中は上のボタンの横にドライバーの名前が出るんだ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__feature-0
+        anchor: pair-programming-talk-edit__feature-0
         text: ドライバーのモコです。星を増やすために、えーと、間隔を60から600にします！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__feature-1
+        anchor: pair-programming-talk-edit__feature-1
         text:
           - span:
               text: 個数と間隔
@@ -649,26 +649,26 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__feature-2
+        anchor: pair-programming-talk-edit__feature-2
         text: 「星を並べる」の最初は個数。二つ目は間隔。口に出したら、何を変えるかはっきりしたよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__feature-3
+        anchor: pair-programming-talk-edit__feature-3
         point: editor.pair
         text: 上のペアボタンの横に、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__feature-4
+        anchor: pair-programming-talk-edit__feature-4
         text: では個数を6に、間隔は60のまま。プラ、確認してね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__feature-5
+        anchor: pair-programming-talk-edit__feature-5
         point:
           block: key
         text: 変えたら黄色いGのブロックを一度クリックしよう。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。
@@ -676,25 +676,25 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__feature-6
+        anchor: pair-programming-talk-edit__feature-6
         text: 無言で全部直してから発表すると、なぜ変えたか忘れても相手は教えてくれないね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__feature-7
+        anchor: pair-programming-talk-edit__feature-7
         text: 一つ変えたときに一緒に見る方が早いこともある。今はブロックの数値を一つだけ変えてみよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__feature-8
+        anchor: pair-programming-talk-edit__feature-8
         text: 講座用スプライトを開くよ。遊ぶ人はドライバー役、画面のプラはナビゲーター役！
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__how
+        anchor: pair-programming-talk-edit__how
         text: 「声に出しながら直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: pair-programming-talk-edit__practice
@@ -723,7 +723,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__prepare
+        anchor: pair-programming-talk-edit__prepare
         point:
           block: key
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
@@ -731,13 +731,13 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__practice-0
+        anchor: pair-programming-talk-edit__practice-0
         text: ナビゲーターが「呼び出しの個数5を6へ、間隔60はそのまま」と対象と目的を説明しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__practice-1
+        anchor: pair-programming-talk-edit__practice-1
         point:
           block: call
           input: count
@@ -746,7 +746,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__practice-2
+        anchor: pair-programming-talk-edit__practice-2
         point:
           block: def
         text: ナビゲーターは変更した入力欄と定義の対応を読み、Gを一回実行して表示した数6を確認しよう。
@@ -754,7 +754,7 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__practice-3
+        anchor: pair-programming-talk-edit__practice-3
         text: 結果が違ったら、どの値になったかを先に伝えるね。相手の操作を奪わず、初期状態と変更した場所を一緒に読み直す。
         waitFor: advance
     - broadcastMessageAndWait: pair-programming-talk-edit__講座の操作を確かめる
@@ -784,7 +784,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__question
+        anchor: pair-programming-talk-edit__question
         text: |-
           個数を増やしたいとき、何を伝える？
           A：何も言わず、二つの値を変える
@@ -794,27 +794,27 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__explanation
+        anchor: pair-programming-talk-edit__explanation
         text: B。何を変えるかと、何を保つかを声に出すと、相手が操作を確かめられる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-talk-edit__caution-0
+        anchor: pair-programming-talk-edit__caution-0
         point: editor.pair
         text: 上の名前が省略されていたら、ボタンにポインターを合わせて二人の役割を見よう。休憩の印が出ていたら、再開してから続きを話そう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__caution-1
+        anchor: pair-programming-talk-edit__caution-1
         text: この単元も初期値5から始まる。前の単元で直したコードが自動的に引き継がれるとは限らない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-talk-edit__takeaway
+        anchor: pair-programming-talk-edit__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           操作の意図を短く話す
@@ -847,19 +847,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__want
-        text: 交代ボタンを押したら、途中の変更がなくなるのではと心配になった。
+        anchor: pair-programming-switch__want
+        text: 交代ボタンを押したら、途中の変更がなくなるのではと心配になった。リレーでバトンを落とすみたいで、こわいもん。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__clarify
+        anchor: pair-programming-switch__clarify
         text: 変更を保つだけの交代と、記録してからの交代を選びたいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__answer
+        anchor: pair-programming-switch__answer
         text: そう。次の人が作業状態を理解してから交代したい。
         waitFor: advance
     - goto: pair-programming-switch__feature
@@ -888,19 +888,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__capability
+        anchor: pair-programming-switch__capability
         text: 作業の区切りと未記録の変更を確認し、目的に合った交代方法を選べます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__feature-0
+        anchor: pair-programming-switch__feature-0
         text: そろそろ交代？ はい、どうぞ！ たぶん何か変えたので見てね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__feature-1
+        anchor: pair-programming-switch__feature-1
         text:
           - 受け取る前に、今の状態を三つだけ教えて。
           - span:
@@ -922,49 +922,49 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__feature-2
+        anchor: pair-programming-switch__feature-2
         text: 個数を6にした。Gで出現を数えた。次は、星が重なるなら間隔を見直す。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__feature-3
+        anchor: pair-programming-switch__feature-3
         text: 助かる。ではプラがドライバー、モコがナビゲーター。修正は試運転まで終わったから、ここで交代しやすいね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__feature-4
+        anchor: pair-programming-switch__feature-4
         text: 今度はぼくが「間隔を触ると個数も変わりそう？」って確認する係。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__feature-5
+        anchor: pair-programming-switch__feature-5
         text: もし調査の途中なら、どこまで分かったかを伝える。「まだ再現できていない」も大事な情報だよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__feature-6
+        anchor: pair-programming-switch__feature-6
         text: 時間で交代してもいい？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__feature-7
+        anchor: pair-programming-switch__feature-7
         text: 「役割を交代」には、そのまま続ける、記録してから交代する、記録して既存ブランチへ切り替える、の三つがあるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__feature-8
+        anchor: pair-programming-switch__feature-8
         text: 渡すのはマウスだけじゃない。現在地も一緒に渡すんだ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__how
+        anchor: pair-programming-switch__how
         text: 「作業の区切りで交代」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: pair-programming-switch__practice
@@ -993,7 +993,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__prepare
+        anchor: pair-programming-switch__prepare
         point:
           block: key
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
@@ -1001,7 +1001,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__practice-0
+        anchor: pair-programming-switch__practice-0
         point:
           block: key
         text: この単元は個数6から始まるよ。Gのかたまりを実行して数と間隔60を確認し、残っている作業を二人で説明しよう。
@@ -1009,19 +1009,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__practice-1
+        anchor: pair-programming-switch__practice-1
         text: 今の変更を引き継ぐならそのまま交代、ここまでを残すならコミットして交代、別の案を試すならコミットして既存のブランチに移るんだね。今回は口で交代しよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__practice-2
+        anchor: pair-programming-switch__practice-2
         text: 実際に記録するときは対象と作者を確認してね。ブランチの切り替えに失敗したら、役割が変わっていないことと、先にコミットができていないかを確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__practice-3
+        anchor: pair-programming-switch__practice-3
         point: editor.pair
         text: 交代後のドライバー名と現在のブランチを二人で確認するね。新しいドライバーが、個数6のコードと次の作業を説明できたら再開する。
         waitFor: advance
@@ -1051,7 +1051,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__question
+        anchor: pair-programming-switch__question
         text: |-
           役割を交代するとき、先に何を渡す？
           A：変更・確認結果・次の一手
@@ -1061,32 +1061,32 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__explanation
+        anchor: pair-programming-switch__explanation
         text: A。作業の状態を短く共有すると、操作を受け取った人が同じ目標を続けられる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__caution-0
+        anchor: pair-programming-switch__caution-0
         text: 交代に失敗しても、その前に成功したコミットまで消えるとは限らない。結果を確認せず同じ記録を重ねない。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__caution-1
+        anchor: pair-programming-switch__caution-1
         text: 別タブへ移ると休憩になるんだね。画面に戻ったら二人の準備ができたところで「再開」を押すよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-switch__caution-2
+        anchor: pair-programming-switch__caution-2
         text: 代表者や選択中のアカウントの変更は役割交代と別。過去のコミットの作者を書き換える操作ではない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-switch__takeaway
+        anchor: pair-programming-switch__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           作業の切れ目で交代する
@@ -1119,19 +1119,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__want
-        text: 六つ目の星が右へはみ出すとき、間隔を縮めるか開始位置を動かすかで意見が割れた。
+        anchor: pair-programming-disagree__want
+        text: 六つ目の星が右へはみ出すとき、間隔を縮めるか開始位置を動かすかで意見が割れた。じゃんけんで決めたくなるけど、試して決めよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__clarify
+        anchor: pair-programming-disagree__clarify
         text: 好みだけで決めず、一つずつ変えて両端の位置を比べたいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__answer
+        anchor: pair-programming-disagree__answer
         text: うん。星6個を保ち、全部見える案を二人で選びたい。
         waitFor: advance
     - goto: pair-programming-disagree__feature
@@ -1160,19 +1160,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__capability
+        anchor: pair-programming-disagree__capability
         text: 複数の案を一つずつ試し、同じ観測条件で比較して選べます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__feature-0
+        anchor: pair-programming-disagree__feature-0
         text: 星が窮屈だ。全部ちょっと左へ寄せよう。ぼくは左派！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__feature-1
+        anchor: pair-programming-disagree__feature-1
         text:
           - ぼくは間隔を少し狭める案。どちらでも6個が収まるか、まず
           - span:
@@ -1187,25 +1187,25 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__feature-2
+        anchor: pair-programming-disagree__feature-2
         text: 開始位置を左へ動かすと、最後の星も左にずれる。左端からはみ出ないか気になるな。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__feature-3
+        anchor: pair-programming-disagree__feature-3
         text: 間隔を狭くすると、最初の星は同じ位置。最後は内側へ寄るけど、星が重ならないか見よう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__feature-4
+        anchor: pair-programming-disagree__feature-4
         text: 両方同時に直せば二人の意見が通る！
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__feature-5
+        anchor: pair-programming-disagree__feature-5
         point:
           block: call
           input: gap
@@ -1214,25 +1214,25 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__feature-6
+        anchor: pair-programming-disagree__feature-6
         text: 比べるものは、星が6個出るか、重ならないか、画面に収まるか。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__feature-7
+        anchor: pair-programming-disagree__feature-7
         text: 長く試す案は作業ブランチを分ける手もある。切り替える前に変更を記録して、戻る先を確認しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__feature-8
+        anchor: pair-programming-disagree__feature-8
         text: 議論に勝つより、何が起きたか同じ画面で見られる方が助かるね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__how
+        anchor: pair-programming-disagree__how
         text: 「意見が違ったら試す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: pair-programming-disagree__practice
@@ -1261,7 +1261,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__prepare
+        anchor: pair-programming-disagree__prepare
         point:
           block: key
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
@@ -1269,7 +1269,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__practice-0
+        anchor: pair-programming-disagree__practice-0
         point:
           block: key
         text: 個数6・間隔60のGを実行し、どの星が見切れるかを二人で確認しよう。
@@ -1277,7 +1277,7 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__practice-1
+        anchor: pair-programming-disagree__practice-1
         point:
           block: call
           input: gap
@@ -1286,7 +1286,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__practice-2
+        anchor: pair-programming-disagree__practice-2
         point:
           block: def
         text: 間隔を60へ戻してから、定義の開始位置x=-40を別の値へ変えて試そう。同時に二か所を変えない。
@@ -1294,7 +1294,7 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__practice-3
+        anchor: pair-programming-disagree__practice-3
         text: 二つの案の結果を並べ、今回の条件に合う方を選ぶね。採用しなかった値を戻し、最後に同じGで確認する。
         waitFor: advance
     - goto: pair-programming-disagree__more
@@ -1323,7 +1323,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__question
+        anchor: pair-programming-disagree__question
         text: |-
           開始位置と間隔の案を比べるには？
           A：両方を同時に変えて終わる
@@ -1333,26 +1333,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__explanation
+        anchor: pair-programming-disagree__explanation
         text: B。変える値を一つにして、同じキー操作と同じ確認項目で比べれば、二人で結果を読める。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-disagree__caution-0
+        anchor: pair-programming-disagree__caution-0
         text: 実際のGit作品なら、同じ出発点から案ごとにブランチを用意して比べられるよ。交代画面で移れるのは既存のブランチだよ。今の練習は数値を元に戻すだけで十分だね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__caution-1
+        anchor: pair-programming-disagree__caution-1
         text: 間隔だけを変えた案と、開始位置だけを変えた案を同じGで比べるね。数を6個に保ったまま、どちらなら全部の星が見えるかな。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-disagree__takeaway
+        anchor: pair-programming-disagree__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           何が起きると思うかを伝える
@@ -1385,19 +1385,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__want
-        text: ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。
+        anchor: pair-programming-handoff__want
+        text: ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。「できた」だけの日記は、次の日のぼくも困るし。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__clarify
+        anchor: pair-programming-handoff__clarify
         text: 変更した内容と確認した結果、誰が参加したかを分けて渡したいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__answer
+        anchor: pair-programming-handoff__answer
         text: そう。送信する人の確認や、接続を終える手順も忘れたくない。
         waitFor: advance
     - goto: pair-programming-handoff__feature
@@ -1426,19 +1426,19 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__capability
+        anchor: pair-programming-handoff__capability
         text: 作業結果・参加者・未完了の確認を整理し、必要な範囲で履歴を共有できます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__feature-0
+        anchor: pair-programming-handoff__feature-0
         text: 完成！ 結果は「モコがすごい」で記録しておくね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__feature-1
+        anchor: pair-programming-handoff__feature-1
         text:
           - span:
               text: 次に読む人が再現できる
@@ -1452,49 +1452,49 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__feature-2
+        anchor: pair-programming-handoff__feature-2
         text: まだ話したいことがあった。音は次回。それも別にメモする。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__feature-3
+        anchor: pair-programming-handoff__feature-3
         text: 共同コミットの確認画面で、作業区間、二つの役割、代表者、実際に記録される名前と本文を見よう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__feature-4
+        anchor: pair-programming-handoff__feature-4
         text: 画面共有でもできる？ こっちは文字が小さくて、個数の欄が分からないんだけど。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__feature-5
+        anchor: pair-programming-handoff__feature-5
         text: 画面共有でも話し合える。Editor のペア機能は同じ PC を使う仕組みで、画面共有から相手の操作はできないよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__feature-6
+        anchor: pair-programming-handoff__feature-6
         text: 交代するときは相手が同じ版を開いたか確認するね。二つのコピーを同時に勝手に直さない。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__feature-7
+        anchor: pair-programming-handoff__feature-7
         text: タイムラインには交代と担当時間が残るよ。JSON を渡す前に名前とメールを確認。送信するなら代表者と送信先も確かめよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__feature-8
+        anchor: pair-programming-handoff__feature-8
         text: 前の版と比べられるし、次のペアにも続きが渡せる。星も仕事も、並びが見えたね！
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__how
+        anchor: pair-programming-handoff__how
         text: 「終わりに確認と記録」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: pair-programming-handoff__practice
@@ -1523,7 +1523,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__prepare
+        anchor: pair-programming-handoff__prepare
         point:
           block: key
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
@@ -1531,7 +1531,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__practice-0
+        anchor: pair-programming-handoff__practice-0
         point:
           block: call
           input: count
@@ -1540,19 +1540,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__practice-1
+        anchor: pair-programming-handoff__practice-1
         text: タイムラインで対象区間と役割を振り返るね。別の変更を後に残すなら、次のコミットにも関係する区間を含めよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__practice-2
+        anchor: pair-programming-handoff__practice-2
         text: 実際の記録では代表者が作者とコミッターになるよ。本文に両方の役割と共同作者が載るか確かめよう。プッシュには送る人の権限も必要だよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__practice-3
+        anchor: pair-programming-handoff__practice-3
         text: 今日は送信しないで、確認した結果と次に試すことをメモするね。実際のペア作業が終わったら終了して、共有端末なら各自の接続も確認するよ。
         waitFor: advance
     - goto: pair-programming-handoff__more
@@ -1581,7 +1581,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__question
+        anchor: pair-programming-handoff__question
         text: |-
           あとで再現しやすい完了メモは？
           A：Gのブロックを一度動かして星が6個出た
@@ -1591,32 +1591,32 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__explanation
+        anchor: pair-programming-handoff__explanation
         text: A。確認した操作と結果を残せば、引き継ぐ人も動作を確かめられる。残った作業は別に書こう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__caution-0
+        anchor: pair-programming-handoff__caution-0
         text: 作業履歴のJSONには名前やメールが含まれる。資格情報が含まれないことと、誰にでも共有してよいことは別だよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__caution-1
+        anchor: pair-programming-handoff__caution-1
         text: 記録は作業場所ごとなんだね。二人の時間を振り返るときは休憩を除いて、同じ区間を二重に数えないんだ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: pair-programming-handoff__caution-2
+        anchor: pair-programming-handoff__caution-2
         text: 接続解除は作品・履歴・過去のコミットを消さない。Editorでの解除と、プロキシの接続停止やGitHub側の認可取り消しは別に確認する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: pair-programming-handoff__takeaway
+        anchor: pair-programming-handoff__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           最後に二人で試運転する

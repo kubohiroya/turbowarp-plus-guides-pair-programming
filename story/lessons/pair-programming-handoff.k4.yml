@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。
+        anchor: want
+        text: "ペア作業の最後に「できた」だけ言って終わると、次の人が困りそう。「できた」だけの日記は、次の日のぼくも困るし。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 変更した内容と確認した結果、誰が参加したかを分けて渡したいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: そう。送信する人の確認や、接続を終える手順も忘れたくない。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 作業結果・参加者・未完了の確認を整理し、必要な範囲で履歴を共有できます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 完成！ 結果は「モコがすごい」で記録しておくね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - span: {text: "次に読む人が再現できる", style: keyword}
           - "ようにしよう。「星の個数を5から6へ変えた。Gのブロックを1回動かして6個を確認」なら分かるよ。"
@@ -78,42 +78,42 @@ scenes:
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-2
+        anchor: feature-2
         text: まだ話したいことがあった。音は次回。それも別にメモする。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-3
+        anchor: feature-3
         text: 共同コミットの確認画面で、作業区間、二つの役割、代表者、実際に記録される名前と本文を見よう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-4
+        anchor: feature-4
         text: 画面共有でもできる？ こっちは文字が小さくて、個数の欄が分からないんだけど。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-5
+        anchor: feature-5
         text: 画面共有でも話し合える。Editor のペア機能は同じ PC を使う仕組みで、画面共有から相手の操作はできないよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-6
+        anchor: feature-6
         text: 交代するときは相手が同じ版を開いたか確認するね。二つのコピーを同時に勝手に直さない。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-7
+        anchor: feature-7
         text: タイムラインには交代と担当時間が残るよ。JSON を渡す前に名前とメールを確認。送信するなら代表者と送信先も確かめよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-8
+        anchor: feature-8
         text: 前の版と比べられるし、次のペアにも続きが渡せる。星も仕事も、並びが見えたね！
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「終わりに確認と記録」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -126,29 +126,29 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: {block: key}
         text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         point: {block: call, input: count}
         text: 「星を並べる」の個数が6になっていることを確かめて実行し、結果と未確認の条件を書こう。差分を読み、今回記録する範囲を選ぶ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: タイムラインで対象区間と役割を振り返るね。別の変更を後に残すなら、次のコミットにも関係する区間を含めよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 実際の記録では代表者が作者とコミッターになるよ。本文に両方の役割と共同作者が載るか確かめよう。プッシュには送る人の権限も必要だよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 今日は送信しないで、確認した結果と次に試すことをメモするね。実際のペア作業が終わったら終了して、共有端末なら各自の接続も確認するよ。
         waitFor: advance
     - goto: more
@@ -161,7 +161,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           あとで再現しやすい完了メモは？
           A：Gのブロックを一度動かして星が6個出た
@@ -170,28 +170,28 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: A。確認した操作と結果を残せば、引き継ぐ人も動作を確かめられる。残った作業は別に書こう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 作業履歴のJSONには名前やメールが含まれる。資格情報が含まれないことと、誰にでも共有してよいことは別だよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: 記録は作業場所ごとなんだね。二人の時間を振り返るときは休憩を除いて、同じ区間を二重に数えないんだ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-2
+        anchor: caution-2
         text: 接続解除は作品・履歴・過去のコミットを消さない。Editorでの解除と、プロキシの接続停止やGitHub側の認可取り消しは別に確認する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           最後に二人で試運転する
