@@ -5,23 +5,23 @@
   "app": {
     "formatVersion": 1,
     "repository": "kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.115",
-    "tag": "v4.0.115",
-    "commit": "ece336c97ec84fa018e89aa59854577a986b7c06",
-    "publishedAt": "2026-12-21T07:35:56Z",
-    "sourceIdentity": "sha256:1c518856b9de4130188bcd6b20664084a86a20440c6547e0a7e9d019e7cbd00c",
+    "version": "4.0.124",
+    "tag": "v4.0.124",
+    "commit": "2448902574daa601cb199a384a94fc3738674f4b",
+    "publishedAt": "2026-12-22T13:35:30Z",
+    "sourceIdentity": "sha256:89ef86e71faba3c82342427c5c193ec53f12ccbf86f2df92eb11b4d3f5fcd86a",
     "artifact": {
-      "filename": "kamishibai-4.0.115.sb3",
-      "sha256": "6067ae2704284f54ac56c175b67fa3fcecfd46caf6aa66984f7d2a9cba660d88",
-      "size": 1795988,
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.115/kamishibai-4.0.115.sb3"
+      "filename": "kamishibai-4.0.124.sb3",
+      "sha256": "b10bc849b7f7c385a184e1eebc3ce777e1de787803cd106f836cb05bb681f4f6",
+      "size": 1815194,
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.124/kamishibai-4.0.124.sb3"
     }
   },
   "runtime": {
-    "version": "4.0.115",
-    "baseSha256": "6067ae2704284f54ac56c175b67fa3fcecfd46caf6aa66984f7d2a9cba660d88",
-    "runtimeSha256": "889707302312011913fd9c45584f8ed5895c88ab4f6ac544a1c1b3026da66131",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.115/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.124",
+    "baseSha256": "b10bc849b7f7c385a184e1eebc3ce777e1de787803cd106f836cb05bb681f4f6",
+    "runtimeSha256": "9fbb0695c5d720e959317eaf4503e23dc340f892d2afb3e986679f59c334c3f3",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.124/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "sources": {
@@ -41,7 +41,7 @@
   "artifact": {
     "filename": "pair-programming-4.0.sb3",
     "bytes": 154684,
-    "sha256": "ecfd2036813da8917e5780dfbd250c7dfe6bb9346fdcb05e9635e3235b45f63d",
+    "sha256": "c3169748ed6c6fa9ca88e5dc3cc5ef18218e067c2b412498e90b145bd673f9a3",
     "source": "story/pair-programming.k4.yml",
     "sourceSha256": "8f7bae126848459d9788399fcba9ea6f34d5afbd59c92c9dc4a7e8a155177833",
     "sections": 24,
@@ -63,8 +63,8 @@
   "artifacts": [
     {
       "filename": "pair-programming-roles-4.0.sb3",
-      "bytes": 93066,
-      "sha256": "eadee968cf26ff640fbde7f7e48e73769f39d3111a365031da54d23d0a1ce56e",
+      "bytes": 93065,
+      "sha256": "9d8d54c5f1ed02aaab2d1fbeea3e21d5d51d9e48514520f7bfd3df8cf1165371",
       "source": "story/lessons/pair-programming-roles.k4.yml",
       "sourceSha256": "1e7750b80926c6fdd5150e4290568fb6afba901ceb212fa21971053713d3d2c7",
       "sections": 4,
@@ -80,8 +80,8 @@
     },
     {
       "filename": "pair-programming-goal-4.0.sb3",
-      "bytes": 95503,
-      "sha256": "3e1ba5c89f554ca949924473522310380a97e6e9413c03542649eb82e2f0d830",
+      "bytes": 95502,
+      "sha256": "21328923a988ee61ba5a1629eb0a32a78ef0bbe0919878b9b9a2ffeadc8517bf",
       "source": "story/lessons/pair-programming-goal.k4.yml",
       "sourceSha256": "6e53df0b4e894f742fd97555560620fb84e6768a0bcae27ac4c7fc25a799a220",
       "sections": 4,
@@ -97,8 +97,8 @@
     },
     {
       "filename": "pair-programming-talk-edit-4.0.sb3",
-      "bytes": 96388,
-      "sha256": "8a35367c62147ad73525d4d66d3edafef6c433e218163e7b939ecbd2d4fe1df2",
+      "bytes": 96387,
+      "sha256": "54d587d50d120dade7ada92c397bdf945cb5d6af36360393409f74d2a1d63bea",
       "source": "story/lessons/pair-programming-talk-edit.k4.yml",
       "sourceSha256": "5df0e1a7a51939681ee8ceb4245dcbd9d54828231ef0b9750b83e462bf58f4a7",
       "sections": 4,
@@ -114,8 +114,8 @@
     },
     {
       "filename": "pair-programming-switch-4.0.sb3",
-      "bytes": 92055,
-      "sha256": "bc726e8ff9c21b1e2573c57ef1162d5f195d7c35a32d3e033ce1be11f744c293",
+      "bytes": 92052,
+      "sha256": "861d98296314890c52c604b26418512b4271197f93fcf71367ea4420cff58e57",
       "source": "story/lessons/pair-programming-switch.k4.yml",
       "sourceSha256": "d2cc9d53cb969a8e995ce22dc657df5b00086d901045df33ada8f56b5a62953c",
       "sections": 4,
@@ -132,7 +132,7 @@
     {
       "filename": "pair-programming-disagree-4.0.sb3",
       "bytes": 95868,
-      "sha256": "ad6140f40c24b1c409e82e648d41aba89ba63b70ce2755630efdd2c6b0914e6b",
+      "sha256": "8b957149d92c79d43de7cedcd25f68f93b7cc2652040bd925d2b98f793765fd2",
       "source": "story/lessons/pair-programming-disagree.k4.yml",
       "sourceSha256": "5e56e5b77d6fdd002a67972916e7d7572f9ae9a8def32fb6ac9c5d8827e74475",
       "sections": 4,
@@ -148,8 +148,8 @@
     },
     {
       "filename": "pair-programming-handoff-4.0.sb3",
-      "bytes": 92348,
-      "sha256": "1d24b63a161b696ee3419664ce735da6e14701eec262b9baf14776aecc5f6728",
+      "bytes": 92346,
+      "sha256": "3557a3351dc8e9b35fbe6beaa8318deea1fb7db89ce6f9183ab320e3adfb3780",
       "source": "story/lessons/pair-programming-handoff.k4.yml",
       "sourceSha256": "676a9e8ff066bf2bf11ab58238af7601ae4d82bca687f484bbd519defe5c3be6",
       "sections": 4,
@@ -166,7 +166,7 @@
     {
       "filename": "pair-programming-4.0.sb3",
       "bytes": 154684,
-      "sha256": "ecfd2036813da8917e5780dfbd250c7dfe6bb9346fdcb05e9635e3235b45f63d",
+      "sha256": "c3169748ed6c6fa9ca88e5dc3cc5ef18218e067c2b412498e90b145bd673f9a3",
       "source": "story/pair-programming.k4.yml",
       "sourceSha256": "8f7bae126848459d9788399fcba9ea6f34d5afbd59c92c9dc4a7e8a155177833",
       "sections": 24,
