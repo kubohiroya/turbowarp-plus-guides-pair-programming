@@ -139,6 +139,10 @@ scenes:
         anchor: practice-0
         point: {block: key}
         text: この単元は個数6から始まるよ。Gのかたまりを実行して数と間隔60を確認し、残っている作業を二人で説明しよう。
+        figure:
+          asset: blocks_switch_g_6
+          alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 6 60」が赤い枠で囲まれています。個数は6、間隔は60です。"
+          caption: "この単元は個数6から（赤い枠：星を並べる 6 60）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -155,6 +159,10 @@ scenes:
         anchor: practice-3
         point: editor.pair
         text: 交代後のドライバー名と現在のブランチを二人で確認するね。新しいドライバーが、個数6のコードと次の作業を説明できたら再開する。
+        figure:
+          asset: blocks_switch_g_6
+          alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 6 60」が赤い枠で囲まれています。個数は6、間隔は60です。"
+          caption: "この単元は個数6から（赤い枠：星を並べる 6 60）"
         waitFor: advance
     - goto: more
   more:
@@ -211,6 +219,13 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_switch_g_6:
+    kind: image
+    file: figures/blocks/switch-g-6.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_pair_programming_switch:
     kind: image
     file: figures/switch.svg

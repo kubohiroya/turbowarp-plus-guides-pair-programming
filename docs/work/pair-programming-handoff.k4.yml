@@ -135,6 +135,10 @@ scenes:
         anchor: practice-0
         point: {block: call, input: count}
         text: 「星を並べる」の個数が6になっていることを確かめて実行し、結果と未確認の条件を書こう。差分を読み、今回記録する範囲を選ぶ。
+        figure:
+          asset: blocks_handoff_g_6
+          alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 6 60」が赤い枠で囲まれています。"
+          caption: "個数が6になっているか確かめる（赤い枠：星を並べる 6 60）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -206,6 +210,13 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_handoff_g_6:
+    kind: image
+    file: figures/blocks/handoff-g-6.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_pair_programming_handoff:
     kind: image
     file: figures/handoff.svg
