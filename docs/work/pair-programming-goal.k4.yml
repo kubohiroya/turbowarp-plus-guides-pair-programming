@@ -142,12 +142,20 @@ scenes:
         anchor: practice-1
         point: {block: key}
         text: 変更前のGをクリックし、表示した数5・間隔60をナビゲーターが読み上げるね。
+        figure:
+          asset: blocks_goal_before
+          alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。5が個数、60が間隔です。"
+          caption: "変更前に読むのは「星を並べる 5 60」（赤い枠）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         point: {block: call, input: count}
         text: ドライバーが呼び出しの5を6へ変更しよう。ナビゲーターは定義の中身や間隔まで変えていないか見る。
+        figure:
+          asset: blocks_goal_change
+          alt: "上は「gキーが押されたとき」の台本で、「星を並べる 5 60」の呼び出しが赤い枠です。下は「星を並べる」の定義で、枠はなく、ここは変えません。"
+          caption: "変えるのは呼び出しの5だけ（赤い枠）。下の定義は変えない"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -204,6 +212,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_goal_before:
+    kind: image
+    file: figures/blocks/goal-before.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_goal_change:
+    kind: image
+    file: figures/blocks/goal-change.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_pair_programming_goal:
     kind: image
     file: figures/goal.svg
