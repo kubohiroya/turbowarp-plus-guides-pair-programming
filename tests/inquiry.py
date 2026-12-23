@@ -1,9 +1,8 @@
-from urllib.parse import quote
 """Run the lesson and check the inquiry in the published Editor."""
 import http.server
 import threading
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import quote
 from playwright.sync_api import sync_playwright, expect
 
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),http.server.SimpleHTTPRequestHandler)
@@ -42,8 +41,17 @@ with sync_playwright() as pw:
         page.goto(editor,wait_until='domcontentloaded',timeout=90000)
         page.wait_for_function("()=>window.vm?.runtime?.getTargetForStage()?.variables.hits",timeout=90000)
         for term,expected in [('星の庭',['B1']),('星',['B1','B5']),('地図',['B2','B5']),('山',[]),('',[])]:
-            page.evaluate("""()=>{window.asked=false; window.vm.runtime.once('QUESTION',()=>window.asked=true);window.vm.greenFlag()}""")
-            page.wait_for_function('()=>window.asked')
+            # Green flag can dismiss an earlier prompt with a null QUESTION.
+            page.evaluate("""()=>new Promise(resolve=>{
+                const runtime=window.vm.runtime;
+                function asked(text){
+                    if(typeof text!=='string'||!text.startsWith('書名')) return;
+                    runtime.removeListener('QUESTION',asked);
+                    resolve(text);
+                }
+                runtime.on('QUESTION',asked);
+                window.vm.greenFlag();
+            })""")
             page.evaluate("s=>{window.vm.runtime.emit('ANSWER',s)}",term)
             page.wait_for_function('()=>!window.vm.runtime.threads.some(t=>!t.updateMonitor)')
             hits,count,msg=page.evaluate("()=>['hits','件数','案内'].map(k=>window.vm.runtime.getTargetForStage().variables[k].value)")
