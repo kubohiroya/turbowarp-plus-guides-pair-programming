@@ -67,16 +67,18 @@ export async function buildLessonPages(root: string, course: any, lessons: any[]
 }
 
 export async function recordTalkBuild(root: string, course: any, lessons: any[]) {
+    await import('./sync-glossary.mjs');
+    const {glossaryFiles} = await import('./load-specialist.mjs');
     await addGuideNavigation(root, course.id);
     const output = path.join(root, 'docs/talk-lessons');
     const sha = (bytes: Uint8Array) => createHash('sha256').update(bytes).digest('hex');
-    const sources = ['story/assessment-checks.json', 'scripts/guide-navigation.mjs', 'story/diagrams.tsv', 'story/diagram-frames.json', 'scripts/diagram-index.mjs', 'scripts/diagram-index-view.mjs',
+    const sources = ['glossary.lock.json', 'story/terms.tsv', 'scripts/glossary.ts', 'scripts/load-specialist.mjs', 'scripts/specialist-glossary.mjs', 'scripts/sync-glossary.mjs', 'story/assessment-checks.json', 'scripts/guide-navigation.mjs', 'story/diagrams.tsv', 'story/diagram-frames.json', 'scripts/diagram-index.mjs', 'scripts/diagram-index-view.mjs',
         'story/course.json', ...lessons.flatMap(({entry}: any) => ['story/' + entry.source, 'story/' + entry.presentation]),
         ...['build-talk-lessons.ts', 'build-talk-assets.ts', 'cast-art.ts', 'build-lesson-pages.ts', 'lesson-dsl.ts'].map(s => 'scripts/' + s),
         ...['pura-explain.svg', 'moko-think.svg', 'moko-celebrate.svg'].map(s => 'story/assets/' + s),
         ...(course.id === 'intro' ? ['story/specialist-courses.json', 'exercises/talk/functions-practice.sprite3', 'exercises/talk/keyword-search.sprite3'] :
             ['scripts/talk-sprite-builder.ts', 'scripts/talk-star-practice.ts', 'exercises/talk/practice.ts', ...course.extraSources])];
-    const files = ['../practice-guide.html', '../learning-path.html', 'diagram-index.js', 'diagram-index.css', 'index.json', 'index.html', ...(course.id === 'intro' ? ['specialists.html'] : ['../index.html', 'practice-checks.json']),
+    const files = [...glossaryFiles, '../practice-guide.html', '../learning-path.html', 'diagram-index.js', 'diagram-index.css', 'index.json', 'index.html', ...(course.id === 'intro' ? ['specialists.html'] : ['../index.html', 'practice-checks.json']),
         ...lessons.map(({entry}: any) => entry.file), ...(await readdir(path.join(output, 'assets'))).map(file => 'assets/' + file)];
     await writeFile(path.join(output, 'build-manifest.json'), JSON.stringify({version: 1, issue: 'kubohiroya/turbowarp-plus-guides-intro#5',
         course: course.id, lessons: lessons.length,

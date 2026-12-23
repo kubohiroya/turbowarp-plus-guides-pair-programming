@@ -55,3 +55,9 @@ npm run check:dsl
 作業範囲は [Intro #5](https://github.com/kubohiroya/turbowarp-plus-guides-intro/issues/5) の講座整備に対応します。[素材とライセンス](NOTICE.md)も参照してください。
 
 [DSL移行の検証記録](verification/dsl-20261213.json)と[画面構成に合わせた文言変更](verification/dsl-wording-changes-20261213.json)を参照できます。
+
+### 用語索引の更新
+
+各単元の会話を対象に、`story/terms.tsv` の各行を ID、見出し語、ひらがなの読み、定義の順にタブで区切ります。見出し語は台本の表記に合わせます。長い一致を優先し、Web版の最初の出現に説明を添えます。`npm run build` で再生成し、`npm run check:glossary` で全語・全単元・会話と台本のリンク先を検査します。
+
+生成・検査の正本は [Git講座](https://github.com/kubohiroya/turbowarp-plus-guides-git) です。版は `glossary.lock.json` に固定しています。更新時のみ、レビュー済みの版を隣にチェックアウトし、`node scripts/sync-glossary.mjs ../turbowarp-plus-guides-git` で取り込み、再生成・検査します。

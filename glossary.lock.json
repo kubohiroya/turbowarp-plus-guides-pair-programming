@@ -1,0 +1,10 @@
+{
+  "source": "kubohiroya/turbowarp-plus-guides-git",
+  "revision": "b68568f2d5403b6faf740acb2f09db5a3d7945b7",
+  "hashes": {
+    "glossary.ts": "a53112b55acc17d0193bcccf52a4215096c04f3ecd2bff52ccc08e71cb863ce0",
+    "sync-glossary.mjs": "6db8755db5f40ff54ea088d211570626a7ac2a4658b59e28b0a569b394bd7c60",
+    "specialist-glossary.mjs": "804eb6c3cd1a95ef1dc04f1b54a8bfd9e604c25404d8aba8faec2a2af0bd49c3",
+    "load-specialist.mjs": "ecc91256912e450c67085abf407866f11d050c34d2d11977d4c0ae2b67918865"
+  }
+}
