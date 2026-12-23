@@ -59,6 +59,9 @@ def inc(k,v=1):
 
 def build(version):
     blocks.clear()
+    variables['版'][1]=version
+    variables['検索語'][1]=''
+    variables['案内'][1]='緑の旗で開始'
     match=(compare('equals',item('titles','行'),'検索語') if version==1 else
            block('operator_contains',STRING1=item('titles','行'),STRING2='検索語'))
     search=chain(
@@ -90,7 +93,7 @@ def build(version):
                  costumes=[dict(name='図書室',dataFormat='svg',assetId=asset,md5ext=asset+'.svg',
                                 bitmapResolution=1,rotationCenterX=240,rotationCenterY=180)])
     monitors = [dict(id=k,mode='default',opcode='data_variable',params={'VARIABLE':k},
-                     spriteName=None,value=0,width=0,height=0,x=12,y=43+i*31,visible=True,
+                     spriteName=None,value=variables[k][1],width=0,height=0,x=12,y=43+i*31,visible=True,
                      sliderMin=0,sliderMax=100,isDiscrete=True) for i,k in enumerate(variables)]
     for i,(key,(title,values)) in enumerate((k,lists[k]) for k in ['hits']):
         monitors.append(dict(id=key,mode='list',opcode='data_listcontents',params={'LIST':title},
