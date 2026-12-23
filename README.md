@@ -64,4 +64,6 @@ npm run check:dsl
 
 ## 講座テンプレート
 
-単元の読込、素材・ページ生成、アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://www.npmjs.com/package/@kubohiroya/turbowarp-plus-guides-template/v/0.2.0) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
+単元の読込、素材・ページ生成、アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://www.npmjs.com/package/@kubohiroya/turbowarp-plus-guides-template/v/0.2.1) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
+
+操作を案内する台詞に `point` を指定し、共通テンプレートで対象を検証して `guideAutoPopout` を有効にします。とびだすガイドをオフにすると、同じタブでは次の単元でもその選択を保ちます。

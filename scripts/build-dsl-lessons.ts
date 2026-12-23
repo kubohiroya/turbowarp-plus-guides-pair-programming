@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MPL-2.0
 import {drawingSize} from './cast-art.ts';
 import assert from 'node:assert/strict';
+import {installPopout} from '@kubohiroya/turbowarp-plus-guides-template/src/popout.mjs';
 import {bindRuntime, runtimeReference} from './kamishibai-loader.ts';
 import {createHash} from 'node:crypto';
 import {readFile, writeFile, mkdir} from 'node:fs/promises';
@@ -71,13 +72,7 @@ const blankCostume = strToU8('<svg xmlns="http://www.w3.org/2000/svg" width="2" 
 
 /** Targets the Editor Guide registers (turbowarp-plus-editor-guide src/host.tsx); other names would show as unavailable. */
 // Editor Guide 0.12.0 targets (turbowarp-plus-editor-guide src/targets.ts, plus code.zoom in src/point.ts).
-export const guideTargets = new Set(['editor.fileMenu', 'editor.editMenu', 'editor.codeMenu', 'editor.logo',
-    'editor.projectTitle', 'editor.runView', 'editor.stage', 'editor.runMenu', 'editor.displayMenu',
-    'editor.sourceTab', 'palette.events', 'palette.guide', 'tutorial.references', 'tutorial.notes',
-    'tutorial.toggle', 'editor.pair', 'editor.account', 'editor.greenFlag', 'sprite.list', 'sprite.search',
-    'drawer.projectFolder', 'drawer.gitHistory', 'drawer.agents', 'project.search', 'panel.layout', 'panel.code',
-    'panel.functions', 'panel.calls', 'panel.costumes', 'panel.sounds', 'panel.variables', 'panel.messages',
-    'palette.categories', 'palette.variables', 'palette.menu', 'code.find', 'code.workspace', 'code.zoom']);
+export {guideTargets} from '@kubohiroya/turbowarp-plus-guides-template/src/popout.mjs';
 
 /** Keep broadcast identities separate when several practice sprites share a course. */
 export function isolatePractice(target: any, prefix: string) {
@@ -147,18 +142,7 @@ export async function buildDslLessons() {
                 for (const [file, data] of Object.entries(archive)) if (file !== 'sprite.json') files[file] = data;
                 project.targets.push(sprite);
             }
-            const binding = spriteFiles.get(filename)!;
-            for (const section of lesson.manifest.sections) for (const {point} of section.steps) {
-                if (point === undefined) continue;
-                if (typeof point === 'string') assert.ok(guideTargets.has(point), lesson.entry.id + ': unknown guide target ' + point);
-                else {
-                    const target = project.targets.find((t: any) => t.name === binding.name);
-                    const block = target.blocks[binding.prefix + point.block];
-                    assert.ok(block && (!point.input || Object.hasOwn(block.inputs, point.input)),
-                        lesson.entry.id + ': missing practice block or input ' + JSON.stringify(point));
-                }
-                guides.set(lesson.entry.id, binding);
-            }
+            guides.set(lesson.entry.id, spriteFiles.get(filename)!);
         }
         const practiceName = project.targets[1].name;
         for (const [actor, costume, filename] of [['Pura', 'PuraExplain', 'pura-explain.svg'], ['Moko', 'MokoThink', 'moko-think.svg']]) {
@@ -191,19 +175,7 @@ export async function buildDslLessons() {
                 dsl4NarrativeControl: true, dsl4TurboWarpActionSurface: true, dsl4SpeechAdvanceTypewriter: true},
             replaceExisting: true, distributionProfile: 'source', embeddedSourceDocuments: true});
         const built = unzipSync(result.bytes), builtProject = JSON.parse(strFromU8(built['project.json']));
-        if (guides.size) {
-            // Lines with `point` turn on the popout guide for this practice sprite.
-            const comments = Object.values(builtProject.targets[0].comments) as {text: string}[];
-            const marker = ' // _twconfig_';
-            const comment = comments.find(c => c.text.split('\n').some(line => line.endsWith(marker)));
-            assert.ok(comment, 'Missing chat configuration');
-            comment.text = comment.text.split('\n').map(line => {
-                if (!line.endsWith(marker)) return line;
-                const config = JSON.parse(line.slice(0, -marker.length));
-                config.plusPresentation.guidePractices = Object.fromEntries(guides);
-                return JSON.stringify(config) + marker;
-            }).join('\n');
-        }
+        installPopout(builtProject, job.lessons, guides);
         builtProject.extensionStorage.kubohiroyakamishibai4.components.kubohiroyakamishibairuntime4.application.startup = 'story';
         bindRuntime(builtProject, playback);
         built['project.json'] = strToU8(JSON.stringify(builtProject));
