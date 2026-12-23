@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>「星」だけで本を探せる？｜プラとモコの総合演習</title><link rel="stylesheet" href="inquiry.css"></head>
+<body><turbowarp-plus-header family-only data-guide-family><a href="https://kubohiroya.github.io/turbowarp-plus-packages/" style="display:block;padding:.5rem 1rem;font:600 .92rem/1.6 system-ui,sans-serif">TurboWarp Plus</a></turbowarp-plus-header><script type="module" data-guide-family src="https://kubohiroya.github.io/turbowarp-plus-site-header/dist/auto.js"></script><main><div role="navigation" aria-label="上位の目次" data-guide-up style="display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center;margin:0 0 1rem;font:600 .92rem/2 system-ui,sans-serif"><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">全講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a href="https://kubohiroya.github.io/turbowarp-plus-guides-intro/talk-lessons/specialists.html">専門講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a data-catalog href="../index.html">講座トップ</a></div>
+<header><small>情報Ⅱ　総合演習　｜　図書室の蔵書検索　｜　50分 × 6</small>
+<h1>「星」だけで本を探せる？</h1>
+<p>モコ「表紙に星があった本、なんて題だっけ？」<br>プラ「題名に『星』がある本なら探せるよ。表紙の絵まで探せるかな？」</p>
+<p>図書委員の依頼を受けて、題名の一部しか覚えていない人のための検索画面を二人で作る。どこまで探せるかは、実際に使う人と決めよう。</p>
+<nav><a href="#need">1 課題</a><a href="#design">2 設計</a><a href="#build">3 制作</a><a href="#test">4 検査</a><a href="#user">5 観察</a><a href="#present">6 発表</a></nav></header>
+<aside id="files"><b>班の実習ノート</b>　<span id="progress"></span>
+<p>名前は使わず、担当はA・Bで記入。自動保存や送信はしません。毎時間、終了前にJSONを保存し、次の時間に読み込みます。作品とGit履歴は別に保存します。</p>
+<button id="save" disabled>途中経過を保存</button><label class="file">JSONを読み込む<input type="file" accept=".json" id="load" disabled></label>
+<button id="print" disabled>記録を印刷</button><output id="status" role="status"></output></aside>
+<section id="need"><h2>1　誰が、何に困っている？</h2>
+<p>モコ「『星』って入れたら1冊かな？」　プラ「まず予想を紙に書いて、初版で試そう」</p>
+<a class="go" id="v1" target="_blank" rel="noopener" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-pair-programming%2Finquiry%2Fsearch-v1.sb3">初版をEditorで開く</a>　<a download href="search-v1.sb3">初版SB3</a>
+<p>Editor上部の「実行画面を開く」を押す。別ウィンドウが開かないときは横のメニューで表示方法を選ぶ。実行画面で入力欄が出ていなければ緑の旗を押し、「星の庭」と入力してEnterで確定する。もう一度旗を押して「星」を試す。既知の書名なら探せるのに一部だけでは探せないのはなぜ？　利用者役に何を覚えていたか聞こう。</p>
+<ul><li><b>R1</b>　書名に入力した文字列を含む本を、蔵書順にIDと書名で全件表示する。</li>
+<li><b>R2</b>　前の結果を消す。該当なしと、文字を入れずに確定した場合を区別する。</li>
+<li><b>R3</b>　初めての人が説明を受けずに操作できるかを確かめる。成功の条件は班で決める。</li></ul>
+<label>課題と予想　誰のどんな困り事を解決する？<textarea id="problem" placeholder="初版の予想と実際、利用者役の言葉を区別して書く"></textarea></label>
+<label>R3の成功条件と、今回扱わない検索<textarea id="goal" placeholder="例　初見で30秒以内に2冊のIDを答えられる。表紙の画像は対象外"></textarea></label>
+<p>確認の目安　他の班が同じ方法で成否を判定できるか。<a href="../talk-lessons/#chapter-02">ペアで目標を決める</a></p></section>
+<section id="design"><h2>2　データと仕事を分ける</h2>
+<p>プラ「『地図』は何冊に入っている？」　モコ「書名を並べ替えても、IDは元の行のままでいいの？」</p>
+<table><caption>架空の蔵書　1行1冊</caption><thead><tr><th>行</th><th>ID</th><th>書名</th><th>ページ</th></tr></thead><tbody id="books"></tbody></table>
+<p><a download href="books.csv">蔵書CSV</a>　<a href="https://kubohiroya.github.io/turbowarp-plus-guides-state-design/library/">図書室の統計・データベース実習</a>の4冊にB5を追加した。SB3はIDと書名だけを使う。IDは重複不可。2本のリストの同じ行が同じ本を指す。</p>
+<p>紙に入力欄・結果一覧・再検索の案内を描き、相手に指で試してもらう。次に「入力 → 空欄の判定 → 各行を検索 → IDと書名を表示」の流れを描く。IDと書名を別々に並べ替えたときの誤りを説明しよう。</p>
+<label>設計　各処理が受け取る値・返す値、データが崩れる例<textarea id="schema"></textarea></label>
+<label>分担　R1とR2の担当、確認者、交代のタイミング、紙の試作で気付いた点<textarea id="roles"></textarea></label>
+<p>確認の目安　担当同士で同じ入出力を説明できるか。<a href="https://kubohiroya.github.io/turbowarp-plus-guides-functions/talk-lessons/#chapter-03">機能の分け方</a></p></section>
+<section id="build"><h2>3　初版を改修し、差分を残す</h2>
+<p>モコ「一致を『含む』に直せば完成？」　プラ「空の文字列も含まれていると判定されたら、どうなる？」</p>
+<ol><li><a href="https://kubohiroya.github.io/turbowarp-plus-guides-git/local.html">Git前編の第1〜4単元</a>に沿い、初版を自分の端末のGit有効な作品フォルダーに保存。最初のコミットを記録する。GitHubへの接続は不要。</li>
+<li>Aがステージのコードを開く。繰り返しの中の「書名の行番目 ＝ 検索語」を「書名の行番目 に 検索語 が含まれる」に置き換える。Bは左右の順序と、件数の増加位置を確認。T1〜T3を試し、「R1 書名の一部で探す」と記録する。</li>
+<li>交代。Bが検索語の代入より下の繰り返しと結果案内を「もし〜なら、でなければ」で囲む。検索語の長さが0なら案内を「文字を入れてね」にし、それ以外だけ検索する。質問文にも入力例を加える。Aは検索前に件数と一覧が消えることを確認。T4・T5を試し、「R2 空入力と0件を区別」と記録する。</li>
+<li>保存、差分確認、必要な変更だけをステージ、コミットの順に進める。初版からの変更を相手が一つずつ説明し、関係ない変更を除く。中断時は作品フォルダーを保管する。</li></ol>
+<label>変更記録　初版・R1・R2のコミットID、変更したブロックと理由、相手の指摘<textarea id="diff"></textarea></label>
+<details><summary>改善例と照合する　自分たちの試作後に開く</summary>
+<p>初版の完全一致を部分一致に変え、空文字を検索前に分岐。入力例と版の表示も更新した。空白だけの入力は空文字に含めない。「ほし」と「星」の読み替えも未対応。</p>
+<a class="go" id="v2" target="_blank" rel="noopener" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-pair-programming%2Finquiry%2Fsearch-v2.sb3">改善例をEditorで開く</a>　<a download href="search-v2.sb3">改善例SB3</a></details>
+<details><summary>環境別の進め方　GitHubと実AIは任意</summary>
+<p>ローカルの作品フォルダーが使える端末で実施する。前編第9・10単元の分岐統合の実操作には外部Gitが必要で、今回の必須範囲は第1〜4単元。非対応端末では版別SB3と変更前後の画面で代替し、Git操作は未実施と記す。</p>
+<p>GitHubを使う班は本人のアカウント、学校の許可、練習先の権限を確認し、<a href="https://kubohiroya.github.io/turbowarp-plus-guides-git/github.html">Git後編</a>で別ブランチの差分をレビューする。観察記録や個人情報は公開しない。</p>
+<p>実AIを使う場合は利用資格・学校の許可・利用可能なアカウントと端末を確認。<a href="https://kubohiroya.github.io/turbowarp-plus-guides-vibe-coding/talk-lessons/real-ai.html">実AI導入ガイド</a>に従い、必要ならProject Folder Starterで練習用コピーを作り、EditorとAIに同じコピーだけを開く。R2のテスト案を依頼し、人が採否と理由を記す。実AIなしなら相手が案を出す。</p></details></section>
+<section id="test"><h2>4　部品をつないで試す</h2>
+<p>プラ「1件目しか表示されないとしたら、どれで見つかる？」　モコ「2冊とも出るかと、次の検索で消えるかも確かめよう」</p>
+<p>下の見本で期待値を確かめた後、必ず自分たちの作品で上から順に毎回旗を押して試す。見本はEditorの実行記録には含めない。</p>
+<form id="try"><label>見本に入力 <input id="term" maxlength="40" value="星"></label><button disabled id="compare">初版と改善例を比較</button></form><output id="result" aria-live="polite"></output>
+<div id="cases"></div>
+<label>テストした版と環境、失敗の理由、修正した箇所、再試験の結果<textarea id="fix"></textarea></label>
+<p>確認の目安　1行の比較は単体、入力から一覧までが結合、修正後に以前の成功例を再実行するのが回帰テスト。<a href="https://kubohiroya.github.io/turbowarp-plus-guides-debugging/talk-lessons/#chapter-05">テストで約束を残す</a> ／ <a href="https://kubohiroya.github.io/turbowarp-plus-guides-refactoring/talk-lessons/#chapter-01">整理の前に基準を作る</a></p></section>
+<section id="user"><h2>5　初めて使う人の様子から直す</h2>
+<p>モコ「全部テストに通ったのに、旗を押すところで迷ってる！」　プラ「操作を教えずに、どこで止まったか記録しよう」</p>
+<p>別の班の協力者に同意を得て「題に『星』が入る本のIDを全部教えて」と依頼。実名・顔・音声は記録しない。開始から回答までの秒数、正答、助言の有無を記す。入力例か再検索の案内のどちらか一つを直し、別の初見の人に同じ課題を依頼する。協力者がいなければ未実施として計画を残す。</p>
+<label>U1 ／ R3　観察した事実、本人の言葉、班の解釈を分けて書く<textarea id="before"></textarea></label>
+<label>改善とU2 ／ R3　変更した一つの点・版・再評価の結果・T1〜T5の再確認<textarea id="after"></textarea></label>
+<p>確認の目安　R3を満たしたかを示し、少人数で一般化できない点も述べる。<a href="https://kubohiroya.github.io/turbowarp-plus-guides-playtesting/talk-lessons/#chapter-02">観察の方法</a></p></section>
+<section id="present"><h2>6　作品と根拠を示して発表する</h2>
+<p>プラ「便利になりました、だけで伝わるかな？」　モコ「『星』を検索して、どこを直したら何が変わったか見せよう」</p>
+<p>保存した配布版を別の状態で開き直し、3分で課題、実演、差分、T番号とU番号の根拠、残る限界の順に伝える。二人とも担当外の変更について一問ずつ答える。<a href="https://kubohiroya.github.io/turbowarp-plus-guides-distribution/talk-lessons/#chapter-05">配布版を開き直す</a></p>
+<label>チーム　提出版のファイル名・コミット、発表要旨、質疑で見つけた次の課題<textarea id="release"></textarea></label>
+<label>本人A　自分の変更・根拠・相手に教わったこと・質問への答え<textarea id="a"></textarea></label>
+<label>本人B　自分の変更・根拠・相手に教わったこと・質問への答え<textarea id="b"></textarea></label>
+<p>提出物　動作する班のSB3、実際の差分、記入したノート、各自の口頭説明。ノートは上部からJSONで保存または印刷する。</p></section>
+<section><h2>先生へ　配当と採点例</h2>
+<details><summary>6時間の授業案・ルーブリック・転用</summary>
+<p>各50分。第1時は試用15分と要件35分、第2時は紙の試作25分と設計25分、第3時は環境準備10分と交代制作40分、第4時は結合テスト30分と修正20分、第5時は観察15分・改善20分・再評価15分、第6時は配布確認10分・班別並行発表30分・個人説明10分。</p>
+<p>班10点：要件と設計、動く版、差分と分担、再現可能な試験記録、利用者評価に基づく改善の5項目。個人10点：担当の説明、他者の変更のレビュー、テストの根拠、質疑応答、限界と次の提案の5項目。各項目は根拠を示して説明できれば2点、説明が部分的なら1点、未確認は0点。観察機会がない班は観察計画を別に評価し実施と区別する。</p>
+<p>例　「検索できた」だけなら試験記録は1点。「R1のT2、初版0件、改修後B1とB5。最初の一致で止めず5行を調べた」と版と再現手順を示せれば2点。班の点数が同じでも本人の説明は別々に評価する。</p>
+<p>学園祭案内に転用する場合は蔵書IDを企画ID、書名を企画名、ページ数を会場に変更し、同名企画や会場変更を試験に加える。<a href="https://kubohiroya.github.io/turbowarp-plus-guides-events/network/">案内所の通信実習</a>を使うなら、通信不可のときの代替案も設計する。</p>
+</details></section>
+</main><script type="module" src="lab.mjs"></script></body></html>

@@ -1,0 +1,26 @@
+name: Library inquiry
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'docs/inquiry/**'
+      - 'scripts/build-inquiry.py'
+      - 'tests/inquiry.py'
+      - '.github/workflows/inquiry.yml'
+permissions:
+  contents: read
+jobs:
+  inquiry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build-inquiry.py && git diff --exit-code docs/inquiry
+      - run: pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/inquiry.py
