@@ -61,3 +61,7 @@ npm run check:dsl
 各単元の会話を対象に、`story/terms.tsv` の各行を ID、見出し語、ひらがなの読み、定義の順にタブで区切ります。見出し語は台本の表記に合わせます。長い一致を優先し、Web版の最初の出現に説明を添えます。`npm run build` で再生成し、`npm run check:glossary` で全語・全単元・会話と台本のリンク先を検査します。
 
 生成・検査の正本は [Git講座](https://github.com/kubohiroya/turbowarp-plus-guides-git) です。版は `glossary.lock.json` に固定しています。更新時のみ、レビュー済みの版を隣にチェックアウトし、`node scripts/sync-glossary.mjs ../turbowarp-plus-guides-git` で取り込み、再生成・検査します。
+
+## 講座テンプレート
+
+単元の読込、素材・ページ生成、アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://github.com/kubohiroya/turbowarp-plus-guides-template/tree/d9f74936a3c149c3d3f5ae250f363ddc227d9c90) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
