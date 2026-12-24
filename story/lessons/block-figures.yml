@@ -9,7 +9,7 @@
 output: figures/blocks
 figures:
   roles:
-    - anchors: [feature-7, practice-3]
+    - anchors: [feature-7]
       file: roles-g-call.svg
       project: docs/work/pair-programming-roles-4.0.sb3
       target: 講座：二人で一つの作業
@@ -35,7 +35,7 @@ figures:
       caption: 変えるのは呼び出しの5だけ（赤い枠）。下の定義は変えない
       alt: 上は「gキーが押されたとき」の台本で、「星を並べる 5 60」の呼び出しが赤い枠です。下は「星を並べる」の定義で、枠はなく、ここは変えません。
   talk-edit:
-    - anchors: [feature-2, practice-2]
+    - anchors: [feature-2]
       file: talk-edit-define.svg
       project: docs/work/pair-programming-talk-edit-4.0.sb3
       target: 講座：声に出しながら直す
@@ -52,7 +52,7 @@ figures:
       caption: 最初の数値5を指してから変える（赤い枠：星を並べる 5 60）
       alt: 「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。変えるのは最初の5で、60はそのままです。
   switch:
-    - anchors: [practice-0, practice-3]
+    - anchors: [practice-3]
       file: switch-g-6.svg
       project: docs/work/pair-programming-switch-4.0.sb3
       target: 講座：作業の区切りで交代
@@ -60,37 +60,3 @@ figures:
       highlight: [{opcode: procedures_call}]
       caption: この単元は個数6から（赤い枠：星を並べる 6 60）
       alt: 「gキーが押されたとき」の台本。もしの中の「星を並べる 6 60」が赤い枠で囲まれています。個数は6、間隔は60です。
-  disagree:
-    - anchors: [practice-0]
-      file: disagree-start.svg
-      project: docs/work/pair-programming-disagree-4.0.sb3
-      target: 講座：意見が違ったら試す
-      parts: [{script: {opcode: whenkeypressed, label: g}}]
-      highlight: [{opcode: procedures_call}]
-      caption: 出発点は「星を並べる 6 60」（赤い枠）
-      alt: 「gキーが押されたとき」の台本。もしの中の「星を並べる 6 60」が赤い枠で囲まれています。個数6、間隔60で実行します。
-    - anchors: [practice-1]
-      file: disagree-gap.svg
-      project: docs/work/pair-programming-disagree-4.0.sb3
-      target: 講座：意見が違ったら試す
-      parts: [{script: {opcode: whenkeypressed, label: g}}]
-      highlight: [{opcode: procedures_call}]
-      caption: 案1：呼び出しの間隔60だけを50へ（赤い枠）
-      alt: 「gキーが押されたとき」の台本。「星を並べる 6 60」が赤い枠で囲まれています。変えるのは二つ目の60だけで、個数6はそのままです。
-    - anchors: [practice-2]
-      file: disagree-start-x.svg
-      project: docs/work/pair-programming-disagree-4.0.sb3
-      target: 講座：意見が違ったら試す
-      parts: [{script: {opcode: procedures_definition}}]
-      highlight: [{opcode: gotoxy}]
-      caption: 案2：定義の開始位置だけを変える（赤い枠：x座標を-40、y座標を0にする）
-      alt: 「星を並べる」の定義。隠す、変数の初期化の後の「x座標を-40、y座標を0にする」が赤い枠で囲まれています。その下でクローンを作り、x座標を間隔ずつ変えます。
-  handoff:
-    - anchors: [practice-0]
-      file: handoff-g-6.svg
-      project: docs/work/pair-programming-handoff-4.0.sb3
-      target: 講座：終わりに確認と記録
-      parts: [{script: {opcode: whenkeypressed, label: g}}]
-      highlight: [{opcode: procedures_call}]
-      caption: 個数が6になっているか確かめる（赤い枠：星を並べる 6 60）
-      alt: 「gキーが押されたとき」の台本。もしの中の「星を並べる 6 60」が赤い枠で囲まれています。

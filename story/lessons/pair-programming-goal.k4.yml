@@ -161,6 +161,10 @@ scenes:
         styles: [moko]
         anchor: practice-3
         text: 同じGのかたまりを実行し、表示した数6と見た目を二人で確認するね。合意した条件と実際の結果を分けて残す。
+        figure:
+          asset: result_goal_practice_3
+          alt: "呼び出しの一つ目の値が6に変わり、赤い枠で囲まれている。ステージに星が六つ並び、表示した数は6、最後の間隔は60。"
+          caption: "5を6へ変えた後：表示した数は6、間隔は60のまま"
         waitFor: advance
     - goto: more
   more:
@@ -212,6 +216,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_goal_practice_3:
+    kind: image
+    file: figures/results/goal-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_goal_before:
     kind: image

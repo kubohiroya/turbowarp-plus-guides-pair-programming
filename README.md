@@ -24,6 +24,15 @@
 - 練習用スプライトのブロックは `point: {block: call, input: count}` のように指します。ブロック ID は [exercises/talk/practice.ts](exercises/talk/practice.ts) などで `named('call', ...)` と付け、関数の入力名は `procedure(..., {inputs: ['count', 'gap']})` で付けます。`input` を省略するとブロック本体を囲みます。ブロックと入力名は生成時に照合します。
 - 指すのは操作する場所を伝える行です。答えを考えさせる問いかけの行や、自分で探してもらう行には付けません。
 
+### 操作した結果の図
+
+操作や編集の結果を言う台詞には、変更後のブロックと、実行後の変数・ステージを描いた図を付けます。操作する場所は `point` で指し、結果はこの図で見せます。
+
+- 定義は `scripts/result-figures.mjs` です。`edit` で変更、`do` で操作、`expect` で台詞が言う結果を書きます。
+- `npm run figures:results -- 単元ID` が、実際の Plus Editor で操作して `story/lessons/figures/results/` に描きます。結果が `expect` と違えば止まります。先に `npm i --no-save playwright` が要ります。
+- メニューや入力欄など、画面そのものの図の定義は `scripts/screen-figures.mjs` です。`npm run figures:screens -- 単元ID` が、実際の画面を操作してSVGに写します。`text` に書いた文字が画面になければ止まります。
+- 初回は台本に `figure` と `assets` も書き込みます。その後に `npm run build` をします。
+
 ## 生成物と依存
 
 - `docs/work/<単元ID>-4.0.sb3`：単元ごとの台本・プラ・モコ・実際の練習コードを同梱。

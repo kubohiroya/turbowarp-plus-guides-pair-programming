@@ -138,9 +138,9 @@ scenes:
         point: {block: key}
         text: 個数6・間隔60のGを実行し、どの星が見切れるかを二人で確認しよう。
         figure:
-          asset: blocks_disagree_start
-          alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 6 60」が赤い枠で囲まれています。個数6、間隔60で実行します。"
-          caption: "出発点は「星を並べる 6 60」（赤い枠）"
+          asset: result_disagree_practice_0
+          alt: "「星を並べる 6 60」の結果。六つの星が中央の左から右へ並び、右端の星はステージの外へはみ出す。"
+          caption: "出発点（個数6・間隔60）：右端の星が見切れる"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -148,9 +148,9 @@ scenes:
         point: {block: call, input: gap}
         text: 間隔だけを60から50へ変えて実行するね。個数と開始位置を変えず、両端が見えるか記録する。
         figure:
-          asset: blocks_disagree_gap
-          alt: "「gキーが押されたとき」の台本。「星を並べる 6 60」が赤い枠で囲まれています。変えるのは二つ目の60だけで、個数6はそのままです。"
-          caption: "案1：呼び出しの間隔60だけを50へ（赤い枠）"
+          asset: result_disagree_practice_1
+          alt: "呼び出しの二つ目の値が50に変わり、赤い枠で囲まれている。六つの星が、間を狭めて右端まで並ぶ。"
+          caption: "案1（間隔だけ50）：右端の星まで見える"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -158,9 +158,9 @@ scenes:
         point: {block: def}
         text: 間隔を60へ戻してから、定義の開始位置x=-40を別の値へ変えて試そう。同時に二か所を変えない。
         figure:
-          asset: blocks_disagree_start_x
-          alt: "「星を並べる」の定義。隠す、変数の初期化の後の「x座標を-40、y座標を0にする」が赤い枠で囲まれています。その下でクローンを作り、x座標を間隔ずつ変えます。"
-          caption: "案2：定義の開始位置だけを変える（赤い枠：x座標を-40、y座標を0にする）"
+          asset: result_disagree_practice_2
+          alt: "定義の中の「x座標を-150、y座標を0にする」が赤い枠で囲まれている。間隔60のまま、六つの星がステージの中に並ぶ。"
+          caption: "案2（間隔は60、開始位置だけx=-150）：六つとも見える"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -217,25 +217,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_disagree_practice_2:
+    kind: image
+    file: figures/results/disagree-practice-2.svg
+    delivery: embedded
+  result_disagree_practice_1:
+    kind: image
+    file: figures/results/disagree-practice-1.svg
+    delivery: embedded
+  result_disagree_practice_0:
+    kind: image
+    file: figures/results/disagree-practice-0.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-  blocks_disagree_start:
-    kind: image
-    file: figures/blocks/disagree-start.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_disagree_gap:
-    kind: image
-    file: figures/blocks/disagree-gap.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_disagree_start_x:
-    kind: image
-    file: figures/blocks/disagree-start-x.svg
-    delivery: embedded
-    loading: eager
-    retention: story
   figure_pair_programming_disagree:
     kind: image
     file: figures/disagree.svg

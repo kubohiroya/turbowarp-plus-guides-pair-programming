@@ -159,9 +159,9 @@ scenes:
         point: {block: def}
         text: ナビゲーターは変更した入力欄と定義の対応を読み、Gを一回実行して表示した数6を確認しよう。
         figure:
-          asset: blocks_talk_edit_define
-          alt: "上は「gキーが押されたとき」の台本で「星を並べる 5 60」が赤い枠、下は「星を並べる 個数 間隔」の定義で帽子が赤い枠です。最初の入力が個数、二つ目が間隔です。"
-          caption: "呼び出しの入力と定義の対応（赤い枠：星を並べる 5 60・定義の帽子）"
+          asset: result_talk_edit_practice_2
+          alt: "呼び出しの一つ目の値6が赤い枠で囲まれている。ステージに星が六つ並び、表示した数は6、最後の間隔は60。"
+          caption: "ドライバーが変えた後：呼び出しの6が、定義の「個数」に入る"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -220,6 +220,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_talk_edit_practice_2:
+    kind: image
+    file: figures/results/talk-edit-practice-2.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_talk_edit_define:
     kind: image

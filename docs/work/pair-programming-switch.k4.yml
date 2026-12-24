@@ -140,9 +140,9 @@ scenes:
         point: {block: key}
         text: この単元は個数6から始まるよ。Gのかたまりを実行して数と間隔60を確認し、残っている作業を二人で説明しよう。
         figure:
-          asset: blocks_switch_g_6
-          alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 6 60」が赤い枠で囲まれています。個数は6、間隔は60です。"
-          caption: "この単元は個数6から（赤い枠：星を並べる 6 60）"
+          asset: result_switch_practice_0
+          alt: "赤い枠で囲まれた「星を並べる 6 60」と、実行後のステージ。星が六つ並び、表示した数は6、最後の間隔は60。"
+          caption: "引き継いだ状態：表示した数6・間隔60"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -219,6 +219,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_switch_practice_0:
+    kind: image
+    file: figures/results/switch-practice-0.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_switch_g_6:
     kind: image
