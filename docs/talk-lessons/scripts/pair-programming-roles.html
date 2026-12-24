@@ -142,110 +142,122 @@
 <span class="ln" id="L142">142</span>        anchor: practice-0
 <span class="ln" id="L143">143</span>        point: editor.pair
 <span class="ln" id="L144">144</span>        text: 練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。
-<span class="ln" id="L145">145</span>        waitFor: advance
-</div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--practice-1">会話で読む</a><span class="ln" id="L146">146</span>    - Moko.say:
-<span class="ln" id="L147">147</span>        styles: [moko]
-<span class="ln" id="L148">148</span>        anchor: practice-1
-<span class="ln" id="L149">149</span>        text: 本番ではGit管理した作品フォルダを開くんだね。二人が自分のGitHubアカウントを追加して、コミットに載せる名前とメールを一人ずつ確かめるよ。
-<span class="ln" id="L150">150</span>        waitFor: advance
-</div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--practice-2">会話で読む</a><span class="ln" id="L151">151</span>    - Pura.say:
-<span class="ln" id="L152">152</span>        styles: [pura]
-<span class="ln" id="L153">153</span>        anchor: practice-2
-<span class="ln" id="L154">154</span>        point: editor.pair
-<span class="ln" id="L155">155</span>        text: 「ペアプロ」でドライバーとナビゲーターを選び、開始したら上の名前を見よう。参加するだけならプッシュ用に接続する必要はないよ。
-<span class="ln" id="L156">156</span>        waitFor: advance
-</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--practice-3">会話で読む</a><span class="ln" id="L157">157</span>    - Moko.say:
-<span class="ln" id="L158">158</span>        styles: [moko]
-<span class="ln" id="L159">159</span>        anchor: practice-3
-<span class="ln" id="L160">160</span>        point: {block: call}
-<span class="ln" id="L161">161</span>        text: 講座用スプライトのGの帽子から「星を並べる 5 60」まで、ナビゲーターが場所を説明し、ドライバーが選ぶね。実行して5個になるか二人で確認する。
-<span class="ln" id="L162">162</span>        figure:
-<span class="ln" id="L163">163</span>          asset: blocks_roles_g_call
-<span class="ln" id="L164">164</span>          alt: &quot;「gキーが押されたとき」の台本。もしの中に「星を並べる 5 60」の呼び出しがあります。帽子と呼び出しが赤い枠で囲まれています。&quot;
-<span class="ln" id="L165">165</span>          caption: &quot;Gの帽子から呼び出しまで（赤い枠：gキーが押されたとき・星を並べる 5 60）&quot;
-<span class="ln" id="L166">166</span>        waitFor: advance
-</div><span class="ln" id="L167">167</span>    - broadcastMessageAndWait: 講座の操作を確かめる
-<span class="ln" id="L168">168</span>    - goto: more
-<span class="ln" id="L169">169</span><span id="scene-more"></span>  more:
-<span class="ln" id="L170">170</span>    # 4 補足
-<span class="ln" id="L171">171</span>    - stage: board
-<span class="ln" id="L172">172</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
-<span class="ln" id="L173">173</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
-<span class="ln" id="L174">174</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
-<span class="ln" id="L175">175</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
-<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--question">会話で読む</a><span class="ln" id="L176">176</span>    - Pura.say:
-<span class="ln" id="L177">177</span>        styles: [pura]
-<span class="ln" id="L178">178</span>        anchor: question
-<span class="ln" id="L179">179</span>        text: |-
-<span class="ln" id="L180">180</span>          ペアで一つの修正をするとき、どちら？
-<span class="ln" id="L181">181</span>          A：二人で同時に別の場所を編集
-<span class="ln" id="L182">182</span>          B：片方が操作し、二人で判断
-<span class="ln" id="L183">183</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
-<span class="ln" id="L184">184</span>        waitFor: advance
-</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--explanation">会話で読む</a><span class="ln" id="L185">185</span>    - Pura.say:
-<span class="ln" id="L186">186</span>        styles: [pura]
-<span class="ln" id="L187">187</span>        anchor: explanation
-<span class="ln" id="L188">188</span>        text: B。ドライバーが操作し、ナビゲーターが目標と確認を支える。どちらも考える役だよ。
-<span class="ln" id="L189">189</span>        waitFor: advance
-</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--caution-0">会話で読む</a><span class="ln" id="L190">190</span>    - Pura.say:
-<span class="ln" id="L191">191</span>        styles: [pura]
-<span class="ln" id="L192">192</span>        anchor: caution-0
-<span class="ln" id="L193">193</span>        text: ペア機能は同じPC・同じ画面での作業を記録するもの。遠隔の同時編集や、参加者ごとの別作業ツリーが自動で用意されるわけではない。
-<span class="ln" id="L194">194</span>        waitFor: advance
-</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--caution-1">会話で読む</a><span class="ln" id="L195">195</span>    - Moko.say:
-<span class="ln" id="L196">196</span>        styles: [moko]
-<span class="ln" id="L197">197</span>        anchor: caution-1
-<span class="ln" id="L198">198</span>        text: 代表者の候補は作業時間などから提示されるが、確認した代表者を勝手に変更するものではない。表示された本人情報を確認する。
-<span class="ln" id="L199">199</span>        waitFor: advance
-</div><div class="action" id="caution-2"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--caution-2">会話で読む</a><span class="ln" id="L200">200</span>    - Pura.say:
-<span class="ln" id="L201">201</span>        styles: [pura]
-<span class="ln" id="L202">202</span>        anchor: caution-2
-<span class="ln" id="L203">203</span>        text: コミットの作者・実行者には代表者の情報、Drivers/Navigatorsには作業区間の参加者、Co-authored-byには他の参加者の情報が使われる。各行を誰が書いたかの証明ではない。
-<span class="ln" id="L204">204</span>        waitFor: advance
-</div><span class="ln" id="L205">205</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--takeaway">会話で読む</a><span class="ln" id="L206">206</span>    - Moko.say:
-<span class="ln" id="L207">207</span>        styles: [moko]
-<span class="ln" id="L208">208</span>        anchor: takeaway
-<span class="ln" id="L209">209</span>        text: |-
-<span class="ln" id="L210">210</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L211">211</span>          同じ目標を見ながら作業する
-<span class="ln" id="L212">212</span>          操作の担当と確認の担当を置く
-<span class="ln" id="L213">213</span>          二人で考え、役割を交代できる
-<span class="ln" id="L214">214</span>        waitFor: advance
-</div><span class="ln" id="L215">215</span>bubbleStyles:
-<span class="ln" id="L216">216</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L217">217</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L218">218</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L219">219</span>textStyles:
-<span class="ln" id="L220">220</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L221">221</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L222">222</span>assets:
-<span class="ln" id="L223">223</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L224">224</span>  blocks_roles_g_call:
-<span class="ln" id="L225">225</span>    kind: image
-<span class="ln" id="L226">226</span>    file: figures/blocks/roles-g-call.svg
-<span class="ln" id="L227">227</span>    delivery: embedded
-<span class="ln" id="L228">228</span>    loading: eager
-<span class="ln" id="L229">229</span>    retention: story
-<span class="ln" id="L230">230</span>  figure_pair_programming_roles:
-<span class="ln" id="L231">231</span>    kind: image
-<span class="ln" id="L232">232</span>    file: figures/roles.svg
-<span class="ln" id="L233">233</span>    delivery: embedded
-<span class="ln" id="L234">234</span>    loading: eager
-<span class="ln" id="L235">235</span>    retention: story
-<span class="ln" id="L236">236</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L237">237</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L238">238</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L239">239</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L240">240</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L241">241</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L242">242</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L243">243</span>cover: { backdrop: board }
-<span class="ln" id="L244">244</span>controls:
-<span class="ln" id="L245">245</span>  keymaps:
-<span class="ln" id="L246">246</span>    tutorial:
-<span class="ln" id="L247">247</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L248">248</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L249">249</span>      ArrowUp: history.previousScene
-<span class="ln" id="L250">250</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L145">145</span>        figure:
+<span class="ln" id="L146">146</span>          asset: result_roles_practice_0
+<span class="ln" id="L147">147</span>          alt: &quot;「アカウント・ペアプロ」の画面。「ペアプロ」のタブに、ドライバーとナビゲーターを選ぶ欄と、薄い色の「ペア作業を開始」ボタンがある。ボタンが赤い枠で囲まれている。&quot;
+<span class="ln" id="L148">148</span>          caption: &quot;ペアのボタンを押すと出る画面：開始ボタンは、まだ薄い色で押せない&quot;
+<span class="ln" id="L149">149</span>        waitFor: advance
+</div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--practice-1">会話で読む</a><span class="ln" id="L150">150</span>    - Moko.say:
+<span class="ln" id="L151">151</span>        styles: [moko]
+<span class="ln" id="L152">152</span>        anchor: practice-1
+<span class="ln" id="L153">153</span>        text: 本番ではGit管理した作品フォルダを開くんだね。二人が自分のGitHubアカウントを追加して、コミットに載せる名前とメールを一人ずつ確かめるよ。
+<span class="ln" id="L154">154</span>        waitFor: advance
+</div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--practice-2">会話で読む</a><span class="ln" id="L155">155</span>    - Pura.say:
+<span class="ln" id="L156">156</span>        styles: [pura]
+<span class="ln" id="L157">157</span>        anchor: practice-2
+<span class="ln" id="L158">158</span>        point: editor.pair
+<span class="ln" id="L159">159</span>        text: 「ペアプロ」でドライバーとナビゲーターを選び、開始したら上の名前を見よう。参加するだけならプッシュ用に接続する必要はないよ。
+<span class="ln" id="L160">160</span>        waitFor: advance
+</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--practice-3">会話で読む</a><span class="ln" id="L161">161</span>    - Moko.say:
+<span class="ln" id="L162">162</span>        styles: [moko]
+<span class="ln" id="L163">163</span>        anchor: practice-3
+<span class="ln" id="L164">164</span>        point: {block: call}
+<span class="ln" id="L165">165</span>        text: 講座用スプライトのGの帽子から「星を並べる 5 60」まで、ナビゲーターが場所を説明し、ドライバーが選ぶね。実行して5個になるか二人で確認する。
+<span class="ln" id="L166">166</span>        figure:
+<span class="ln" id="L167">167</span>          asset: result_roles_practice_3
+<span class="ln" id="L168">168</span>          alt: &quot;Gの帽子と、赤い枠で囲まれた「星を並べる 5 60」。ステージに星が五つ並ぶ。&quot;
+<span class="ln" id="L169">169</span>          caption: &quot;二人で確かめる結果：星は5個&quot;
+<span class="ln" id="L170">170</span>        waitFor: advance
+</div><span class="ln" id="L171">171</span>    - broadcastMessageAndWait: 講座の操作を確かめる
+<span class="ln" id="L172">172</span>    - goto: more
+<span class="ln" id="L173">173</span><span id="scene-more"></span>  more:
+<span class="ln" id="L174">174</span>    # 4 補足
+<span class="ln" id="L175">175</span>    - stage: board
+<span class="ln" id="L176">176</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+<span class="ln" id="L177">177</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+<span class="ln" id="L178">178</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+<span class="ln" id="L179">179</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
+<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--question">会話で読む</a><span class="ln" id="L180">180</span>    - Pura.say:
+<span class="ln" id="L181">181</span>        styles: [pura]
+<span class="ln" id="L182">182</span>        anchor: question
+<span class="ln" id="L183">183</span>        text: |-
+<span class="ln" id="L184">184</span>          ペアで一つの修正をするとき、どちら？
+<span class="ln" id="L185">185</span>          A：二人で同時に別の場所を編集
+<span class="ln" id="L186">186</span>          B：片方が操作し、二人で判断
+<span class="ln" id="L187">187</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L188">188</span>        waitFor: advance
+</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--explanation">会話で読む</a><span class="ln" id="L189">189</span>    - Pura.say:
+<span class="ln" id="L190">190</span>        styles: [pura]
+<span class="ln" id="L191">191</span>        anchor: explanation
+<span class="ln" id="L192">192</span>        text: B。ドライバーが操作し、ナビゲーターが目標と確認を支える。どちらも考える役だよ。
+<span class="ln" id="L193">193</span>        waitFor: advance
+</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--caution-0">会話で読む</a><span class="ln" id="L194">194</span>    - Pura.say:
+<span class="ln" id="L195">195</span>        styles: [pura]
+<span class="ln" id="L196">196</span>        anchor: caution-0
+<span class="ln" id="L197">197</span>        text: ペア機能は同じPC・同じ画面での作業を記録するもの。遠隔の同時編集や、参加者ごとの別作業ツリーが自動で用意されるわけではない。
+<span class="ln" id="L198">198</span>        waitFor: advance
+</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--caution-1">会話で読む</a><span class="ln" id="L199">199</span>    - Moko.say:
+<span class="ln" id="L200">200</span>        styles: [moko]
+<span class="ln" id="L201">201</span>        anchor: caution-1
+<span class="ln" id="L202">202</span>        text: 代表者の候補は作業時間などから提示されるが、確認した代表者を勝手に変更するものではない。表示された本人情報を確認する。
+<span class="ln" id="L203">203</span>        waitFor: advance
+</div><div class="action" id="caution-2"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--caution-2">会話で読む</a><span class="ln" id="L204">204</span>    - Pura.say:
+<span class="ln" id="L205">205</span>        styles: [pura]
+<span class="ln" id="L206">206</span>        anchor: caution-2
+<span class="ln" id="L207">207</span>        text: コミットの作者・実行者には代表者の情報、Drivers/Navigatorsには作業区間の参加者、Co-authored-byには他の参加者の情報が使われる。各行を誰が書いたかの証明ではない。
+<span class="ln" id="L208">208</span>        waitFor: advance
+</div><span class="ln" id="L209">209</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#pair-programming-roles--takeaway">会話で読む</a><span class="ln" id="L210">210</span>    - Moko.say:
+<span class="ln" id="L211">211</span>        styles: [moko]
+<span class="ln" id="L212">212</span>        anchor: takeaway
+<span class="ln" id="L213">213</span>        text: |-
+<span class="ln" id="L214">214</span>          操作した場所と結果を自分で確かめるね。
+<span class="ln" id="L215">215</span>          同じ目標を見ながら作業する
+<span class="ln" id="L216">216</span>          操作の担当と確認の担当を置く
+<span class="ln" id="L217">217</span>          二人で考え、役割を交代できる
+<span class="ln" id="L218">218</span>        waitFor: advance
+</div><span class="ln" id="L219">219</span>bubbleStyles:
+<span class="ln" id="L220">220</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L221">221</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L222">222</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L223">223</span>textStyles:
+<span class="ln" id="L224">224</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L225">225</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L226">226</span>assets:
+<span class="ln" id="L227">227</span>  result_roles_practice_0:
+<span class="ln" id="L228">228</span>    kind: image
+<span class="ln" id="L229">229</span>    file: figures/results/roles-practice-0.svg
+<span class="ln" id="L230">230</span>    delivery: embedded
+<span class="ln" id="L231">231</span>  result_roles_practice_3:
+<span class="ln" id="L232">232</span>    kind: image
+<span class="ln" id="L233">233</span>    file: figures/results/roles-practice-3.svg
+<span class="ln" id="L234">234</span>    delivery: embedded
+<span class="ln" id="L235">235</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L236">236</span>  blocks_roles_g_call:
+<span class="ln" id="L237">237</span>    kind: image
+<span class="ln" id="L238">238</span>    file: figures/blocks/roles-g-call.svg
+<span class="ln" id="L239">239</span>    delivery: embedded
+<span class="ln" id="L240">240</span>    loading: eager
+<span class="ln" id="L241">241</span>    retention: story
+<span class="ln" id="L242">242</span>  figure_pair_programming_roles:
+<span class="ln" id="L243">243</span>    kind: image
+<span class="ln" id="L244">244</span>    file: figures/roles.svg
+<span class="ln" id="L245">245</span>    delivery: embedded
+<span class="ln" id="L246">246</span>    loading: eager
+<span class="ln" id="L247">247</span>    retention: story
+<span class="ln" id="L248">248</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L249">249</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L250">250</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L251">251</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L252">252</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L253">253</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L254">254</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L255">255</span>cover: { backdrop: board }
+<span class="ln" id="L256">256</span>controls:
+<span class="ln" id="L257">257</span>  keymaps:
+<span class="ln" id="L258">258</span>    tutorial:
+<span class="ln" id="L259">259</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L260">260</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L261">261</span>      ArrowUp: history.previousScene
+<span class="ln" id="L262">262</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>

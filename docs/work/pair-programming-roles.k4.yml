@@ -142,6 +142,10 @@ scenes:
         anchor: practice-0
         point: editor.pair
         text: 練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。
+        figure:
+          asset: result_roles_practice_0
+          alt: "「アカウント・ペアプロ」の画面。「ペアプロ」のタブに、ドライバーとナビゲーターを選ぶ欄と、薄い色の「ペア作業を開始」ボタンがある。ボタンが赤い枠で囲まれている。"
+          caption: "ペアのボタンを押すと出る画面：開始ボタンは、まだ薄い色で押せない"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -160,9 +164,9 @@ scenes:
         point: {block: call}
         text: 講座用スプライトのGの帽子から「星を並べる 5 60」まで、ナビゲーターが場所を説明し、ドライバーが選ぶね。実行して5個になるか二人で確認する。
         figure:
-          asset: blocks_roles_g_call
-          alt: "「gキーが押されたとき」の台本。もしの中に「星を並べる 5 60」の呼び出しがあります。帽子と呼び出しが赤い枠で囲まれています。"
-          caption: "Gの帽子から呼び出しまで（赤い枠：gキーが押されたとき・星を並べる 5 60）"
+          asset: result_roles_practice_3
+          alt: "Gの帽子と、赤い枠で囲まれた「星を並べる 5 60」。ステージに星が五つ並ぶ。"
+          caption: "二人で確かめる結果：星は5個"
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
     - goto: more
@@ -220,6 +224,14 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_roles_practice_0:
+    kind: image
+    file: figures/results/roles-practice-0.svg
+    delivery: embedded
+  result_roles_practice_3:
+    kind: image
+    file: figures/results/roles-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_roles_g_call:
     kind: image

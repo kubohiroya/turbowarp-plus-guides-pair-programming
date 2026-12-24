@@ -161,89 +161,97 @@
 <span class="ln" id="L161">161</span>        styles: [moko]
 <span class="ln" id="L162">162</span>        anchor: practice-3
 <span class="ln" id="L163">163</span>        text: 同じGのかたまりを実行し、表示した数6と見た目を二人で確認するね。合意した条件と実際の結果を分けて残す。
-<span class="ln" id="L164">164</span>        waitFor: advance
-</div><span class="ln" id="L165">165</span>    - goto: more
-<span class="ln" id="L166">166</span><span id="scene-more"></span>  more:
-<span class="ln" id="L167">167</span>    # 4 補足
-<span class="ln" id="L168">168</span>    - stage: board
-<span class="ln" id="L169">169</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
-<span class="ln" id="L170">170</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
-<span class="ln" id="L171">171</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
-<span class="ln" id="L172">172</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
-<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--question">会話で読む</a><span class="ln" id="L173">173</span>    - Pura.say:
-<span class="ln" id="L174">174</span>        styles: [pura]
-<span class="ln" id="L175">175</span>        anchor: question
-<span class="ln" id="L176">176</span>        text: |-
-<span class="ln" id="L177">177</span>          二人で確認しやすい目標は？
-<span class="ln" id="L178">178</span>          A：Gのブロックを1回動かすと星が6個出る
-<span class="ln" id="L179">179</span>          B：ゲームをいい感じに直す
-<span class="ln" id="L180">180</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
-<span class="ln" id="L181">181</span>        waitFor: advance
-</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--explanation">会話で読む</a><span class="ln" id="L182">182</span>    - Pura.say:
-<span class="ln" id="L183">183</span>        styles: [pura]
-<span class="ln" id="L184">184</span>        anchor: explanation
-<span class="ln" id="L185">185</span>        text: A。Gのブロックを1回動かして、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
-<span class="ln" id="L186">186</span>        waitFor: advance
-</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--caution-0">会話で読む</a><span class="ln" id="L187">187</span>    - Pura.say:
-<span class="ln" id="L188">188</span>        styles: [pura]
-<span class="ln" id="L189">189</span>        anchor: caution-0
-<span class="ln" id="L190">190</span>        text: 講座の再生中は、キーボードを押すと会話が進むことがあるよ。黄色いブロックをクリックすれば、その下につながった処理だけを試せるよ。
-<span class="ln" id="L191">191</span>        waitFor: advance
-</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--caution-1">会話で読む</a><span class="ln" id="L192">192</span>    - Moko.say:
-<span class="ln" id="L193">193</span>        styles: [moko]
-<span class="ln" id="L194">194</span>        anchor: caution-1
-<span class="ln" id="L195">195</span>        text: 「Gのブロックを1回動かすと星が6個出た」とメモするよ。いつ交代して、誰がどこまで確かめたかも、作業区間と一緒に振り返れるね。
-<span class="ln" id="L196">196</span>        waitFor: advance
-</div><span class="ln" id="L197">197</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--takeaway">会話で読む</a><span class="ln" id="L198">198</span>    - Moko.say:
-<span class="ln" id="L199">199</span>        styles: [moko]
-<span class="ln" id="L200">200</span>        anchor: takeaway
-<span class="ln" id="L201">201</span>        text: |-
-<span class="ln" id="L202">202</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L203">203</span>          変更前の動きを一緒に見る
-<span class="ln" id="L204">204</span>          操作と期待する結果を言葉にする
-<span class="ln" id="L205">205</span>          今回扱う変更を一つに絞る
-<span class="ln" id="L206">206</span>        waitFor: advance
-</div><span class="ln" id="L207">207</span>bubbleStyles:
-<span class="ln" id="L208">208</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L209">209</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L210">210</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L211">211</span>textStyles:
-<span class="ln" id="L212">212</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L213">213</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L214">214</span>assets:
-<span class="ln" id="L215">215</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L216">216</span>  blocks_goal_before:
-<span class="ln" id="L217">217</span>    kind: image
-<span class="ln" id="L218">218</span>    file: figures/blocks/goal-before.svg
-<span class="ln" id="L219">219</span>    delivery: embedded
-<span class="ln" id="L220">220</span>    loading: eager
-<span class="ln" id="L221">221</span>    retention: story
-<span class="ln" id="L222">222</span>  blocks_goal_change:
-<span class="ln" id="L223">223</span>    kind: image
-<span class="ln" id="L224">224</span>    file: figures/blocks/goal-change.svg
-<span class="ln" id="L225">225</span>    delivery: embedded
-<span class="ln" id="L226">226</span>    loading: eager
-<span class="ln" id="L227">227</span>    retention: story
-<span class="ln" id="L228">228</span>  figure_pair_programming_goal:
-<span class="ln" id="L229">229</span>    kind: image
-<span class="ln" id="L230">230</span>    file: figures/goal.svg
-<span class="ln" id="L231">231</span>    delivery: embedded
-<span class="ln" id="L232">232</span>    loading: eager
-<span class="ln" id="L233">233</span>    retention: story
-<span class="ln" id="L234">234</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L235">235</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L236">236</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L237">237</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L238">238</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L239">239</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L240">240</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L241">241</span>cover: { backdrop: board }
-<span class="ln" id="L242">242</span>controls:
-<span class="ln" id="L243">243</span>  keymaps:
-<span class="ln" id="L244">244</span>    tutorial:
-<span class="ln" id="L245">245</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L246">246</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L247">247</span>      ArrowUp: history.previousScene
-<span class="ln" id="L248">248</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L164">164</span>        figure:
+<span class="ln" id="L165">165</span>          asset: result_goal_practice_3
+<span class="ln" id="L166">166</span>          alt: &quot;呼び出しの一つ目の値が6に変わり、赤い枠で囲まれている。ステージに星が六つ並び、表示した数は6、最後の間隔は60。&quot;
+<span class="ln" id="L167">167</span>          caption: &quot;5を6へ変えた後：表示した数は6、間隔は60のまま&quot;
+<span class="ln" id="L168">168</span>        waitFor: advance
+</div><span class="ln" id="L169">169</span>    - goto: more
+<span class="ln" id="L170">170</span><span id="scene-more"></span>  more:
+<span class="ln" id="L171">171</span>    # 4 補足
+<span class="ln" id="L172">172</span>    - stage: board
+<span class="ln" id="L173">173</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+<span class="ln" id="L174">174</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+<span class="ln" id="L175">175</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+<span class="ln" id="L176">176</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
+<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--question">会話で読む</a><span class="ln" id="L177">177</span>    - Pura.say:
+<span class="ln" id="L178">178</span>        styles: [pura]
+<span class="ln" id="L179">179</span>        anchor: question
+<span class="ln" id="L180">180</span>        text: |-
+<span class="ln" id="L181">181</span>          二人で確認しやすい目標は？
+<span class="ln" id="L182">182</span>          A：Gのブロックを1回動かすと星が6個出る
+<span class="ln" id="L183">183</span>          B：ゲームをいい感じに直す
+<span class="ln" id="L184">184</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L185">185</span>        waitFor: advance
+</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--explanation">会話で読む</a><span class="ln" id="L186">186</span>    - Pura.say:
+<span class="ln" id="L187">187</span>        styles: [pura]
+<span class="ln" id="L188">188</span>        anchor: explanation
+<span class="ln" id="L189">189</span>        text: A。Gのブロックを1回動かして、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
+<span class="ln" id="L190">190</span>        waitFor: advance
+</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--caution-0">会話で読む</a><span class="ln" id="L191">191</span>    - Pura.say:
+<span class="ln" id="L192">192</span>        styles: [pura]
+<span class="ln" id="L193">193</span>        anchor: caution-0
+<span class="ln" id="L194">194</span>        text: 講座の再生中は、キーボードを押すと会話が進むことがあるよ。黄色いブロックをクリックすれば、その下につながった処理だけを試せるよ。
+<span class="ln" id="L195">195</span>        waitFor: advance
+</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--caution-1">会話で読む</a><span class="ln" id="L196">196</span>    - Moko.say:
+<span class="ln" id="L197">197</span>        styles: [moko]
+<span class="ln" id="L198">198</span>        anchor: caution-1
+<span class="ln" id="L199">199</span>        text: 「Gのブロックを1回動かすと星が6個出た」とメモするよ。いつ交代して、誰がどこまで確かめたかも、作業区間と一緒に振り返れるね。
+<span class="ln" id="L200">200</span>        waitFor: advance
+</div><span class="ln" id="L201">201</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#pair-programming-goal--takeaway">会話で読む</a><span class="ln" id="L202">202</span>    - Moko.say:
+<span class="ln" id="L203">203</span>        styles: [moko]
+<span class="ln" id="L204">204</span>        anchor: takeaway
+<span class="ln" id="L205">205</span>        text: |-
+<span class="ln" id="L206">206</span>          操作した場所と結果を自分で確かめるね。
+<span class="ln" id="L207">207</span>          変更前の動きを一緒に見る
+<span class="ln" id="L208">208</span>          操作と期待する結果を言葉にする
+<span class="ln" id="L209">209</span>          今回扱う変更を一つに絞る
+<span class="ln" id="L210">210</span>        waitFor: advance
+</div><span class="ln" id="L211">211</span>bubbleStyles:
+<span class="ln" id="L212">212</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L213">213</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L214">214</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L215">215</span>textStyles:
+<span class="ln" id="L216">216</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L217">217</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L218">218</span>assets:
+<span class="ln" id="L219">219</span>  result_goal_practice_3:
+<span class="ln" id="L220">220</span>    kind: image
+<span class="ln" id="L221">221</span>    file: figures/results/goal-practice-3.svg
+<span class="ln" id="L222">222</span>    delivery: embedded
+<span class="ln" id="L223">223</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L224">224</span>  blocks_goal_before:
+<span class="ln" id="L225">225</span>    kind: image
+<span class="ln" id="L226">226</span>    file: figures/blocks/goal-before.svg
+<span class="ln" id="L227">227</span>    delivery: embedded
+<span class="ln" id="L228">228</span>    loading: eager
+<span class="ln" id="L229">229</span>    retention: story
+<span class="ln" id="L230">230</span>  blocks_goal_change:
+<span class="ln" id="L231">231</span>    kind: image
+<span class="ln" id="L232">232</span>    file: figures/blocks/goal-change.svg
+<span class="ln" id="L233">233</span>    delivery: embedded
+<span class="ln" id="L234">234</span>    loading: eager
+<span class="ln" id="L235">235</span>    retention: story
+<span class="ln" id="L236">236</span>  figure_pair_programming_goal:
+<span class="ln" id="L237">237</span>    kind: image
+<span class="ln" id="L238">238</span>    file: figures/goal.svg
+<span class="ln" id="L239">239</span>    delivery: embedded
+<span class="ln" id="L240">240</span>    loading: eager
+<span class="ln" id="L241">241</span>    retention: story
+<span class="ln" id="L242">242</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L243">243</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L244">244</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L245">245</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L246">246</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L247">247</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L248">248</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L249">249</span>cover: { backdrop: board }
+<span class="ln" id="L250">250</span>controls:
+<span class="ln" id="L251">251</span>  keymaps:
+<span class="ln" id="L252">252</span>    tutorial:
+<span class="ln" id="L253">253</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L254">254</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L255">255</span>      ArrowUp: history.previousScene
+<span class="ln" id="L256">256</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>

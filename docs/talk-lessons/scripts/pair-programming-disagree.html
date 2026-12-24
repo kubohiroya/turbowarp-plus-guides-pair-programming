@@ -138,9 +138,9 @@
 <span class="ln" id="L138">138</span>        point: {block: key}
 <span class="ln" id="L139">139</span>        text: 個数6・間隔60のGを実行し、どの星が見切れるかを二人で確認しよう。
 <span class="ln" id="L140">140</span>        figure:
-<span class="ln" id="L141">141</span>          asset: blocks_disagree_start
-<span class="ln" id="L142">142</span>          alt: &quot;「gキーが押されたとき」の台本。もしの中の「星を並べる 6 60」が赤い枠で囲まれています。個数6、間隔60で実行します。&quot;
-<span class="ln" id="L143">143</span>          caption: &quot;出発点は「星を並べる 6 60」（赤い枠）&quot;
+<span class="ln" id="L141">141</span>          asset: result_disagree_practice_0
+<span class="ln" id="L142">142</span>          alt: &quot;「星を並べる 6 60」の結果。六つの星が中央の左から右へ並び、右端の星はステージの外へはみ出す。&quot;
+<span class="ln" id="L143">143</span>          caption: &quot;出発点（個数6・間隔60）：右端の星が見切れる&quot;
 <span class="ln" id="L144">144</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#pair-programming-disagree--practice-1">会話で読む</a><span class="ln" id="L145">145</span>    - Moko.say:
 <span class="ln" id="L146">146</span>        styles: [moko]
@@ -148,9 +148,9 @@
 <span class="ln" id="L148">148</span>        point: {block: call, input: gap}
 <span class="ln" id="L149">149</span>        text: 間隔だけを60から50へ変えて実行するね。個数と開始位置を変えず、両端が見えるか記録する。
 <span class="ln" id="L150">150</span>        figure:
-<span class="ln" id="L151">151</span>          asset: blocks_disagree_gap
-<span class="ln" id="L152">152</span>          alt: &quot;「gキーが押されたとき」の台本。「星を並べる 6 60」が赤い枠で囲まれています。変えるのは二つ目の60だけで、個数6はそのままです。&quot;
-<span class="ln" id="L153">153</span>          caption: &quot;案1：呼び出しの間隔60だけを50へ（赤い枠）&quot;
+<span class="ln" id="L151">151</span>          asset: result_disagree_practice_1
+<span class="ln" id="L152">152</span>          alt: &quot;呼び出しの二つ目の値が50に変わり、赤い枠で囲まれている。六つの星が、間を狭めて右端まで並ぶ。&quot;
+<span class="ln" id="L153">153</span>          caption: &quot;案1（間隔だけ50）：右端の星まで見える&quot;
 <span class="ln" id="L154">154</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#pair-programming-disagree--practice-2">会話で読む</a><span class="ln" id="L155">155</span>    - Pura.say:
 <span class="ln" id="L156">156</span>        styles: [pura]
@@ -158,9 +158,9 @@
 <span class="ln" id="L158">158</span>        point: {block: def}
 <span class="ln" id="L159">159</span>        text: 間隔を60へ戻してから、定義の開始位置x=-40を別の値へ変えて試そう。同時に二か所を変えない。
 <span class="ln" id="L160">160</span>        figure:
-<span class="ln" id="L161">161</span>          asset: blocks_disagree_start_x
-<span class="ln" id="L162">162</span>          alt: &quot;「星を並べる」の定義。隠す、変数の初期化の後の「x座標を-40、y座標を0にする」が赤い枠で囲まれています。その下でクローンを作り、x座標を間隔ずつ変えます。&quot;
-<span class="ln" id="L163">163</span>          caption: &quot;案2：定義の開始位置だけを変える（赤い枠：x座標を-40、y座標を0にする）&quot;
+<span class="ln" id="L161">161</span>          asset: result_disagree_practice_2
+<span class="ln" id="L162">162</span>          alt: &quot;定義の中の「x座標を-150、y座標を0にする」が赤い枠で囲まれている。間隔60のまま、六つの星がステージの中に並ぶ。&quot;
+<span class="ln" id="L163">163</span>          caption: &quot;案2（間隔は60、開始位置だけx=-150）：六つとも見える&quot;
 <span class="ln" id="L164">164</span>        waitFor: advance
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#pair-programming-disagree--practice-3">会話で読む</a><span class="ln" id="L165">165</span>    - Moko.say:
 <span class="ln" id="L166">166</span>        styles: [moko]
@@ -217,44 +217,38 @@
 <span class="ln" id="L217">217</span>  # 上部の見出し。単元名と場面名は variables から表示します。
 <span class="ln" id="L218">218</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 <span class="ln" id="L219">219</span>assets:
-<span class="ln" id="L220">220</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L221">221</span>  blocks_disagree_start:
-<span class="ln" id="L222">222</span>    kind: image
-<span class="ln" id="L223">223</span>    file: figures/blocks/disagree-start.svg
-<span class="ln" id="L224">224</span>    delivery: embedded
-<span class="ln" id="L225">225</span>    loading: eager
-<span class="ln" id="L226">226</span>    retention: story
-<span class="ln" id="L227">227</span>  blocks_disagree_gap:
-<span class="ln" id="L228">228</span>    kind: image
-<span class="ln" id="L229">229</span>    file: figures/blocks/disagree-gap.svg
-<span class="ln" id="L230">230</span>    delivery: embedded
-<span class="ln" id="L231">231</span>    loading: eager
-<span class="ln" id="L232">232</span>    retention: story
-<span class="ln" id="L233">233</span>  blocks_disagree_start_x:
+<span class="ln" id="L220">220</span>  result_disagree_practice_2:
+<span class="ln" id="L221">221</span>    kind: image
+<span class="ln" id="L222">222</span>    file: figures/results/disagree-practice-2.svg
+<span class="ln" id="L223">223</span>    delivery: embedded
+<span class="ln" id="L224">224</span>  result_disagree_practice_1:
+<span class="ln" id="L225">225</span>    kind: image
+<span class="ln" id="L226">226</span>    file: figures/results/disagree-practice-1.svg
+<span class="ln" id="L227">227</span>    delivery: embedded
+<span class="ln" id="L228">228</span>  result_disagree_practice_0:
+<span class="ln" id="L229">229</span>    kind: image
+<span class="ln" id="L230">230</span>    file: figures/results/disagree-practice-0.svg
+<span class="ln" id="L231">231</span>    delivery: embedded
+<span class="ln" id="L232">232</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L233">233</span>  figure_pair_programming_disagree:
 <span class="ln" id="L234">234</span>    kind: image
-<span class="ln" id="L235">235</span>    file: figures/blocks/disagree-start-x.svg
+<span class="ln" id="L235">235</span>    file: figures/disagree.svg
 <span class="ln" id="L236">236</span>    delivery: embedded
 <span class="ln" id="L237">237</span>    loading: eager
 <span class="ln" id="L238">238</span>    retention: story
-<span class="ln" id="L239">239</span>  figure_pair_programming_disagree:
-<span class="ln" id="L240">240</span>    kind: image
-<span class="ln" id="L241">241</span>    file: figures/disagree.svg
-<span class="ln" id="L242">242</span>    delivery: embedded
-<span class="ln" id="L243">243</span>    loading: eager
-<span class="ln" id="L244">244</span>    retention: story
-<span class="ln" id="L245">245</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L246">246</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L247">247</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L248">248</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L249">249</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L250">250</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L251">251</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L252">252</span>cover: { backdrop: board }
-<span class="ln" id="L253">253</span>controls:
-<span class="ln" id="L254">254</span>  keymaps:
-<span class="ln" id="L255">255</span>    tutorial:
-<span class="ln" id="L256">256</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L257">257</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L258">258</span>      ArrowUp: history.previousScene
-<span class="ln" id="L259">259</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L239">239</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L240">240</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L241">241</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L242">242</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L243">243</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L244">244</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L245">245</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L246">246</span>cover: { backdrop: board }
+<span class="ln" id="L247">247</span>controls:
+<span class="ln" id="L248">248</span>  keymaps:
+<span class="ln" id="L249">249</span>    tutorial:
+<span class="ln" id="L250">250</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L251">251</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L252">252</span>      ArrowUp: history.previousScene
+<span class="ln" id="L253">253</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>
