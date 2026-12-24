@@ -52,7 +52,7 @@ npm run check:dsl
 
 切り戻しは、このリポジトリの台本・生成処理・生成物を移行前の同じコミットへ戻します。保存済みの学習者の作品は変更しません。自動開始だけを解除する場合は、SB3のApp設定 `application.startup: story` を外すと従来のタイトル画面から開始します。
 
-作業範囲は [Intro #5](https://github.com/kubohiroya/turbowarp-plus-guides-intro/issues/5) の講座整備に対応します。[素材とライセンス](NOTICE.md)も参照してください。
+作業範囲は [Plus Editor 案内 #5](https://github.com/kubohiroya/turbowarp-plus-guides-editor/issues/5) の講座整備に対応します。[素材とライセンス](NOTICE.md)も参照してください。
 
 [DSL移行の検証記録](verification/dsl-20261213.json)と[画面構成に合わせた文言変更](verification/dsl-wording-changes-20261213.json)を参照できます。
 

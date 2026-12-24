@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "title": "プラとモコのペアプログラミング講座",
-  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "issue": "kubohiroya/turbowarp-plus-guides-editor#5",
   "app": {
     "formatVersion": 1,
     "repository": "kubohiroya/turbowarp-kamishibai-app",
@@ -27,7 +27,7 @@
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
     "scripts/kamishibai-loader.ts": "e4a9618a3547ea9e7807b8c9af78e6a586b10daa2cdf9378d313d67d126845eb",
-    "scripts/build-dsl-lessons.ts": "1fbc3574521072e70273706396b9942b2dba7906b21bb0cb1410aff1eb01babe",
+    "scripts/build-dsl-lessons.ts": "d259c3e7f0130f0f19083be6412c05279760d3287ac18829365253fbeb97571b",
     "scripts/lesson-dsl.ts": "eed3485a8c594de0be75649d62546563db78c10e52b952b62d79287d0e87704c",
     "story/course.json": "828422c492a3729fb24c000673b05378fe6ddf0acf8d71482e415d06356d501a",
     "story/lessons/pair-programming-roles.k4.yml": "1e7750b80926c6fdd5150e4290568fb6afba901ceb212fa21971053713d3d2c7",

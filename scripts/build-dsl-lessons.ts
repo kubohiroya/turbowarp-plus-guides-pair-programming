@@ -207,7 +207,7 @@ export async function recordCourseBuild(root: string, course: any, manifest: any
     const sources = Object.fromEntries(await Promise.all([...scripts, 'story/course.json'].map(async file =>
         [file, sha(await readFile(path.join(root, file)))])));
     for (const artifact of manifest.artifacts) sources[artifact.source] = artifact.sourceSha256;
-    const record = {formatVersion: 1, title: course.title, issue: 'kubohiroya/turbowarp-plus-guides-intro#5',
+    const record = {formatVersion: 1, title: course.title, issue: 'kubohiroya/turbowarp-plus-guides-editor#5',
         app: await readAppRelease(root), runtime: manifest.app, sources,
         artifact: manifest.artifacts.at(-1), artifacts: manifest.artifacts};
     await writeFile(path.join(root, 'docs/work/build-manifest.json'), JSON.stringify(record, null, 2) + '\n');
