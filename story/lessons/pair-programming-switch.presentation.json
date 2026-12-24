@@ -63,23 +63,23 @@
         },
         {
           "label": "機能ガイド：ペア作業とアカウント",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/screen/#pair-programming"
         },
         {
           "label": "機能ガイド：GitHubの接続と作者",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/github/#commit-author"
         },
         {
           "label": "機能ガイド：作品フォルダ",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/git/#project-folder"
         },
         {
           "label": "交代の三つの選択肢",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#switch"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#switch"
         },
         {
           "label": "休憩から再開する",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#roles"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#roles"
         }
       ]
     },
@@ -115,23 +115,23 @@
         },
         {
           "label": "機能ガイド：ペア作業とアカウント",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/screen/#pair-programming"
         },
         {
           "label": "機能ガイド：GitHubの接続と作者",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/github/#commit-author"
         },
         {
           "label": "機能ガイド：作品フォルダ",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/git/#project-folder"
         },
         {
           "label": "交代の三つの選択肢",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#switch"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#switch"
         },
         {
           "label": "休憩から再開する",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#roles"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#roles"
         }
       ]
     }

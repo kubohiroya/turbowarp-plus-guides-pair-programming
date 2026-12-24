@@ -74,6 +74,6 @@
       "assets/pura-think.svg"
     ],
     "method": "Traced from the 328 x 300 PNG expressions as plain paths. The SVG keeps the same size and centre.",
-    "script": "scripts/trace-cast.py in turbowarp-plus-guides-intro"
+    "script": "scripts/trace-cast.py in turbowarp-plus-guides-editor"
   }
 }

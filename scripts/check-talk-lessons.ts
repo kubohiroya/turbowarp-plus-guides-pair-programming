@@ -24,7 +24,7 @@ async function localReference(url: string, base: string) {
     let resolved: string | undefined;
     const href = new URL(url, 'https://lesson.invalid/talk-lessons/' + base);
     if (href.host === 'lesson.invalid') resolved = path.join(root, 'docs', decodeURIComponent(href.pathname));
-    const introPrefix = 'https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/';
+    const introPrefix = 'https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/';
     if (url.startsWith(introPrefix) && process.env.INTRO_FEATURE_DOCS) {
         resolved = path.join(process.env.INTRO_FEATURE_DOCS, decodeURIComponent(new URL(url).pathname.split('/features/')[1]!));
     }

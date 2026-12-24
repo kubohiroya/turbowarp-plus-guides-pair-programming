@@ -24,7 +24,7 @@ export function buildGlossary(root, course, lessons, check=false) {
         return {id,term,reading,definition,match,explained:[]};
     });
     assert.ok(terms.length);
-    const glossary = {title:course.title,scope:{},terms,related:[{label:'入門講座の用語索引',url:'https://kubohiroya.github.io/turbowarp-plus-guides-intro/glossary.html'}]};
+    const glossary = {title:course.title,scope:{},terms,related:[{label:'入門講座の用語索引',url:'https://kubohiroya.github.io/turbowarp-plus-guides-editor/glossary.html'}]};
     const lines = places(lessons);
     const byUnit = new Map(lessons.map(({entry},i)=>[entry.id,i+1]));
     const page = unit => parallel ? 'talk-lessons/'+unit.slice(-2)+'.html' : unit.startsWith('block-') ? 'blocks/'+unit.slice(6)+'.html' : 'talk-lessons/index.html';

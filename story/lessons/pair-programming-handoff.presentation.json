@@ -63,39 +63,39 @@
         },
         {
           "label": "機能ガイド：ペア作業とアカウント",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/screen/#pair-programming"
         },
         {
           "label": "機能ガイド：GitHubの接続と作者",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/github/#commit-author"
         },
         {
           "label": "機能ガイド：作品フォルダ",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/git/#project-folder"
         },
         {
           "label": "代表者の候補を確認する",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#representative"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#representative"
         },
         {
           "label": "共同コミットの本文を読む",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#commit"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#commit"
         },
         {
           "label": "送信するアカウントを確認する",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#push"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#push"
         },
         {
           "label": "記録の書き出しと共有",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#privacy"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#privacy"
         },
         {
           "label": "共有端末で利用を終える",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#signout"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#signout"
         },
         {
           "label": "Web版とDesktop版の利用条件",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#limits"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#limits"
         }
       ]
     },
@@ -142,39 +142,39 @@
         },
         {
           "label": "機能ガイド：ペア作業とアカウント",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/screen/#pair-programming"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/screen/#pair-programming"
         },
         {
           "label": "機能ガイド：GitHubの接続と作者",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit-author"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/github/#commit-author"
         },
         {
           "label": "機能ガイド：作品フォルダ",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#project-folder"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/git/#project-folder"
         },
         {
           "label": "代表者の候補を確認する",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#representative"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#representative"
         },
         {
           "label": "共同コミットの本文を読む",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#commit"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#commit"
         },
         {
           "label": "送信するアカウントを確認する",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#push"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#push"
         },
         {
           "label": "記録の書き出しと共有",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#privacy"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#privacy"
         },
         {
           "label": "共有端末で利用を終える",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#signout"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#signout"
         },
         {
           "label": "Web版とDesktop版の利用条件",
-          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/pair/#limits"
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/pair/#limits"
         }
       ]
     }
