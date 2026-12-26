@@ -25,6 +25,8 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run prepare:app
       - run: npm run build
+      - name: Check variable and list display in practice projects
+        run: npm run check:variable-panel
       - name: Verify DSL and conversation contracts
         run: |
           npm run check:talk
