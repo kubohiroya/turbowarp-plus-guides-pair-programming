@@ -4,7 +4,7 @@ import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {join} from 'node:path';
 import {analyse,escape,findTerms,glossaryPage,lineAnchor,linkTerms,places,scriptPage,targetScript,targetStyle} from './glossary.ts';
 
-const style = ':root{color-scheme:light dark;--card:light-dark(white,#24273b);--line:light-dark(#ddd,#50536a);--quote:light-dark(#eeeaff,#363054);--hit:light-dark(#fff3c4,#59400a);--muted:light-dark(#596079,#c3c7dc)}body{font:1rem/1.8 system-ui;margin:auto;max-width:54rem;padding:1rem;overflow-wrap:anywhere;background:light-dark(#f6f6fc,#171726)}article{padding:1rem;background:var(--card);border-radius:1rem;margin:1rem auto}a{color:light-dark(#493998,#beb5ff)}article:target{scroll-margin:1rem}ul{padding-left:1.2rem}';
+const style = ':root{color-scheme:light dark;--card:light-dark(white,#24273b);--line:light-dark(#ddd,#50536a);--quote:light-dark(#eeeaff,#363054);--hit:light-dark(#fff3c4,#59400a);--muted:light-dark(#596079,#c3c7dc)}body{font:1rem/1.8 system-ui;margin:auto;max-width:1760px;padding:1rem;overflow-wrap:anywhere;background:light-dark(#f6f6fc,#171726)}article{padding:1rem;background:var(--card);border-radius:1rem;margin:1rem auto}a{color:light-dark(#493998,#beb5ff)}article:target{scroll-margin:1rem}ul{padding-left:1.2rem}';
 const read = file => readFileSync(file,'utf8');
 
 export function buildGlossary(root, course, lessons, check=false) {
