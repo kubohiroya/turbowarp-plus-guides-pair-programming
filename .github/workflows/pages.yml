@@ -1,0 +1,21 @@
+name: Publish course docs
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: kubohiroya/turbowarp-plus-guides-template/.github/workflows/pages-docs.yml@2aff183e03012c068f50f647764d8f50053919fe
