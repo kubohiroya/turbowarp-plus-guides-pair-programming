@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "course": "pair-programming",
+  "app": {
+    "version": "4.0.124",
+    "baseSha256": "b10bc849b7f7c385a184e1eebc3ce777e1de787803cd106f836cb05bb681f4f6",
+    "runtimeSha256": "9fbb0695c5d720e959317eaf4503e23dc340f892d2afb3e986679f59c334c3f3",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.124/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "artifacts": [
+    {
+      "filename": "pair-programming-roles-4.0.sb3",
+      "bytes": 97202,
+      "sha256": "af3dec57e8fb1424b4764936ce75d30b48c9edddfc5e8a218b29114b016b9b8f",
+      "source": "docs/en/work/pair-programming-roles.k4.yml",
+      "sourceSha256": "0f2ea4f7f63667f965589b52eb2dbfe779089a11f1c62c7cdbb0dc3a2721473f",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: Two people, one job",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 1
+    },
+    {
+      "filename": "pair-programming-goal-4.0.sb3",
+      "bytes": 96491,
+      "sha256": "0f17a3be64bfeb1bf891bc5fdea6af3c8fee78ce9834d6610619ebddecde1e49",
+      "source": "docs/en/work/pair-programming-goal.k4.yml",
+      "sourceSha256": "46c187113329c3c89ea5e664c7e9fca5f0f1eb832f01be5d663eed7eeabcdc98",
+      "sections": 4,
+      "speeches": 24,
+      "targets": [
+        "Stage",
+        "Lesson: A goal you can check",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "pair-programming-talk-edit-4.0.sb3",
+      "bytes": 97170,
+      "sha256": "67722bdbba0faeed05af37ef02844e88e3f4ca23bdec6183d09702e6026d81c1",
+      "source": "docs/en/work/pair-programming-talk-edit.k4.yml",
+      "sourceSha256": "8f2bbce261731a31f65b871fe16f0d871eba8bc0b52bc566e9566f5fabbabf64",
+      "sections": 4,
+      "speeches": 24,
+      "targets": [
+        "Stage",
+        "Lesson: Say it out loud as you fix it",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 1
+    },
+    {
+      "filename": "pair-programming-switch-4.0.sb3",
+      "bytes": 93661,
+      "sha256": "1770a4317e38eb9ad285ad1ed852afe61323452c700f2af4056d4688fedf1e9e",
+      "source": "docs/en/work/pair-programming-switch.k4.yml",
+      "sourceSha256": "30682e6d8f5b65eb154aef47667863e315e2de4e9683b43564dfc019fbca8355",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: Swap at a good stopping point",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "pair-programming-disagree-4.0.sb3",
+      "bytes": 94004,
+      "sha256": "05872fab16070ab20769fd4b22ef34d0ad5d870d5200dc19b3b231f53ef44c1a",
+      "source": "docs/en/work/pair-programming-disagree.k4.yml",
+      "sourceSha256": "1448a40c188858fe548eae8c0b3c9bdf35f2a1a21f17f4730f2eb59dee3ef66e",
+      "sections": 4,
+      "speeches": 24,
+      "targets": [
+        "Stage",
+        "Lesson: Disagree? Try it out",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "pair-programming-handoff-4.0.sb3",
+      "bytes": 92058,
+      "sha256": "8038841630a17453ccf4246c2c5ba7c4ff5253f90ebd86a85039d40da3740e30",
+      "source": "docs/en/work/pair-programming-handoff.k4.yml",
+      "sourceSha256": "f94d1c0797e595bd72e6b82b2259ba88a41ebc1e66a87884355abfd1583ec392",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: Check and record at the end",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "pair-programming-4.0.sb3",
+      "bytes": 162480,
+      "sha256": "9728cd4232cdb18ed8391baf19c138278d5ca5eabcc37d176e30943546b25d15",
+      "source": "docs/en/work/pair-programming.k4.yml",
+      "sourceSha256": "547317b7e897174e17d3545f2652bf77948684e5f603f68e2f2f2d91d5605cb2",
+      "sections": 24,
+      "speeches": 147,
+      "targets": [
+        "Stage",
+        "Lesson: Two people, one job",
+        "Lesson: A goal you can check",
+        "Lesson: Say it out loud as you fix it",
+        "Lesson: Swap at a good stopping point",
+        "Lesson: Disagree? Try it out",
+        "Lesson: Check and record at the end",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 2
+    }
+  ]
+}

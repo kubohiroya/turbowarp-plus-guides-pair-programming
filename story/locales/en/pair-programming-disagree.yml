@@ -1,0 +1,155 @@
+# pair-programming-disagree の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: ペアプログラミング：意見が違ったら試す
+    en: "Pair programming: Disagree? Try it out"
+  - ja: 講座：意見が違ったら試す
+    en: "Lesson: Disagree? Try it out"
+  - ja: 複数の案を一つずつ試し、同じ観測条件で比較して選べます。
+    en: Try several ideas one at a time, compare them under the same conditions, and choose.
+  - ja: 別のブランチに移って試す
+    en: Move to another branch and try
+lines:
+  want:
+    ja: 六つ目の星が右へはみ出すとき、間隔を縮めるか開始位置を動かすかで意見が割れた。じゃんけんで決めたくなるけど、試して決めよう。
+    en: The sixth star sticks out on the right, and we disagree about whether to reduce the spacing or move the starting position. Rock-paper-scissors is tempting, but let's try it and decide.
+  clarify:
+    ja: 好みだけで決めず、一つずつ変えて両端の位置を比べたいのかな？
+    en: So instead of going by taste, you want to change one thing at a time and compare where both ends are?
+  answer:
+    ja: うん。星6個を保ち、全部見える案を二人で選びたい。
+    en: Yes. We want to keep six stars, and choose the idea that shows them all.
+  capability:
+    ja: 複数の案を一つずつ試し、同じ観測条件で比較して選べます。
+    en: You can try several ideas one at a time, compare them under the same conditions, and choose.
+  feature-0:
+    ja: 星が窮屈だ。全部ちょっと左へ寄せよう。ぼくは左派！
+    en: The stars look cramped. Let's shift everything a bit to the left. I'm all for left!
+  feature-1:
+    ja: ぼくは間隔を少し狭める案。どちらでも6個が収まるか、まずそれぞれの予想を話そう。
+    en:
+      - "I'd make the spacing a little smaller. To see whether six fit either way, let's first share "
+      - span:
+          text: what each of us expects
+          style: keyword
+      - .
+    figure:
+      alt:
+        ja: 意見が違ったら試すの説明図
+        en: A diagram about trying things out when you disagree
+      caption:
+        ja: 意見が違ったら試す
+        en: Disagree? Try it out
+  feature-2:
+    ja: 開始位置を左へ動かすと、最後の星も左にずれる。左端からはみ出ないか気になるな。
+    en: If we move the starting position left, the last star moves left too. I wonder if the first one will stick out on the left.
+  feature-3:
+    ja: 間隔を狭くすると、最初の星は同じ位置。最後は内側へ寄るけど、星が重ならないか見よう。
+    en: If we reduce the spacing, the first star stays where it is, and the last one moves in. Let's see that the stars don't overlap.
+  feature-4:
+    ja: 両方同時に直せば二人の意見が通る！
+    en: If we fix both at once, we both get our way!
+  feature-5:
+    ja: 何が効いたか分からなくなるよ。まず間隔だけ60から50にしてGで試す。次に値を戻し、開始位置だけ試す。
+    en: Then we won't know which one did it. First change only the spacing from 60 to 50, and try G. Then put it back, and try only the starting position.
+  feature-6:
+    ja: 比べるものは、星が6個出るか、重ならないか、画面に収まるか。
+    en: "What we compare: do six stars appear, do they overlap, and do they fit on the screen?"
+  feature-7:
+    ja: 長く試す案は作業ブランチを分ける手もある。切り替える前に変更を記録して、戻る先を確認しよう。
+    en: For an idea that takes longer to try, you could use a separate working branch. Record your changes before switching, and check where to come back to.
+  feature-8:
+    ja: 議論に勝つより、何が起きたか同じ画面で見られる方が助かるね。
+    en: Being able to see what happened on the same screen helps more than winning the argument.
+  how:
+    ja: 「意見が違ったら試す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Disagree? Try it out" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 個数6・間隔60のGを実行し、どの星が見切れるかを二人で確認しよう。
+    en: Run G with count 6 and spacing 60, and check together which star gets cut off.
+    figure:
+      alt:
+        ja: 「星を並べる 6 60」の結果。六つの星が中央の左から右へ並び、右端の星はステージの外へはみ出す。
+        en: The result of "line up stars 6 60". Six stars are lined up from left of center to the right, and the last star sticks out of the stage.
+      caption:
+        ja: 出発点（個数6・間隔60）：右端の星が見切れる
+        en: "The starting point (count 6, spacing 60): the last star is cut off"
+  practice-1:
+    ja: 間隔だけを60から50へ変えて実行するね。個数と開始位置を変えず、両端が見えるか記録する。
+    en: I'll change only the spacing from 60 to 50 and run it. I'll keep the count and the starting position, and write down whether we can see both ends.
+    figure:
+      alt:
+        ja: 呼び出しの二つ目の値が50に変わり、赤い枠で囲まれている。六つの星が、間を狭めて右端まで並ぶ。
+        en: The second value in the call is now 50, outlined in red. The six stars are closer together, all the way to the right edge.
+      caption:
+        ja: 案1（間隔だけ50）：右端の星まで見える
+        en: "Idea 1 (only the spacing, 50): you can see the last star"
+  practice-2:
+    ja: 間隔を60へ戻してから、定義の開始位置x=-40を別の値へ変えて試そう。同時に二か所を変えない。
+    en: Set the spacing back to 60, then change the starting position in the definition, x=-40, to another value and try it. Don't change two places at once.
+    figure:
+      alt:
+        ja: 定義の中の「x座標を-150、y座標を0にする」が赤い枠で囲まれている。間隔60のまま、六つの星がステージの中に並ぶ。
+        en: '"go to x: -150 y: 0" in the definition is outlined in red. With the spacing still 60, all six stars are inside the stage.'
+      caption:
+        ja: 案2（間隔は60、開始位置だけx=-150）：六つとも見える
+        en: "Idea 2 (spacing 60, only the starting position, x=-150): you can see all six"
+  practice-3:
+    ja: 二つの案の結果を並べ、今回の条件に合う方を選ぶね。採用しなかった値を戻し、最後に同じGで確認する。
+    en: We'll put the results of the two ideas side by side, and choose the one that meets our conditions. We'll undo the one we didn't pick, and check with the same G at the end.
+  question:
+    ja: |-
+      開始位置と間隔の案を比べるには？
+      A：両方を同時に変えて終わる
+      B：一つずつ変え、同じ条件で試す
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      How do you compare the ideas for the start position and the spacing?
+      A: Change both at once and call it done
+      B: Change one at a time, under the same conditions
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。変える値を一つにして、同じキー操作と同じ確認項目で比べれば、二人で結果を読める。
+    en: B. If you change one value, use the same key and check the same things, you can both read the results.
+  caution-0:
+    ja: 実際のGit作品なら、同じ出発点から案ごとにブランチを用意して比べられるよ。交代画面で移れるのは既存のブランチだよ。今の練習は数値を元に戻すだけで十分だね。
+    en: In a real Git project, you can start from the same point and prepare a branch for each idea to compare them. The swap screen can only move you to an existing branch. For this practice, just putting the number back is enough.
+  caution-1:
+    ja: 間隔だけを変えた案と、開始位置だけを変えた案を同じGで比べるね。数を6個に保ったまま、どちらなら全部の星が見えるかな。
+    en: We'll compare changing only the spacing with changing only the starting position, using the same G. Keeping six stars, which one lets us see them all?
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      何が起きると思うかを伝える
+      一度に一つだけ変更して比べる
+      観察結果から次の一手を決める
+    en: |-
+      I'll check for myself what I used and what happened.
+      Say what you think will happen.
+      Change one thing at a time and compare.
+      Choose the next step from what you saw.
+figures:
+  figures/disagree.svg:
+    - ja: 意見が違ったら試す
+      en: Disagree? Try it out
+    - ja: 同じ入力で比べる
+      en: Compare with the same input
+    - ja: 基準
+      en: Baseline
+    - ja: 同じコードで G
+      en: G with the same code
+    - ja: 案 A
+      en: Idea A
+    - ja: 開始位置だけ左へ
+      en: Move start left
+    - ja: 案 B
+      en: Idea B
+    - ja: 元に戻し、間隔だけ狭める
+      en: Reset, less spacing
+resultLabels:
+  - ja: 個数6・間隔60
+    en: Count 6, spacing 60
+  - ja: 個数6・間隔50
+    en: Count 6, spacing 50
+  - ja: 間隔60・開始位置 x=-150
+    en: Spacing 60, start x=-150

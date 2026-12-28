@@ -1,0 +1,64 @@
+# 全単元に共通する英訳。ja は原文と一致しなければならず、違えばビルドが止まります。
+strings:
+  - ja: プラとモコ
+    en: Pura and Moko
+  - ja: プラ
+    en: Pura
+  - ja: モコ
+    en: Moko
+  - ja: 動機
+    en: Motivation
+  - ja: 機能
+    en: What it does
+  - ja: 使い方
+    en: Try it
+  - ja: 補足
+    en: More
+  - ja: ステージをクリックして進む　Space で一時停止・再生
+    en: Click the stage to continue. Press Space to pause or play.
+  - ja: 講座の操作結果
+    en: "lesson action result "
+  - ja: 講座の操作を確かめる
+    en: check lesson action
+  - ja: やりたいことを考えるモコ
+    en: Moko thinking about what to do
+  - ja: 確認するポイントを整理したモコ
+    en: Moko with the points to check worked out
+  - ja: この単元の詳しい操作と確認事項
+    en: Detailed steps for this unit (Japanese)
+  - ja: 機能ガイド：検索
+    en: "Feature guide: Search and replace"
+  - ja: 機能ガイド：ブレークポイント
+    en: "Feature guide: Blocks and breakpoints"
+  - ja: 機能ガイド：テスト
+    en: "Feature guide: Test projects"
+  - ja: 表示した数
+    en: stars shown
+  - ja: 最後の個数
+    en: last count
+  - ja: 最後の間隔
+    en: last spacing
+  - ja: クローンか
+    en: is clone
+  - ja: 星を並べる %s %s
+    en: line up stars %s %s
+  - ja: '["個数","間隔"]'
+    en: '["count","spacing"]'
+  - ja: 個数
+    en: count
+  - ja: 間隔
+    en: spacing
+  - ja: 星
+    en: star
+  - ja: Gのかたまりをコード画面でクリックして実行します。呼び出しの個数と間隔を一つずつ変更して比べます。変数はこのスプライト専用です。
+    en: Click the G script in the code area to run it. Change the count or the spacing in the call, one at a time, and compare. The variables belong to this sprite only.
+  - ja: 機能ガイド：ペア作業とアカウント
+    en: "Feature guide: Pair work and accounts"
+  - ja: 機能ガイド：GitHubの接続と作者
+    en: "Feature guide: GitHub connections and authors"
+  - ja: 機能ガイド：作品フォルダ
+    en: "Feature guide: Project folders"
+lines:
+  prepare:
+    ja: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
+    en: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.

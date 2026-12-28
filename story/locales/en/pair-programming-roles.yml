@@ -1,0 +1,168 @@
+# pair-programming-roles の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: ペアプログラミング：二人で一つの作業
+    en: "Pair programming: Two people, one job"
+  - ja: 講座：二人で一つの作業
+    en: "Lesson: Two people, one job"
+  - ja: ドライバー・ナビゲーター・代表者・接続中のアカウントを区別できます。
+    en: Tell apart the driver, the navigator, the representative and the connected account.
+  - ja: ペア作業の始め方
+    en: How to start pair work
+  - ja: アカウントを追加する
+    en: Add an account
+  - ja: 再接続するときの本人確認
+    en: Verify identity when reconnecting
+  - ja: 検索欄をクリック。名前で処理を探せるよ。クリックで続くよ。
+    en: Click the search box. You can look for scripts by name. Click it to continue.
+lines:
+  want:
+    ja: 二人でコードを直したいけれど、画面のアカウントと作業する人が同じなのか迷った。ぼくのアカウントでプラが書いたら、ぼくが天才に見えちゃう。
+    en: The two of us want to fix some code, but I'm not sure whether the account on the screen is the person doing the work. If Pura writes code under my account, I'll look like a genius.
+  clarify:
+    ja: キーボードを操作する役と、コミットや送信に使う本人情報を分けたいのかな？
+    en: So you want to separate who uses the keyboard from whose identity is used for commits and pushes?
+  answer:
+    ja: そう。誰が何をするかと、誰の名前で記録するかを確認したい。
+    en: Yes. I want to check who does what, and whose name goes in the record.
+  capability:
+    ja: 今操作する人はドライバー、横で確かめる人はナビゲーターだよ。二人の変更を誰の名前で記録するかは、別に代表者を選べるよ。
+    en: "The driver is the one using the keyboard now, and the navigator checks alongside. You choose separately whose name the changes are recorded under: that person is the representative."
+  feature-0:
+    ja: ペアプログラミングだ！ プラは左半分、ぼくは右半分。マウスを二つつなごう！
+    en: Pair programming! Pura gets the left half, and I get the right half. Let's plug in two mice!
+  feature-1:
+    ja: 今日は一つの作品の、一つの作業を一緒に進めよう。上のペアボタンから始められる。Git の作品フォルダを開いて、二人の役割を選ぶよ。
+    en:
+      - "Today we'll do one job in one project together. You start from the pair button at the top. Open a project folder under Git, and choose "
+      - span:
+          text: the two roles
+          style: keyword
+      - .
+    figure:
+      alt:
+        ja: 二人で一つの作業の説明図
+        en: A diagram of two people doing one job
+      caption:
+        ja: 二人で一つの作業
+        en: Two people, one job
+  feature-2:
+    ja: じゃあぼくがドライバー。プラは助手席でおやつを食べる係？
+    en: Then I'm the driver. Is Pura the one eating snacks in the passenger seat?
+  feature-3:
+    ja: ナビゲーターには「星が出る処理はどこ？」「何を見れば直ったと分かる？」と声をかけてほしいな。名前を記録するときは、それぞれが自分の接続を確認しよう。
+    en: I'd like the navigator to ask things like "Where is the script that makes the stars?" and "What tells us it's fixed?" When you record names, each person checks their own connection.
+  feature-4:
+    ja: ドライバーは言われた通りにクリックするだけ？
+    en: So the driver just clicks where they're told?
+  feature-5:
+    ja: ドライバーは操作の意図を話し、ナビゲーターは確認する。右上のアバターからアカウントも管理できるよ。
+    en: The driver says what they're trying to do, and the navigator checks it. You can also manage accounts from the avatar at the upper right.
+  feature-6:
+    ja: 黄色いGのブロックの下に、星を並べる処理があるんだね。どの数字が星の個数か、ぼくが説明するよ。
+    en: Under the yellow G block, there's the script that lines up stars. I'll explain which number is the count.
+  feature-7:
+    ja: 講座用スプライトの黄色い帽子から、星を並べる呼び出しまでたどろう。
+    en: Follow it from the yellow hat in the lesson sprite to the call that lines up stars.
+    figure:
+      alt:
+        ja: 「gキーが押されたとき」の台本。もしの中に「星を並べる 5 60」の呼び出しがあります。帽子と呼び出しが赤い枠で囲まれています。
+        en: The "when g key pressed" script. Inside the if block is the call "line up stars 5 60". The hat and the call are outlined in red.
+      caption:
+        ja: Gの帽子から呼び出しまで（赤い枠：gキーが押されたとき・星を並べる 5 60）
+        en: From the G hat to the call ("when g key pressed" and "line up stars 5 60" outlined in red)
+  feature-8:
+    ja: コードを読む練習は認証なしでできるよ。実際のペア記録や本人情報の確認を行うときは、作品フォルダと参加者の接続を準備するんだ。
+    en: You can practice reading the code without signing in. To make a real pair record or check identities, you get a project folder and the participants' connections ready.
+  how:
+    ja: 「二人で一つの作業」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Two people, one job" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。
+    en: For practice, open the screen from the pair button at the top. It's fine if it asks you to open a folder, or if you can't use the start button. You can close it for now and just agree on roles aloud.
+    figure:
+      alt:
+        ja: 「アカウント・ペアプロ」の画面。「ペアプロ」のタブに、ドライバーとナビゲーターを選ぶ欄と、薄い色の「ペア作業を開始」ボタンがある。ボタンが赤い枠で囲まれている。
+        en: The "Accounts and pair programming" screen. The "Pair programming" tab has fields for choosing the driver and navigator, and a faded "Start pair session" button, outlined in red.
+      caption:
+        ja: ペアのボタンを押すと出る画面：開始ボタンは、まだ薄い色で押せない
+        en: "What the pair button opens: the start button is still faded and can't be pressed"
+  practice-1:
+    ja: 本番ではGit管理した作品フォルダを開くんだね。二人が自分のGitHubアカウントを追加して、コミットに載せる名前とメールを一人ずつ確かめるよ。
+    en: For real work, we open a project folder under Git. We each add our own GitHub account, and check the name and email that go in commits, one person at a time.
+  practice-2:
+    ja: 「ペアプロ」でドライバーとナビゲーターを選び、開始したら上の名前を見よう。参加するだけならプッシュ用に接続する必要はないよ。
+    en: Under "Pair programming", choose the driver and navigator, and look at the name at the top once you've started. If you only take part, you don't need to connect for push.
+  practice-3:
+    ja: 講座用スプライトのGの帽子から「星を並べる 5 60」まで、ナビゲーターが場所を説明し、ドライバーが選ぶね。実行して5個になるか二人で確認する。
+    en: From the G hat in the lesson sprite to "line up stars 5 60", the navigator explains where to look, and the driver selects it. We'll run it and both check that there are five.
+    figure:
+      alt:
+        ja: Gの帽子と、赤い枠で囲まれた「星を並べる 5 60」。ステージに星が五つ並ぶ。
+        en: The G hat and "line up stars 5 60", outlined in red. Five stars are lined up on the stage.
+      caption:
+        ja: 二人で確かめる結果：星は5個
+        en: "What the two of you check: five stars"
+  question:
+    ja: |-
+      ペアで一つの修正をするとき、どちら？
+      A：二人で同時に別の場所を編集
+      B：片方が操作し、二人で判断
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      When you make one fix as a pair, which is it?
+      A: Two people edit different places at the same time
+      B: One person drives, and both decide
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。ドライバーが操作し、ナビゲーターが目標と確認を支える。どちらも考える役だよ。
+    en: B. The driver works the keyboard, and the navigator keeps an eye on the goal and the checks. Both roles do the thinking.
+  caution-0:
+    ja: ペア機能は同じPC・同じ画面での作業を記録するもの。遠隔の同時編集や、参加者ごとの別作業ツリーが自動で用意されるわけではない。
+    en: The pair feature records work done on one PC, at one screen. It doesn't set up remote simultaneous editing, or a separate working tree for each person.
+  caution-1:
+    ja: 代表者の候補は作業時間などから提示されるが、確認した代表者を勝手に変更するものではない。表示された本人情報を確認する。
+    en: It suggests a representative from things like working time, but it doesn't change the one you've confirmed on its own. I'll check the identity shown.
+  caution-2:
+    ja: コミットの作者・実行者には代表者の情報、Drivers/Navigatorsには作業区間の参加者、Co-authored-byには他の参加者の情報が使われる。各行を誰が書いたかの証明ではない。
+    en: The author and committer of a commit are the representative. Drivers and Navigators list the people who took part in that stretch of work, and Co-authored-by lists the other participants. None of this proves who wrote each line.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      同じ目標を見ながら作業する
+      操作の担当と確認の担当を置く
+      二人で考え、役割を交代できる
+    en: |-
+      I'll check for myself what I used and what happened.
+      Work with the same goal in view.
+      One person drives, and one checks.
+      Think together, and swap roles.
+figures:
+  figures/roles.svg:
+    - ja: 二人で一つの作業
+      en: Two people, one job
+    - ja: 同じ画面で始める
+      en: Start at the same screen
+    - ja: Git の作品フォルダ
+      en: Git project folder
+    - ja: 作業する作品を開く
+      en: Open the project to work on
+    - ja: 上部のペア操作
+      en: Pair controls at the top
+    - ja: 二人の参加者を選ぶ
+      en: Choose the two participants
+    - ja: 作業を開始
+      en: Start working
+    - ja: 操作する人・確認する人
+      en: One drives, one checks
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G
+  - ja: アカウント・ペアプロ
+    en: Accounts and pair programming
+  - ja: ドライバー
+    en: Driver
+  - ja: ナビゲーター
+    en: Navigator
+  - ja: ペア作業を開始
+    en: Start pair session

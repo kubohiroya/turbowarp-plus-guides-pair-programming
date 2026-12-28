@@ -1,0 +1,403 @@
+# Pair programming: Say it out loud as you fix it
+# Generated from the Japanese source story/lessons/pair-programming-talk-edit.k4.yml and story/locales/en/pair-programming-talk-edit.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Pair programming: Say it out loud as you fix it"
+  summary: Say what you mean to do before you do it, so your partner can check the change and the result.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I changed a number without a word, and my partner lost track of what I'd fixed. No more silent ninja fixes when we work as a pair.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So you want the driver to announce the change, and the navigator to know where to look?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I want to start by saying out loud which 5 becomes 6.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: If the person driving says where and what they'll change first, their partner can look at the same block and check. During a pair session, the driver's name appears beside the button at the top.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: This is Moko, your driver. To get more stars, um, I'm changing the spacing from 60 to 600!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - span:
+              text: Count or spacing
+              style: keyword
+          - ": which one do you think gives you six? Let's look at "
+          - span:
+              text: the definition of the block we're calling
+              style: keyword
+          - .
+        figure:
+          asset: figure_pair_programming_talk_edit
+          alt: A diagram about talking while you fix code
+          caption: Say it out loud as you fix it
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: In "line up stars", the first is the count and the second is the spacing. Saying it out loud made it clear what to change.
+        figure:
+          asset: blocks_talk_edit_define
+          alt: The "when g key pressed" script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars count spacing", with its hat outlined in red. The first input is the count and the second is the spacing.
+          caption: How the inputs of the call match the definition ("line up stars 5 60" and the define hat outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        point: editor.pair
+        text: The name of the current driver appears beside the pair button at the top. Say the reason for each step out loud too, along with the name on the screen.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-4
+        text: So the count becomes 6, and the spacing stays 60. Pura, please check.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-5
+        point:
+          block: key
+        text: After the change, click the yellow G block once. Count the stars as they appear, and see that it stops at six and that they disappear in the same way.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-6
+        text: If I fix everything in silence and then present it, I might forget why I changed something, and my partner can't tell me.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-7
+        text: Sometimes it's quicker to look together after each change. For now, change just one number in a block.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-8
+        text: I'll open the lesson sprite. The player is the driver, and Pura on the screen is the navigator!
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Say it out loud as you fix it" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point:
+          block: key
+        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        text: 'The navigator explains the target and the purpose: "Change the count in the call from 5 to 6, and leave the spacing at 60."'
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        point:
+          block: call
+          input: count
+        text: The driver selects the lesson sprite, points at the first number in the G call, and then changes it.
+        figure:
+          asset: blocks_talk_edit_call
+          alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. Only the first number, 5, changes. 60 stays as it is.
+          caption: Point at the first number, 5, before changing it ("line up stars 5 60" outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: def
+        text: The navigator reads how the changed slot matches the definition. Then run G once and check that stars shown is 6.
+        figure:
+          asset: result_talk_edit_practice_2
+          alt: The first value in the call, 6, is outlined in red. Six stars are lined up on the stage, stars shown is 6 and last spacing is 60.
+          caption: "After the driver's change: the 6 in the call goes into \"count\" in the definition"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: If the result is different, I'll first say what value we got. I won't grab the controls. We'll read the starting state and the changed place again together.
+        waitFor: advance
+    - broadcastMessageAndWait: check lesson action
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          You want to increase the count. What do you say?
+          A: Say nothing, and change both values
+          B: Count to 6, spacing stays the same
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: B. If you say what you'll change and what you'll keep, your partner can check what you do.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        point: editor.pair
+        text: If the name at the top is cut short, hover over the button to see both roles. If you see the pause mark, resume before you go on.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: This unit starts with 5 again. The code we fixed in the last unit isn't necessarily carried over.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Say briefly what you mean to do.
+          Ask about anything you don't understand.
+          After one change, try it out together.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_talk_edit_practice_2:
+    kind: image
+    file: figures/results/talk-edit-practice-2.svg
+    delivery: embedded
+  blocks_talk_edit_define:
+    kind: image
+    file: figures/blocks/talk-edit-define.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_talk_edit_call:
+    kind: image
+    file: figures/blocks/talk-edit-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_pair_programming_talk_edit:
+    kind: image
+    file: figures/talk-edit.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene
