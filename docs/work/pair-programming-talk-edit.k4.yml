@@ -58,7 +58,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中は上のボタンの横にドライバーの名前が出るんだ。
+        text: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中はメニューバーにドライバーの名前が出るんだ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -91,7 +91,7 @@ scenes:
         styles: [pura]
         anchor: feature-3
         point: editor.pair
-        text: 上のペアボタンの横に、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
+        text: ペア作業を始めると、メニューバーに 👥 と、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]

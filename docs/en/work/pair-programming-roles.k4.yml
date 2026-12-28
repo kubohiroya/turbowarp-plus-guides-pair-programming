@@ -123,7 +123,7 @@ scenes:
           - pura
         anchor: feature-1
         text:
-          - "Today we'll do one job in one project together. You start from the pair button at the top. Open a project folder under Git, and choose "
+          - "Today we'll do one job in one project together. You start from \"Pair programming\" in the Panels menu. Open a project folder under Git, and choose "
           - span:
               text: the two roles
               style: keyword
@@ -230,11 +230,11 @@ scenes:
           - pura
         anchor: practice-0
         point: editor.pair
-        text: For practice, open the screen from the pair button at the top. It's fine if it asks you to open a folder, or if you can't use the start button. You can close it for now and just agree on roles aloud.
+        text: For practice, open the panel. In the menu bar, choose "Panels", then "Pair programming", then "Show in the drawer". It's fine if it asks you to open a project folder. You can close it for now and just agree on roles aloud.
         figure:
           asset: result_roles_practice_0
-          alt: The "Accounts and pair programming" screen. The "Pair programming" tab has fields for choosing the driver and navigator, and a faded "Start pair session" button, outlined in red.
-          caption: "What the pair button opens: the start button is still faded and can't be pressed"
+          alt: The "Pair programming" panel in the drawer on the right. It says the tools need a project folder, and the "Open project folder" button is outlined in red.
+          caption: 'What "Show in the drawer" opens: once a project folder is open, you can choose the two roles'
         waitFor: advance
     - Moko.say:
         styles:

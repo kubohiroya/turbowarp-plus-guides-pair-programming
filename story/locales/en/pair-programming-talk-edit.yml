@@ -22,8 +22,8 @@ lines:
     ja: そう。「どの5を6にするか」から声に出して確認したい。
     en: Yes. I want to start by saying out loud which 5 becomes 6.
   capability:
-    ja: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中は上のボタンの横にドライバーの名前が出るんだ。
-    en: If the person driving says where and what they'll change first, their partner can look at the same block and check. During a pair session, the driver's name appears beside the button at the top.
+    ja: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中はメニューバーにドライバーの名前が出るんだ。
+    en: If the person driving says where and what they'll change first, their partner can look at the same block and check. During a pair session, the driver's name appears in the menu bar.
   feature-0:
     ja: ドライバーのモコです。星を増やすために、えーと、間隔を60から600にします！
     en: This is Moko, your driver. To get more stars, um, I'm changing the spacing from 60 to 600!
@@ -56,8 +56,8 @@ lines:
         ja: 呼び出しの入力と定義の対応（赤い枠：星を並べる 5 60・定義の帽子）
         en: How the inputs of the call match the definition ("line up stars 5 60" and the define hat outlined in red)
   feature-3:
-    ja: 上のペアボタンの横に、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
-    en: The name of the current driver appears beside the pair button at the top. Say the reason for each step out loud too, along with the name on the screen.
+    ja: ペア作業を始めると、メニューバーに 👥 と、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
+    en: Once a pair session starts, the menu bar shows 👥 and the name of the current driver. Say the reason for each step out loud too, along with the name on the screen.
   feature-4:
     ja: では個数を6に、間隔は60のまま。プラ、確認してね。
     en: So the count becomes 6, and the spacing stays 60. Pura, please check.

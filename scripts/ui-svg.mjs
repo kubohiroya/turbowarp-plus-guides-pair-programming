@@ -81,6 +81,10 @@ export async function screen({clip,marks=[],sprites=[],backdrop=''}){
   if((!node.checkVisibility()&&style.display!=='contents')||style.display==='none'||+style.opacity===0||['SCRIPT','STYLE','NOSCRIPT','TEMPLATE'].includes(node.tagName))return;
   const r=node.getBoundingClientRect(),shown=style.visibility!=='hidden'&&r.width>0&&r.height>0&&hit(r);
   if(+style.opacity<1){const g=el('g',{opacity:+style.opacity});out.append(g);out=g}
+  // 形を mask で切り抜いて、背景の色で塗る印（パネルの見出しなど）は、その形を同じ色で描く。
+  const stencil=(style.maskImage||style.webkitMaskImage||'').match(/^url\("?(.*?)"?\)$/s);
+  if(shown&&stencil&&node.tagName==='IMG'){const t=await read(stencil[1].replace(/\\"/g,'"'));
+   if(t){const e=await picture(t,r.left,r.top,r.width,r.height);for(const n of e.querySelectorAll('*'))for(const a of ['fill','stroke']){const v=n.getAttribute(a);if(v&&v!=='none')n.setAttribute(a,style.backgroundColor)}out.append(e);return}}
   if(shown&&!(node instanceof SVGElement)){
    const corners=['TopLeft','TopRight','BottomRight','BottomLeft'].map(c=>Math.min(parseFloat(style['border'+c+'Radius'])||0,r.width/2,r.height/2)),radius=corners.every(c=>c===corners[0])?corners[0]:0;
    const box=(i,attrs)=>{const x=r.left+i,y=r.top+i,w=Math.max(0,r.width-2*i),h=Math.max(0,r.height-2*i);if(corners.every(c=>c===corners[0]))return el('rect',{x,y,width:w,height:h,rx:radius||'',...attrs});const [a,b,c,d]=corners.map(round);
