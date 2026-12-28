@@ -1,0 +1,396 @@
+# Pair programming: Disagree? Try it out
+# Generated from the Japanese source story/lessons/pair-programming-disagree.k4.yml and story/locales/en/pair-programming-disagree.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Pair programming: Disagree? Try it out"
+  summary: Try several ideas one at a time, compare them under the same conditions, and choose.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: The sixth star sticks out on the right, and we disagree about whether to reduce the spacing or move the starting position. Rock-paper-scissors is tempting, but let's try it and decide.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So instead of going by taste, you want to change one thing at a time and compare where both ends are?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. We want to keep six stars, and choose the idea that shows them all.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can try several ideas one at a time, compare them under the same conditions, and choose.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: The stars look cramped. Let's shift everything a bit to the left. I'm all for left!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "I'd make the spacing a little smaller. To see whether six fit either way, let's first share "
+          - span:
+              text: what each of us expects
+              style: keyword
+          - .
+        figure:
+          asset: figure_pair_programming_disagree
+          alt: A diagram about trying things out when you disagree
+          caption: Disagree? Try it out
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: If we move the starting position left, the last star moves left too. I wonder if the first one will stick out on the left.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: If we reduce the spacing, the first star stays where it is, and the last one moves in. Let's see that the stars don't overlap.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-4
+        text: If we fix both at once, we both get our way!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-5
+        point:
+          block: call
+          input: gap
+        text: Then we won't know which one did it. First change only the spacing from 60 to 50, and try G. Then put it back, and try only the starting position.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-6
+        text: "What we compare: do six stars appear, do they overlap, and do they fit on the screen?"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-7
+        text: For an idea that takes longer to try, you could use a separate working branch. Record your changes before switching, and check where to come back to.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-8
+        text: Being able to see what happened on the same screen helps more than winning the argument.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Disagree? Try it out" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point:
+          block: key
+        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point:
+          block: key
+        text: Run G with count 6 and spacing 60, and check together which star gets cut off.
+        figure:
+          asset: result_disagree_practice_0
+          alt: The result of "line up stars 6 60". Six stars are lined up from left of center to the right, and the last star sticks out of the stage.
+          caption: "The starting point (count 6, spacing 60): the last star is cut off"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        point:
+          block: call
+          input: gap
+        text: I'll change only the spacing from 60 to 50 and run it. I'll keep the count and the starting position, and write down whether we can see both ends.
+        figure:
+          asset: result_disagree_practice_1
+          alt: The second value in the call is now 50, outlined in red. The six stars are closer together, all the way to the right edge.
+          caption: "Idea 1 (only the spacing, 50): you can see the last star"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: def
+        text: Set the spacing back to 60, then change the starting position in the definition, x=-40, to another value and try it. Don't change two places at once.
+        figure:
+          asset: result_disagree_practice_2
+          alt: '"go to x: -150 y: 0" in the definition is outlined in red. With the spacing still 60, all six stars are inside the stage.'
+          caption: "Idea 2 (spacing 60, only the starting position, x=-150): you can see all six"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: We'll put the results of the two ideas side by side, and choose the one that meets our conditions. We'll undo the one we didn't pick, and check with the same G at the end.
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: Change both at once and call it done
+          B: Change one at a time, under the same conditions
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: B. If you change one value, use the same key and check the same things, you can both read the results.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: In a real Git project, you can start from the same point and prepare a branch for each idea to compare them. The swap screen can only move you to an existing branch. For this practice, just putting the number back is enough.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: We'll compare changing only the spacing with changing only the starting position, using the same G. Keeping six stars, which one lets us see them all?
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Say what you think will happen.
+          Change one thing at a time and compare.
+          Choose the next step from what you saw.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_disagree_practice_2:
+    kind: image
+    file: figures/results/disagree-practice-2.svg
+    delivery: embedded
+  result_disagree_practice_1:
+    kind: image
+    file: figures/results/disagree-practice-1.svg
+    delivery: embedded
+  result_disagree_practice_0:
+    kind: image
+    file: figures/results/disagree-practice-0.svg
+    delivery: embedded
+  figure_pair_programming_disagree:
+    kind: image
+    file: figures/disagree.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

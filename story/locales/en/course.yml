@@ -1,0 +1,212 @@
+# 目次と用語索引の英訳。ja を原文（story の各台本、story/terms.tsv）と照合します。
+title:
+  ja: プラとモコのペアプログラミング講座
+  en: Pair programming with Pura and Moko
+summary:
+  ja: 二人の役割・交代・記録と、アカウントや送信者の違いを実際の画面で確かめます。
+  en: Use the real screens to see the two roles, swapping, records, and how accounts differ from the person who pushes.
+units:
+  pair-programming-roles:
+    title:
+      ja: ペアプログラミング：二人で一つの作業
+      en: "Pair programming: Two people, one job"
+    summary:
+      ja: ドライバー・ナビゲーター・代表者・接続中のアカウントを区別できます。
+      en: Tell apart the driver, the navigator, the representative and the connected account.
+  pair-programming-goal:
+    title:
+      ja: ペアプログラミング：確かめられる目標
+      en: "Pair programming: A goal you can check"
+    summary:
+      ja: 二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。
+      en: Set a small goal that both of you can check with the same operation and expected value.
+  pair-programming-talk-edit:
+    title:
+      ja: ペアプログラミング：声に出しながら直す
+      en: "Pair programming: Say it out loud as you fix it"
+    summary:
+      ja: 操作の前に意図を伝え、相手が差分と実行結果を確認できるように進められます。
+      en: Say what you mean to do before you do it, so your partner can check the change and the result.
+  pair-programming-switch:
+    title:
+      ja: ペアプログラミング：作業の区切りで交代
+      en: "Pair programming: Swap at a good stopping point"
+    summary:
+      ja: 作業の区切りと未記録の変更を確認し、目的に合った交代方法を選べます。
+      en: Check where you are in the work and what is not recorded yet, and choose the way of swapping that fits.
+  pair-programming-disagree:
+    title:
+      ja: ペアプログラミング：意見が違ったら試す
+      en: "Pair programming: Disagree? Try it out"
+    summary:
+      ja: 複数の案を一つずつ試し、同じ観測条件で比較して選べます。
+      en: Try several ideas one at a time, compare them under the same conditions, and choose.
+  pair-programming-handoff:
+    title:
+      ja: ペアプログラミング：終わりに確認と記録
+      en: "Pair programming: Check and record at the end"
+    summary:
+      ja: 作業結果・参加者・未完了の確認を整理し、必要な範囲で履歴を共有できます。
+      en: Sort out the result, who took part and what is still unchecked, and share the history as far as needed.
+terms:
+  account:
+    term:
+      ja: アカウント
+      en: account
+    definition:
+      ja: サービスが利用者を見分けるための登録情報。画面で選んでいる人と今操作する人は異なることがある。
+      en: The registration a service uses to tell its users apart. The one selected on the screen may not be the person working now.
+  commit:
+    term:
+      ja: コミット
+      en: commit
+    definition:
+      ja: Gitで作品の状態を履歴に一つの版として記録すること。その記録自体もこう呼ぶ。
+      en: To record the state of a project in the Git history as one version. The record itself is also called a commit.
+  driver:
+    term:
+      ja: ドライバー
+      en: driver
+    definition:
+      ja: 二人のうち、何を変えるかを伝えながら、キーボードやマウスを操作する人。
+      en: The one of the two who uses the keyboard and mouse, while saying what they are changing.
+  navigator:
+    term:
+      ja: ナビゲーター
+      en: navigator
+    definition:
+      ja: 相手の操作を見ながら、目的に合うかを確かめ、質問や提案をする人。
+      en: The one who watches what the driver does, checks that it fits the goal, and asks questions or makes suggestions.
+  representative:
+    term:
+      ja: 代表者
+      en: representative
+    definition:
+      ja: このエディターで共同作業を記録するときに、コミットの作者と実行者として名前を載せる人。
+      en: When this editor records joint work, the person whose name goes in as the author and committer.
+  pair-programming:
+    term:
+      ja: ペアプログラミング
+      en: pair programming
+    definition:
+      ja: 二人で一つの課題に取り組み、操作する役と確認する役を交代しながらコードを作る方法。
+      en: A way of making code where two people work on one task, taking turns at driving and checking.
+  git:
+    term:
+      ja: Git
+      en: Git
+    definition:
+      ja: ファイルの変更を記録し、前の版と比べたり、変更を取り出したりできる仕組み。
+      en: A system that records changes to files, so that you can compare them with earlier versions or get changes back.
+  project-folder:
+    term:
+      ja: 作品フォルダ
+      en: project folder
+    definition:
+      ja: 作品のコードや素材などをファイルに分けてまとめたフォルダ。
+      en: A folder that holds a project's code, assets and so on as separate files.
+  auth:
+    term:
+      ja: 認証
+      en: authentication
+    definition:
+      ja: サービスを使おうとする人が、登録した本人かどうかを確認すること。
+      en: Checking that a person who wants to use a service is really the one who is registered.
+  github:
+    term:
+      ja: GitHub
+      en: GitHub
+    definition:
+      ja: Gitの履歴をインターネット上に置いて、ほかの人と共有できるサービス。
+      en: A service that puts Git history on the internet so that you can share it with others.
+  push:
+    term:
+      ja: プッシュ
+      en: push
+    definition:
+      ja: 手元のコミットをGitHubなどの共有先へ送り、共有先の履歴を更新する操作。
+      en: To send your commits to a shared place such as GitHub, and update the history there.
+  interval:
+    term:
+      ja: 作業区間
+      en: stretch of work
+    definition:
+      ja: 同じ二人が同じ役割で作業を続けたひとまとまりの時間。交代などで区切られる。
+      en: A period in which the same two people keep working in the same roles. It ends when they swap, for example.
+  timeline:
+    term:
+      ja: タイムライン
+      en: timeline
+    definition:
+      ja: 誰がどの役を担当したか、いつ交代したか、どんなメモを残したかを時間順に見られる記録。
+      en: A record in time order of who had which role, when they swapped, and what notes they left.
+  call:
+    term:
+      ja: 呼び出しブロック
+      en: call block
+    definition:
+      ja: 別の場所で定義した処理を、その場所で実行するために置くブロック。
+      en: A block you place to run, at that point, something defined elsewhere.
+  definition:
+    term:
+      ja: 定義
+      en: definition
+    definition:
+      ja: 自分で作ったブロックが呼び出されたときに、何をするかを書いた部分。
+      en: The part that says what a block you made does when it is called.
+  pending:
+    term:
+      ja: 未記録の変更
+      en: unrecorded change
+    definition:
+      ja: 手元には反映されていても、まだコミットに含めていない変更。
+      en: A change you have made on your side but have not included in a commit yet.
+  branch:
+    term:
+      ja: ブランチ
+      en: branch
+    definition:
+      ja: Gitで作業の流れに付ける名前。別の案を試すときに履歴を分けて進められる。
+      en: In Git, a name for a line of work. You can keep a separate history while you try another idea.
+  conditions:
+    term:
+      ja: 観測条件
+      en: conditions of observation
+    definition:
+      ja: 結果を比べるためにそろえる、開始時の状態や操作、確認する場所など。
+      en: What you keep the same in order to compare results, such as the starting state, the operation and where you look.
+  co-commit:
+    term:
+      ja: 共同コミット
+      en: joint commit
+    definition:
+      ja: ペアで行った変更に、参加者や担当した役割の情報を添えてGitに残す記録。
+      en: A record in Git of changes made as a pair, together with who took part and in which roles.
+  json:
+    term:
+      ja: JSON
+      en: JSON
+    definition:
+      ja: 項目の名前と値の組や一覧を使ってデータを表す書き方。この講座では作業の記録を渡すときに使う。
+      en: A way of writing data as pairs of names and values, and lists. This course uses it to hand over the record of your work.
+  diff:
+    term:
+      ja: 差分
+      en: diff
+    definition:
+      ja: 二つの状態を比べたとき、追加・削除・変更された部分。
+      en: What was added, removed or changed between two states.
+  committer:
+    term:
+      ja: コミッター
+      en: committer
+    definition:
+      ja: Gitでコミットを作成した人として記録される人。変更を考えた作者とは別の人の場合もある。
+      en: The person recorded in Git as the one who made the commit. It can be someone other than the author, who made the change.
+  credentials:
+    term:
+      ja: 資格情報
+      en: credentials
+    definition:
+      ja: パスワードやトークンなど、サービスに本人として接続するために使う情報。
+      en: Information used to connect to a service as yourself, such as a password or token.

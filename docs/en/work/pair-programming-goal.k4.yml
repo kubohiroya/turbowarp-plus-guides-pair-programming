@@ -1,0 +1,397 @@
+# Pair programming: A goal you can check
+# Generated from the Japanese source story/lessons/pair-programming-goal.k4.yml and story/locales/en/pair-programming-goal.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Pair programming: A goal you can check"
+  summary: Set a small goal that both of you can check with the same operation and expected value.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I said I wanted to make the look, the speed and everything else better, and we ended up with different goals. "Make everything better" is about as big as my New Year's resolutions.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So for one operation first, you want to agree on the difference between before and after in numbers?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: "Yes. I want to stick to this: when we run G once, five stars become six."
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: If you set the goal as one operation and a result you can see, you can still test it the same way after swapping. During a pair session, you can leave the goal in the timeline as a note.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: "My goals: make the stars pretty, add sound, and make the game about a hundred times more fun!"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "That's a long wish list. This time, let's keep to \"run the G block once, and "
+          - span:
+              text: six stars appear instead of five
+              style: keyword
+          - '".'
+        figure:
+          asset: figure_pair_programming_goal
+          alt: A diagram of a goal you can check
+          caption: A goal you can check
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: What about a sparkly sound for the sixth star?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: Put it on the list for next time. With a small goal, it's easier to explain what you just changed and what caused what.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-4
+        point:
+          block: key
+        text: Then I'll run the G block once first, and count the stars that appear.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-5
+        text: Yes. If you count before the change, you both know how far it is from what you expect. The practice starts with 5.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-6
+        text: "To decide whether it's fixed: \"it looks like there are more or less more\"!"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-7
+        text: "Say it in words: are there six, and are the spacing and the way they disappear as expected? Make that the goal for this stretch of work. Breaks don't count toward anyone's time."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-8
+        text: So we separate a goal we can reach in one go from ideas to try later.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "A goal you can check" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point:
+          block: key
+        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        text: "Read this goal together: \"Run the G script once, and stars shown becomes 6\". The spacing and the time before they disappear aren't part of this change."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        point:
+          block: key
+        text: I'll click G before the change, and the navigator reads out stars shown 5 and spacing 60.
+        figure:
+          asset: blocks_goal_before
+          alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. 5 is the count and 60 is the spacing.
+          caption: Read "line up stars 5 60" before the change (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: call
+          input: count
+        text: The driver changes the 5 in the call to 6. The navigator checks that the definition and the spacing haven't been changed too.
+        figure:
+          asset: blocks_goal_change
+          alt: 'The "when g key pressed" script is at the top, with the call "line up stars 5 60" outlined in red. Below is the definition of "line up stars", with no outline: it stays the same.'
+          caption: Change only the 5 in the call (outlined in red). Leave the definition below as it is
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: We'll run the same G script, and both check that stars shown is 6 and how it looks. We'll keep what we agreed separate from what actually happened.
+        figure:
+          asset: result_goal_practice_3
+          alt: The first value in the call is now 6, outlined in red. Six stars are lined up on the stage, stars shown is 6 and last spacing is 60.
+          caption: "After changing 5 to 6: stars shown is 6, and the spacing is still 60"
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: Run the G block once, and six stars appear
+          B: Make the game feel nicer
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: A. You can check it by running the G block once and counting the stars. Sound and other effects can be the next goal.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: While the lesson is playing, pressing a key may move the conversation forward. If you click a yellow block, you can run just the script attached under it.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: I'll note "ran the G block once, six stars appeared". Later we can look back at when we swapped, and who checked how much, along with the stretch of work.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Look at how it works together before the change.
+          Put the operation and the expected result into words.
+          Keep to one change at a time.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_goal_practice_3:
+    kind: image
+    file: figures/results/goal-practice-3.svg
+    delivery: embedded
+  blocks_goal_before:
+    kind: image
+    file: figures/blocks/goal-before.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_goal_change:
+    kind: image
+    file: figures/blocks/goal-change.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_pair_programming_goal:
+    kind: image
+    file: figures/goal.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

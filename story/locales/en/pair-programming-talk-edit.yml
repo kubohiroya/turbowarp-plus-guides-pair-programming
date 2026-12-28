@@ -1,0 +1,156 @@
+# pair-programming-talk-edit の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: ペアプログラミング：声に出しながら直す
+    en: "Pair programming: Say it out loud as you fix it"
+  - ja: 講座：声に出しながら直す
+    en: "Lesson: Say it out loud as you fix it"
+  - ja: 操作の前に意図を伝え、相手が差分と実行結果を確認できるように進められます。
+    en: Say what you mean to do before you do it, so your partner can check the change and the result.
+  - ja: 役割表示と休憩からの再開
+    en: Role display and resuming after a break
+  - ja: 「ペア練習」で「星を並べる」の個数を6にしてね。コードの変更を検知したら進むよ。
+    en: In the lesson sprite, set the count of "line up stars" to 6. The lesson goes on when it detects a change in the code.
+lines:
+  want:
+    ja: 黙って数値を変えたら、相手が何を直したか分からなくなった。忍者みたいに黙って直すのは、ペアではやめておこう。
+    en: I changed a number without a word, and my partner lost track of what I'd fixed. No more silent ninja fixes when we work as a pair.
+  clarify:
+    ja: ドライバーが変更を宣言し、ナビゲーターが見る場所を共有したいのかな？
+    en: So you want the driver to announce the change, and the navigator to know where to look?
+  answer:
+    ja: そう。「どの5を6にするか」から声に出して確認したい。
+    en: Yes. I want to start by saying out loud which 5 becomes 6.
+  capability:
+    ja: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中は上のボタンの横にドライバーの名前が出るんだ。
+    en: If the person driving says where and what they'll change first, their partner can look at the same block and check. During a pair session, the driver's name appears beside the button at the top.
+  feature-0:
+    ja: ドライバーのモコです。星を増やすために、えーと、間隔を60から600にします！
+    en: This is Moko, your driver. To get more stars, um, I'm changing the spacing from 60 to 600!
+  feature-1:
+    ja: 個数と間隔、どっちを変えると六つ出ると思う？ 呼び出しブロックの定義を見てみよう。
+    en:
+      - span:
+          text: Count or spacing
+          style: keyword
+      - ": which one do you think gives you six? Let's look at "
+      - span:
+          text: the definition of the block we're calling
+          style: keyword
+      - .
+    figure:
+      alt:
+        ja: 声に出しながら直すの説明図
+        en: A diagram about talking while you fix code
+      caption:
+        ja: 声に出しながら直す
+        en: Say it out loud as you fix it
+  feature-2:
+    ja: 「星を並べる」の最初は個数。二つ目は間隔。口に出したら、何を変えるかはっきりしたよ。
+    en: In "line up stars", the first is the count and the second is the spacing. Saying it out loud made it clear what to change.
+    figure:
+      alt:
+        ja: 上は「gキーが押されたとき」の台本で「星を並べる 5 60」が赤い枠、下は「星を並べる 個数 間隔」の定義で帽子が赤い枠です。最初の入力が個数、二つ目が間隔です。
+        en: The "when g key pressed" script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars count spacing", with its hat outlined in red. The first input is the count and the second is the spacing.
+      caption:
+        ja: 呼び出しの入力と定義の対応（赤い枠：星を並べる 5 60・定義の帽子）
+        en: How the inputs of the call match the definition ("line up stars 5 60" and the define hat outlined in red)
+  feature-3:
+    ja: 上のペアボタンの横に、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
+    en: The name of the current driver appears beside the pair button at the top. Say the reason for each step out loud too, along with the name on the screen.
+  feature-4:
+    ja: では個数を6に、間隔は60のまま。プラ、確認してね。
+    en: So the count becomes 6, and the spacing stays 60. Pura, please check.
+  feature-5:
+    ja: 変えたら黄色いGのブロックを一度クリックしよう。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。
+    en: After the change, click the yellow G block once. Count the stars as they appear, and see that it stops at six and that they disappear in the same way.
+  feature-6:
+    ja: 無言で全部直してから発表すると、なぜ変えたか忘れても相手は教えてくれないね。
+    en: If I fix everything in silence and then present it, I might forget why I changed something, and my partner can't tell me.
+  feature-7:
+    ja: 一つ変えたときに一緒に見る方が早いこともある。今はブロックの数値を一つだけ変えてみよう。
+    en: Sometimes it's quicker to look together after each change. For now, change just one number in a block.
+  feature-8:
+    ja: 講座用スプライトを開くよ。遊ぶ人はドライバー役、画面のプラはナビゲーター役！
+    en: I'll open the lesson sprite. The player is the driver, and Pura on the screen is the navigator!
+  how:
+    ja: 「声に出しながら直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Say it out loud as you fix it" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: ナビゲーターが「呼び出しの個数5を6へ、間隔60はそのまま」と対象と目的を説明しよう。
+    en: 'The navigator explains the target and the purpose: "Change the count in the call from 5 to 6, and leave the spacing at 60."'
+  practice-1:
+    ja: ドライバーが講座用スプライトを選び、Gの呼び出しの最初の数値を指してから変更するね。
+    en: The driver selects the lesson sprite, points at the first number in the G call, and then changes it.
+    figure:
+      alt:
+        ja: 「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。変えるのは最初の5で、60はそのままです。
+        en: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. Only the first number, 5, changes. 60 stays as it is.
+      caption:
+        ja: 最初の数値5を指してから変える（赤い枠：星を並べる 5 60）
+        en: Point at the first number, 5, before changing it ("line up stars 5 60" outlined in red)
+  practice-2:
+    ja: ナビゲーターは変更した入力欄と定義の対応を読み、Gを一回実行して表示した数6を確認しよう。
+    en: The navigator reads how the changed slot matches the definition. Then run G once and check that stars shown is 6.
+    figure:
+      alt:
+        ja: 呼び出しの一つ目の値6が赤い枠で囲まれている。ステージに星が六つ並び、表示した数は6、最後の間隔は60。
+        en: The first value in the call, 6, is outlined in red. Six stars are lined up on the stage, stars shown is 6 and last spacing is 60.
+      caption:
+        ja: ドライバーが変えた後：呼び出しの6が、定義の「個数」に入る
+        en: "After the driver's change: the 6 in the call goes into \"count\" in the definition"
+  practice-3:
+    ja: 結果が違ったら、どの値になったかを先に伝えるね。相手の操作を奪わず、初期状態と変更した場所を一緒に読み直す。
+    en: If the result is different, I'll first say what value we got. I won't grab the controls. We'll read the starting state and the changed place again together.
+  question:
+    ja: |-
+      個数を増やしたいとき、何を伝える？
+      A：何も言わず、二つの値を変える
+      B：個数を6、間隔はそのまま
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Say nothing, and change both values
+      B: Count to 6, spacing stays the same
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。何を変えるかと、何を保つかを声に出すと、相手が操作を確かめられる。
+    en: B. If you say what you'll change and what you'll keep, your partner can check what you do.
+  caution-0:
+    ja: 上の名前が省略されていたら、ボタンにポインターを合わせて二人の役割を見よう。休憩の印が出ていたら、再開してから続きを話そう。
+    en: If the name at the top is cut short, hover over the button to see both roles. If you see the pause mark, resume before you go on.
+  caution-1:
+    ja: この単元も初期値5から始まる。前の単元で直したコードが自動的に引き継がれるとは限らない。
+    en: This unit starts with 5 again. The code we fixed in the last unit isn't necessarily carried over.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      操作の意図を短く話す
+      わからないところは質問する
+      一つ変更したら一緒に試運転する
+    en: |-
+      I'll check for myself what I used and what happened.
+      Say briefly what you mean to do.
+      Ask about anything you don't understand.
+      After one change, try it out together.
+figures:
+  figures/talk-edit.svg:
+    - ja: 声に出しながら直す
+      en: Say it out loud as you fix it
+    - ja: この数値を指さす
+      en: Point at this number
+    - ja: 星を並べる
+      en: line up stars
+    - ja: 「ペア練習」の呼び出し
+      en: The call in the lesson sprite
+    - ja: 個数 [5] → [6]
+      en: count [5] → [6]
+    - ja: 最初の入力欄だけ変更
+      en: Change only the first slot
+    - ja: 間隔 [60]
+      en: spacing [60]
+    - ja: 2 番目の入力欄を確認
+      en: Check the second slot
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G

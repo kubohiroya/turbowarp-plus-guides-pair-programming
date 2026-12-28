@@ -1,0 +1,402 @@
+# Pair programming: Two people, one job
+# Generated from the Japanese source story/lessons/pair-programming-roles.k4.yml and story/locales/en/pair-programming-roles.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Pair programming: Two people, one job"
+  summary: Tell apart the driver, the navigator, the representative and the connected account.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: The two of us want to fix some code, but I'm not sure whether the account on the screen is the person doing the work. If Pura writes code under my account, I'll look like a genius.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So you want to separate who uses the keyboard from whose identity is used for commits and pushes?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I want to check who does what, and whose name goes in the record.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: "The driver is the one using the keyboard now, and the navigator checks alongside. You choose separately whose name the changes are recorded under: that person is the representative."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: Pair programming! Pura gets the left half, and I get the right half. Let's plug in two mice!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "Today we'll do one job in one project together. You start from the pair button at the top. Open a project folder under Git, and choose "
+          - span:
+              text: the two roles
+              style: keyword
+          - .
+        figure:
+          asset: figure_pair_programming_roles
+          alt: A diagram of two people doing one job
+          caption: Two people, one job
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: Then I'm the driver. Is Pura the one eating snacks in the passenger seat?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: I'd like the navigator to ask things like "Where is the script that makes the stars?" and "What tells us it's fixed?" When you record names, each person checks their own connection.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-4
+        text: So the driver just clicks where they're told?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-5
+        point: editor.account
+        text: The driver says what they're trying to do, and the navigator checks it. You can also manage accounts from the avatar at the upper right.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-6
+        text: Under the yellow G block, there's the script that lines up stars. I'll explain which number is the count.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-7
+        point:
+          block: key
+        text: Follow it from the yellow hat in the lesson sprite to the call that lines up stars.
+        figure:
+          asset: blocks_roles_g_call
+          alt: The "when g key pressed" script. Inside the if block is the call "line up stars 5 60". The hat and the call are outlined in red.
+          caption: From the G hat to the call ("when g key pressed" and "line up stars 5 60" outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-8
+        text: You can practice reading the code without signing in. To make a real pair record or check identities, you get a project folder and the participants' connections ready.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Two people, one job" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point:
+          block: key
+        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point: editor.pair
+        text: For practice, open the screen from the pair button at the top. It's fine if it asks you to open a folder, or if you can't use the start button. You can close it for now and just agree on roles aloud.
+        figure:
+          asset: result_roles_practice_0
+          alt: The "Accounts and pair programming" screen. The "Pair programming" tab has fields for choosing the driver and navigator, and a faded "Start pair session" button, outlined in red.
+          caption: "What the pair button opens: the start button is still faded and can't be pressed"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        text: For real work, we open a project folder under Git. We each add our own GitHub account, and check the name and email that go in commits, one person at a time.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point: editor.pair
+        text: Under "Pair programming", choose the driver and navigator, and look at the name at the top once you've started. If you only take part, you don't need to connect for push.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        point:
+          block: call
+        text: From the G hat in the lesson sprite to "line up stars 5 60", the navigator explains where to look, and the driver selects it. We'll run it and both check that there are five.
+        figure:
+          asset: result_roles_practice_3
+          alt: The G hat and "line up stars 5 60", outlined in red. Five stars are lined up on the stage.
+          caption: "What the two of you check: five stars"
+        waitFor: advance
+    - broadcastMessageAndWait: check lesson action
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: Two people edit different places at the same time
+          B: One person drives, and both decide
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: B. The driver works the keyboard, and the navigator keeps an eye on the goal and the checks. Both roles do the thinking.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: The pair feature records work done on one PC, at one screen. It doesn't set up remote simultaneous editing, or a separate working tree for each person.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: It suggests a representative from things like working time, but it doesn't change the one you've confirmed on its own. I'll check the identity shown.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-2
+        text: The author and committer of a commit are the representative. Drivers and Navigators list the people who took part in that stretch of work, and Co-authored-by lists the other participants. None of this proves who wrote each line.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Work with the same goal in view.
+          One person drives, and one checks.
+          Think together, and swap roles.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_roles_practice_0:
+    kind: image
+    file: figures/results/roles-practice-0.svg
+    delivery: embedded
+  result_roles_practice_3:
+    kind: image
+    file: figures/results/roles-practice-3.svg
+    delivery: embedded
+  blocks_roles_g_call:
+    kind: image
+    file: figures/blocks/roles-g-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_pair_programming_roles:
+    kind: image
+    file: figures/roles.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

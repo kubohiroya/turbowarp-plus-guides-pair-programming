@@ -1,0 +1,151 @@
+# pair-programming-goal の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: ペアプログラミング：確かめられる目標
+    en: "Pair programming: A goal you can check"
+  - ja: 講座：確かめられる目標
+    en: "Lesson: A goal you can check"
+  - ja: 二人が同じ操作と期待値を使って確かめられる、小さな目標を決められます。
+    en: Set a small goal that both of you can check with the same operation and expected value.
+  - ja: 目標と結果を作業区間に残す
+    en: Record the goal and result in the timeline
+lines:
+  want:
+    ja: 見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。「全部よくする」は、ぼくの新年の目標と同じくらい大きすぎた。
+    en: I said I wanted to make the look, the speed and everything else better, and we ended up with different goals. "Make everything better" is about as big as my New Year's resolutions.
+  clarify:
+    ja: まず一つの操作について、前と後の違いを数字で合意したいのかな？
+    en: So for one operation first, you want to agree on the difference between before and after in numbers?
+  answer:
+    ja: うん。Gを一回動かすと星が5個から6個になることに絞りたい。
+    en: "Yes. I want to stick to this: when we run G once, five stars become six."
+  capability:
+    ja: 目標を一つの操作と見える結果で決めると、交代した後も同じ条件で試せるよ。ペア作業中なら、その目標をタイムラインのメモに残せるんだ。
+    en: If you set the goal as one operation and a result you can see, you can still test it the same way after swapping. During a pair session, you can leave the goal in the timeline as a note.
+  feature-0:
+    ja: ぼくの目標は、星をきれいにして、音もつけて、ゲームをだいたい百倍楽しくすること！
+    en: "My goals: make the stars pretty, add sound, and make the game about a hundred times more fun!"
+  feature-1:
+    ja: やりたいことが増えたね。今回は「Gのブロックを1回動かすと、出てくる星が5個から6個になる」に絞ろう。
+    en:
+      - "That's a long wish list. This time, let's keep to \"run the G block once, and "
+      - span:
+          text: six stars appear instead of five
+          style: keyword
+      - '".'
+    figure:
+      alt:
+        ja: 確かめられる目標の説明図
+        en: A diagram of a goal you can check
+      caption:
+        ja: 確かめられる目標
+        en: A goal you can check
+  feature-2:
+    ja: 六つ目の星に光る音は？
+    en: What about a sparkly sound for the sixth star?
+  feature-3:
+    ja: 次の候補に書いておこう。目標を小さくすると、いま何を変えたかと、何が原因かを説明しやすい。
+    en: Put it on the list for next time. With a small goal, it's easier to explain what you just changed and what caused what.
+  feature-4:
+    ja: じゃあ最初にGのブロックを1回動かすね。出てきた星を数えてみる。
+    en: Then I'll run the G block once first, and count the stars that appear.
+  feature-5:
+    ja: うん。変更前に数えれば、いまの動きと期待との差を二人で共有できる。練習データの初期値は5だよ。
+    en: Yes. If you count before the change, you both know how far it is from what you expect. The practice starts with 5.
+  feature-6:
+    ja: 直ったかどうかは「おおむね増えた」で判定！
+    en: "To decide whether it's fixed: \"it looks like there are more or less more\"!"
+  feature-7:
+    ja: 6個になったか、間隔や消える動きは期待通りかを言葉で確かめよう。これを今回の作業区間の目標にする。休憩の時間は担当時間に入らないよ。
+    en: "Say it in words: are there six, and are the spacing and the way they disappear as expected? Make that the goal for this stretch of work. Breaks don't count toward anyone's time."
+  feature-8:
+    ja: 一回でできる目標と、あとで試すアイデアを分けるんだね。
+    en: So we separate a goal we can reach in one go from ideas to try later.
+  how:
+    ja: 「確かめられる目標」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "A goal you can check" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 今回の目標を「Gのかたまりを一回実行すると、表示した数が6になる」と二人で読もう。間隔と消える時間は今回の変更に含めない。
+    en: "Read this goal together: \"Run the G script once, and stars shown becomes 6\". The spacing and the time before they disappear aren't part of this change."
+  practice-1:
+    ja: 変更前のGをクリックし、表示した数5・間隔60をナビゲーターが読み上げるね。
+    en: I'll click G before the change, and the navigator reads out stars shown 5 and spacing 60.
+    figure:
+      alt:
+        ja: 「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。5が個数、60が間隔です。
+        en: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. 5 is the count and 60 is the spacing.
+      caption:
+        ja: 変更前に読むのは「星を並べる 5 60」（赤い枠）
+        en: Read "line up stars 5 60" before the change (outlined in red)
+  practice-2:
+    ja: ドライバーが呼び出しの5を6へ変更しよう。ナビゲーターは定義の中身や間隔まで変えていないか見る。
+    en: The driver changes the 5 in the call to 6. The navigator checks that the definition and the spacing haven't been changed too.
+    figure:
+      alt:
+        ja: 上は「gキーが押されたとき」の台本で、「星を並べる 5 60」の呼び出しが赤い枠です。下は「星を並べる」の定義で、枠はなく、ここは変えません。
+        en: 'The "when g key pressed" script is at the top, with the call "line up stars 5 60" outlined in red. Below is the definition of "line up stars", with no outline: it stays the same.'
+      caption:
+        ja: 変えるのは呼び出しの5だけ（赤い枠）。下の定義は変えない
+        en: Change only the 5 in the call (outlined in red). Leave the definition below as it is
+  practice-3:
+    ja: 同じGのかたまりを実行し、表示した数6と見た目を二人で確認するね。合意した条件と実際の結果を分けて残す。
+    en: We'll run the same G script, and both check that stars shown is 6 and how it looks. We'll keep what we agreed separate from what actually happened.
+    figure:
+      alt:
+        ja: 呼び出しの一つ目の値が6に変わり、赤い枠で囲まれている。ステージに星が六つ並び、表示した数は6、最後の間隔は60。
+        en: The first value in the call is now 6, outlined in red. Six stars are lined up on the stage, stars shown is 6 and last spacing is 60.
+      caption:
+        ja: 5を6へ変えた後：表示した数は6、間隔は60のまま
+        en: "After changing 5 to 6: stars shown is 6, and the spacing is still 60"
+  question:
+    ja: |-
+      二人で確認しやすい目標は？
+      A：Gのブロックを1回動かすと星が6個出る
+      B：ゲームをいい感じに直す
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Run the G block once, and six stars appear
+      B: Make the game feel nicer
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。Gのブロックを1回動かして、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
+    en: A. You can check it by running the G block once and counting the stars. Sound and other effects can be the next goal.
+  caution-0:
+    ja: 講座の再生中は、キーボードを押すと会話が進むことがあるよ。黄色いブロックをクリックすれば、その下につながった処理だけを試せるよ。
+    en: While the lesson is playing, pressing a key may move the conversation forward. If you click a yellow block, you can run just the script attached under it.
+  caution-1:
+    ja: 「Gのブロックを1回動かすと星が6個出た」とメモするよ。いつ交代して、誰がどこまで確かめたかも、作業区間と一緒に振り返れるね。
+    en: I'll note "ran the G block once, six stars appeared". Later we can look back at when we swapped, and who checked how much, along with the stretch of work.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      変更前の動きを一緒に見る
+      操作と期待する結果を言葉にする
+      今回扱う変更を一つに絞る
+    en: |-
+      I'll check for myself what I used and what happened.
+      Look at how it works together before the change.
+      Put the operation and the expected result into words.
+      Keep to one change at a time.
+figures:
+  figures/goal.svg:
+    - ja: 確かめられる目標
+      en: A goal you can check
+    - ja: 約束を一つ決める
+      en: Settle on one promise
+    - ja: 入力
+      en: Input
+    - ja: G キーを 1 回
+      en: G key, once
+    - ja: 変更前
+      en: Before the change
+    - ja: 星が 5 個
+      en: 5 stars
+    - ja: 今回の期待
+      en: What we expect
+    - ja: 星が 6 個
+      en: 6 stars
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G

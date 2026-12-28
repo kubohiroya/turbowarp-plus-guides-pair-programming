@@ -7,7 +7,7 @@ const white=(x,y,s,size)=>`<text x="${x}" y="${y}" font-family="sans-serif" font
 const round=n=>Math.round(n*10)/10;
 
 /** ステージ。変数は上の行、リストはその下に全項目を並べる（実際の表示では長いリストはスクロールする）。 */
-export function stageSvg({sprites,monitors,label,backdrop,full}){
+export function stageSvg({sprites,monitors,label,backdrop,full},words={length:'長さ',more:'（続きあり）'}){
  let s='',x=10,y=10;
  const variables=monitors.filter(m=>!Array.isArray(m.value)),lists=monitors.filter(m=>Array.isArray(m.value));
  for(const m of variables){
@@ -26,7 +26,7 @@ export function stageSvg({sprites,monitors,label,backdrop,full}){
   s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="#e6f0ff" stroke="#b8c7da"/>`+text(x+w/2,y+18,m.name,14,'font-weight="bold" text-anchor="middle"');
   if(!items.length)s+=text(x+w/2,y+42,'（空）',13,'text-anchor="middle"');
   items.forEach((v,i)=>{s+=text(x+8,y+42+23*i,i+1,13)+`<rect x="${x+28}" y="${y+26+23*i}" width="${w-36}" height="21" rx="4" fill="#fc662c"/>`+white(x+28+(w-36)/2,y+42+23*i,v,14)});
-  s+=text(x+w/2,y+h-8,m.value.length>10?'長さ '+m.value.length+'（続きあり）':'長さ '+m.value.length,13,'text-anchor="middle"');
+  s+=text(x+w/2,y+h-8,m.value.length>10?`${words.length} ${m.value.length}${words.more}`:`${words.length} ${m.value.length}`,13,'text-anchor="middle"');
   x+=w+10;row=Math.max(row,h);
  }
  if(row)y+=row+10;
