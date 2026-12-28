@@ -2,17 +2,17 @@
   "version": 1,
   "course": "pair-programming",
   "app": {
-    "version": "4.0.136",
-    "baseSha256": "3eddf152b12519666bfb397d64b93551f81e5bdb7a8ca470cc959eb11f2408e0",
-    "runtimeSha256": "9eed1bbdeda5504243829b08aa932336416d3eb2fc852860861db048aa551017",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.136/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.137",
+    "baseSha256": "9f23db7e1f7323c1c91d837589bc57620961bd0b829824352351b5fd2a7ea171",
+    "runtimeSha256": "1c30c634b2d7207c86a3fd9e950608a0dfb144e11626d089cb4aa010c6f5fcc4",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.137/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "pair-programming-roles-4.0.sb3",
-      "bytes": 97967,
-      "sha256": "c356f37ae9bf54c2c66bbcfa38d79d57dd913a59a9004b420c16360ecf7fa837",
+      "bytes": 97966,
+      "sha256": "49433bb8da0a37d3422f4cf3610278010128bc7f07bf97c8cbd7d446b10b9848",
       "source": "docs/en/work/pair-programming-roles.k4.yml",
       "sourceSha256": "c8232168d2b9e32350b52e8f7101cf53c5db7279697154e03736ccaece7043e3",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "pair-programming-goal-4.0.sb3",
-      "bytes": 96493,
-      "sha256": "fc31754356869c437ff833bbc625753a55e9a5ace2321ee6d99e7b88b1aa7999",
+      "bytes": 96492,
+      "sha256": "fb8033bb85df69b34cd57f7f4cd7fba9560b52ebe27057691fee95976a5d18a0",
       "source": "docs/en/work/pair-programming-goal.k4.yml",
       "sourceSha256": "46c187113329c3c89ea5e664c7e9fca5f0f1eb832f01be5d663eed7eeabcdc98",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "pair-programming-talk-edit-4.0.sb3",
-      "bytes": 97179,
-      "sha256": "8c5d9adb84400d820e83c73eb1f81ab41a9857590428609c23cea3ecba458d8e",
+      "bytes": 97177,
+      "sha256": "0bd26ed0ef3fc0bd504e9c78e1a5a781718525ec1b710d5d64a8a05dd3bfc5e1",
       "source": "docs/en/work/pair-programming-talk-edit.k4.yml",
       "sourceSha256": "9b0b56cad3cb2db34fb0b66016c9a0b4aa8629f6931016dec7b99d3317fd4234",
       "sections": 4,
@@ -63,7 +63,7 @@
     {
       "filename": "pair-programming-switch-4.0.sb3",
       "bytes": 93659,
-      "sha256": "e5582915babab84c1ed5e6b774a1eccaa2cf0953b5f11af0f3c0989f352ba04b",
+      "sha256": "9440ca941aa4d1b0bdc6a2b5bc93f9abe49c2012fcfe8fb87ae4e02546263824",
       "source": "docs/en/work/pair-programming-switch.k4.yml",
       "sourceSha256": "30682e6d8f5b65eb154aef47667863e315e2de4e9683b43564dfc019fbca8355",
       "sections": 4,
@@ -79,8 +79,8 @@
     },
     {
       "filename": "pair-programming-disagree-4.0.sb3",
-      "bytes": 94003,
-      "sha256": "688a9d7480452f8de7bbf92d843a439f6ab67e719aacc5d0a9876fa1526d757e",
+      "bytes": 94002,
+      "sha256": "9fddc4abce35cede4245cd556933e98680872df95dbe59f95fe6c8e4d2dd3078",
       "source": "docs/en/work/pair-programming-disagree.k4.yml",
       "sourceSha256": "1448a40c188858fe548eae8c0b3c9bdf35f2a1a21f17f4730f2eb59dee3ef66e",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "pair-programming-handoff-4.0.sb3",
-      "bytes": 92058,
-      "sha256": "e2fc9d945fb30904a7949c7c76f3eec0aec6969cf7dab4efa6168041f997e9d3",
+      "bytes": 92059,
+      "sha256": "91d56dc6b89e996df127eb6ab8e9f38881e5da08a791c757f39e12af22d44557",
       "source": "docs/en/work/pair-programming-handoff.k4.yml",
       "sourceSha256": "f94d1c0797e595bd72e6b82b2259ba88a41ebc1e66a87884355abfd1583ec392",
       "sections": 4,
@@ -113,8 +113,8 @@
     },
     {
       "filename": "pair-programming-4.0.sb3",
-      "bytes": 163319,
-      "sha256": "1a49c52d50af1cc06faa387ab5886c7595f171bae84ba3daa1748d13086e0dbe",
+      "bytes": 163321,
+      "sha256": "06156f6771357e7d74ee620cdff02fc26d6aa95e7cd408d48a5e8813b0ca8f51",
       "source": "docs/en/work/pair-programming.k4.yml",
       "sourceSha256": "fd364d88392f6f34a25dbe3a469345db82075b0e1284a6ad60c2bc8361196652",
       "sections": 24,
