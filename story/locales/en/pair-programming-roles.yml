@@ -32,9 +32,9 @@ lines:
     ja: ペアプログラミングだ！ プラは左半分、ぼくは右半分。マウスを二つつなごう！
     en: Pair programming! Pura gets the left half, and I get the right half. Let's plug in two mice!
   feature-1:
-    ja: 今日は一つの作品の、一つの作業を一緒に進めよう。上のペアボタンから始められる。Git の作品フォルダを開いて、二人の役割を選ぶよ。
+    ja: 今日は一つの作品の、一つの作業を一緒に進めよう。メニューバーの「パネル」にある「ペアプログラミング」から始められる。Git の作品フォルダを開いて、二人の役割を選ぶよ。
     en:
-      - "Today we'll do one job in one project together. You start from the pair button at the top. Open a project folder under Git, and choose "
+      - "Today we'll do one job in one project together. You start from \"Pair programming\" in the Panels menu. Open a project folder under Git, and choose "
       - span:
           text: the two roles
           style: keyword
@@ -78,15 +78,15 @@ lines:
     ja: 「二人で一つの作業」を自分でも試したいな。どこを操作して、何を確かめればいいの？
     en: I want to try "Two people, one job" for myself. What do I use, and what should I check?
   practice-0:
-    ja: 練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。
-    en: For practice, open the screen from the pair button at the top. It's fine if it asks you to open a folder, or if you can't use the start button. You can close it for now and just agree on roles aloud.
+    ja: 練習では、メニューバーの「パネル」→「ペアプログラミング」→「引出しで表示」を選んで、パネルを開いてみよう。作品フォルダを開く案内が出ても大丈夫。今は閉じて役割を口で決めてもいいよ。
+    en: For practice, open the panel. In the menu bar, choose "Panels", then "Pair programming", then "Show in the drawer". It's fine if it asks you to open a project folder. You can close it for now and just agree on roles aloud.
     figure:
       alt:
-        ja: 「アカウント・ペアプロ」の画面。「ペアプロ」のタブに、ドライバーとナビゲーターを選ぶ欄と、薄い色の「ペア作業を開始」ボタンがある。ボタンが赤い枠で囲まれている。
-        en: The "Accounts and pair programming" screen. The "Pair programming" tab has fields for choosing the driver and navigator, and a faded "Start pair session" button, outlined in red.
+        ja: 画面の右の引出しに出た「ペアプログラミング」のパネル。作品フォルダを開くと使えるという案内と、赤い枠で囲まれた「作品フォルダーを開く」ボタンがある。
+        en: The "Pair programming" panel in the drawer on the right. It says the tools need a project folder, and the "Open project folder" button is outlined in red.
       caption:
-        ja: ペアのボタンを押すと出る画面：開始ボタンは、まだ薄い色で押せない
-        en: "What the pair button opens: the start button is still faded and can't be pressed"
+        ja: 「引出しで表示」で開くパネル：作品フォルダを開くと、二人の役割を選べる
+        en: "What \"Show in the drawer\" opens: once a project folder is open, you can choose the two roles"
   practice-1:
     ja: 本番ではGit管理した作品フォルダを開くんだね。二人が自分のGitHubアカウントを追加して、コミットに載せる名前とメールを一人ずつ確かめるよ。
     en: For real work, we open a project folder under Git. We each add our own GitHub account, and check the name and email that go in commits, one person at a time.
@@ -147,8 +147,8 @@ figures:
       en: Git project folder
     - ja: 作業する作品を開く
       en: Open the project to work on
-    - ja: 上部のペア操作
-      en: Pair controls at the top
+    - ja: ペアプログラミングのパネル
+      en: The pair programming panel
     - ja: 二人の参加者を選ぶ
       en: Choose the two participants
     - ja: 作業を開始
@@ -158,11 +158,11 @@ figures:
 resultLabels:
   - ja: Gを実行した後
     en: After running G
-  - ja: アカウント・ペアプロ
-    en: Accounts and pair programming
-  - ja: ドライバー
-    en: Driver
-  - ja: ナビゲーター
-    en: Navigator
-  - ja: ペア作業を開始
-    en: Start pair session
+  - ja: パネル
+    en: Panels
+  - ja: ペアプログラミング
+    en: Pair programming
+  - ja: 引出しで表示
+    en: Show in the drawer
+  - ja: 作品フォルダーを開く
+    en: Open project folder

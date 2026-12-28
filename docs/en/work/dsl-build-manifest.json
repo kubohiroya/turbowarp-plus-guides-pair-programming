@@ -11,10 +11,10 @@
   "artifacts": [
     {
       "filename": "pair-programming-roles-4.0.sb3",
-      "bytes": 97202,
-      "sha256": "af3dec57e8fb1424b4764936ce75d30b48c9edddfc5e8a218b29114b016b9b8f",
+      "bytes": 97966,
+      "sha256": "a7940925aad0d0193f30adc9d12b6a7e2730cf4b53f5c74afbbfc1b1ac9e1b45",
       "source": "docs/en/work/pair-programming-roles.k4.yml",
-      "sourceSha256": "0f2ea4f7f63667f965589b52eb2dbfe779089a11f1c62c7cdbb0dc3a2721473f",
+      "sourceSha256": "c8232168d2b9e32350b52e8f7101cf53c5db7279697154e03736ccaece7043e3",
       "sections": 4,
       "speeches": 25,
       "targets": [
@@ -45,10 +45,10 @@
     },
     {
       "filename": "pair-programming-talk-edit-4.0.sb3",
-      "bytes": 97170,
-      "sha256": "67722bdbba0faeed05af37ef02844e88e3f4ca23bdec6183d09702e6026d81c1",
+      "bytes": 97178,
+      "sha256": "2ac5ed7285e4125f5616212a088a8adc0c27d7d5521a6cee0836f39e7a3bdf1b",
       "source": "docs/en/work/pair-programming-talk-edit.k4.yml",
-      "sourceSha256": "8f2bbce261731a31f65b871fe16f0d871eba8bc0b52bc566e9566f5fabbabf64",
+      "sourceSha256": "9b0b56cad3cb2db34fb0b66016c9a0b4aa8629f6931016dec7b99d3317fd4234",
       "sections": 4,
       "speeches": 24,
       "targets": [
@@ -113,10 +113,10 @@
     },
     {
       "filename": "pair-programming-4.0.sb3",
-      "bytes": 162480,
-      "sha256": "9728cd4232cdb18ed8391baf19c138278d5ca5eabcc37d176e30943546b25d15",
+      "bytes": 163321,
+      "sha256": "2d71be8650a033a2b22177a61424f22e9473d0aee539ef8abda3b8dded738c86",
       "source": "docs/en/work/pair-programming.k4.yml",
-      "sourceSha256": "547317b7e897174e17d3545f2652bf77948684e5f603f68e2f2f2d91d5605cb2",
+      "sourceSha256": "fd364d88392f6f34a25dbe3a469345db82075b0e1284a6ad60c2bc8361196652",
       "sections": 24,
       "speeches": 147,
       "targets": [

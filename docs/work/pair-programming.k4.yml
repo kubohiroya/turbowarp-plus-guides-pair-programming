@@ -100,7 +100,7 @@ scenes:
           - pura
         anchor: pair-programming-roles__feature-1
         text:
-          - 今日は一つの作品の、一つの作業を一緒に進めよう。上のペアボタンから始められる。Git の作品フォルダを開いて、
+          - 今日は一つの作品の、一つの作業を一緒に進めよう。メニューバーの「パネル」にある「ペアプログラミング」から始められる。Git の作品フォルダを開いて、
           - span:
               text: 二人の役割
               style: keyword
@@ -201,11 +201,11 @@ scenes:
           - pura
         anchor: pair-programming-roles__practice-0
         point: editor.pair
-        text: 練習では上のペアボタンから画面を開いてみよう。フォルダを開く案内が出たり、開始ボタンが使えなかったりしても大丈夫。今は閉じて役割を口で決めてもいいよ。
+        text: 練習では、メニューバーの「パネル」→「ペアプログラミング」→「引出しで表示」を選んで、パネルを開いてみよう。作品フォルダを開く案内が出ても大丈夫。今は閉じて役割を口で決めてもいいよ。
         figure:
           asset: result_roles_practice_0
-          alt: 「アカウント・ペアプロ」の画面。「ペアプロ」のタブに、ドライバーとナビゲーターを選ぶ欄と、薄い色の「ペア作業を開始」ボタンがある。ボタンが赤い枠で囲まれている。
-          caption: ペアのボタンを押すと出る画面：開始ボタンは、まだ薄い色で押せない
+          alt: 画面の右の引出しに出た「ペアプログラミング」のパネル。作品フォルダを開くと使えるという案内と、赤い枠で囲まれた「作品フォルダーを開く」ボタンがある。
+          caption: 「引出しで表示」で開くパネル：作品フォルダを開くと、二人の役割を選べる
         waitFor: advance
     - Moko.say:
         styles:
@@ -644,7 +644,7 @@ scenes:
         styles:
           - pura
         anchor: pair-programming-talk-edit__capability
-        text: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中は上のボタンの横にドライバーの名前が出るんだ。
+        text: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中はメニューバーにドライバーの名前が出るんだ。
         waitFor: advance
     - Moko.say:
         styles:
@@ -685,7 +685,7 @@ scenes:
           - pura
         anchor: pair-programming-talk-edit__feature-3
         point: editor.pair
-        text: 上のペアボタンの横に、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
+        text: ペア作業を始めると、メニューバーに 👥 と、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
         waitFor: advance
     - Moko.say:
         styles:
