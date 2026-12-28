@@ -283,7 +283,7 @@ scenes:
           - pura
         anchor: question
         text: |-
-          Which would you try here?
+          Which finishing note makes it easier to reproduce later?
           A: Ran the G block once, and six stars appeared
           B: I feel like it's mostly fixed
           Decide on your answer, then click the stage to read the explanation.

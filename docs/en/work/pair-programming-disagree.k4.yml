@@ -298,7 +298,7 @@ scenes:
           - pura
         anchor: question
         text: |-
-          Which would you try here?
+          How do you compare the ideas for the start position and the spacing?
           A: Change both at once and call it done
           B: Change one at a time, under the same conditions
           Decide on your answer, then click the stage to read the explanation.

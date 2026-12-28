@@ -11,10 +11,10 @@
   "artifacts": [
     {
       "filename": "pair-programming-roles-4.0.sb3",
-      "bytes": 97203,
-      "sha256": "b649b09de8b5b0a332d791441951c16d58fe09fe4f813c9614d91a07bd606d29",
+      "bytes": 97202,
+      "sha256": "af3dec57e8fb1424b4764936ce75d30b48c9edddfc5e8a218b29114b016b9b8f",
       "source": "docs/en/work/pair-programming-roles.k4.yml",
-      "sourceSha256": "671805473265c43b9c40c014ccfbc67216c11c5b2ff4771734dfb2ccafcacd69",
+      "sourceSha256": "0f2ea4f7f63667f965589b52eb2dbfe779089a11f1c62c7cdbb0dc3a2721473f",
       "sections": 4,
       "speeches": 25,
       "targets": [
@@ -28,10 +28,10 @@
     },
     {
       "filename": "pair-programming-goal-4.0.sb3",
-      "bytes": 96503,
-      "sha256": "fdcb3d8d045adf9cb18dac58e4c39df8d90d991af1b6411ca440ff5952f69fe3",
+      "bytes": 96491,
+      "sha256": "0f17a3be64bfeb1bf891bc5fdea6af3c8fee78ce9834d6610619ebddecde1e49",
       "source": "docs/en/work/pair-programming-goal.k4.yml",
-      "sourceSha256": "ff2b5ad661f6795d10123a98c74796650eadfa2b622a77e4c7ce84bd392ec477",
+      "sourceSha256": "46c187113329c3c89ea5e664c7e9fca5f0f1eb832f01be5d663eed7eeabcdc98",
       "sections": 4,
       "speeches": 24,
       "targets": [
@@ -45,10 +45,10 @@
     },
     {
       "filename": "pair-programming-talk-edit-4.0.sb3",
-      "bytes": 97152,
-      "sha256": "40f350e2de6b8e0ec1c450e646001f123ec4cbc1352fdfd49aa37ae68fd1a376",
+      "bytes": 97170,
+      "sha256": "67722bdbba0faeed05af37ef02844e88e3f4ca23bdec6183d09702e6026d81c1",
       "source": "docs/en/work/pair-programming-talk-edit.k4.yml",
-      "sourceSha256": "b616747eda1d5d35a5b99f99cfd7549789c266fd8028414abb9ab4c07680f62e",
+      "sourceSha256": "8f2bbce261731a31f65b871fe16f0d871eba8bc0b52bc566e9566f5fabbabf64",
       "sections": 4,
       "speeches": 24,
       "targets": [
@@ -62,10 +62,10 @@
     },
     {
       "filename": "pair-programming-switch-4.0.sb3",
-      "bytes": 93630,
-      "sha256": "1a8c11f72313525ba9aab912df4b49cebca142cfd80a3c75809de0ecb60f33f2",
+      "bytes": 93661,
+      "sha256": "1770a4317e38eb9ad285ad1ed852afe61323452c700f2af4056d4688fedf1e9e",
       "source": "docs/en/work/pair-programming-switch.k4.yml",
-      "sourceSha256": "5e05c8899d7d8e446359d3d764f0e5b36afc56c5179adf43b12af63c1844e946",
+      "sourceSha256": "30682e6d8f5b65eb154aef47667863e315e2de4e9683b43564dfc019fbca8355",
       "sections": 4,
       "speeches": 25,
       "targets": [
@@ -79,10 +79,10 @@
     },
     {
       "filename": "pair-programming-disagree-4.0.sb3",
-      "bytes": 93979,
-      "sha256": "92bd7439ce21ce3642ab38324428093a10eac452e38a1f8904dfb91d73d76aa3",
+      "bytes": 94004,
+      "sha256": "05872fab16070ab20769fd4b22ef34d0ad5d870d5200dc19b3b231f53ef44c1a",
       "source": "docs/en/work/pair-programming-disagree.k4.yml",
-      "sourceSha256": "c782cb340d04275c4903ca02c6ecc6bad628f95decf93f0647a01992727dae68",
+      "sourceSha256": "1448a40c188858fe548eae8c0b3c9bdf35f2a1a21f17f4730f2eb59dee3ef66e",
       "sections": 4,
       "speeches": 24,
       "targets": [
@@ -96,10 +96,10 @@
     },
     {
       "filename": "pair-programming-handoff-4.0.sb3",
-      "bytes": 92041,
-      "sha256": "14193188b6a92be742fadfa3b8dbff38789406afd92b9be05458584fbfa2414c",
+      "bytes": 92058,
+      "sha256": "8038841630a17453ccf4246c2c5ba7c4ff5253f90ebd86a85039d40da3740e30",
       "source": "docs/en/work/pair-programming-handoff.k4.yml",
-      "sourceSha256": "3473db024f68f146cd73ef04049f37b77dba8a486854c2764a630f737739c2cb",
+      "sourceSha256": "f94d1c0797e595bd72e6b82b2259ba88a41ebc1e66a87884355abfd1583ec392",
       "sections": 4,
       "speeches": 25,
       "targets": [
@@ -113,10 +113,10 @@
     },
     {
       "filename": "pair-programming-4.0.sb3",
-      "bytes": 162168,
-      "sha256": "e3131f15d73b1e8e84f5d508be742b91e0193cbf5f4db6cce2d9c3ba4c2a11f1",
+      "bytes": 162480,
+      "sha256": "9728cd4232cdb18ed8391baf19c138278d5ca5eabcc37d176e30943546b25d15",
       "source": "docs/en/work/pair-programming.k4.yml",
-      "sourceSha256": "eb0f2c34c08327632decdb16ffbb996670a59d387fe6ce67c20b070931db1607",
+      "sourceSha256": "547317b7e897174e17d3545f2652bf77948684e5f603f68e2f2f2d91d5605cb2",
       "sections": 24,
       "speeches": 147,
       "targets": [

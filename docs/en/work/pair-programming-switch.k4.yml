@@ -294,7 +294,7 @@ scenes:
           - pura
         anchor: question
         text: |-
-          Which would you try here?
+          When you swap roles, what do you hand over first?
           A: The change, what you checked, and the next step
           B: Just "I think it's done"
           Decide on your answer, then click the stage to read the explanation.

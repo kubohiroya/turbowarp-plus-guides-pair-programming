@@ -261,7 +261,7 @@ scenes:
           - pura
         anchor: pair-programming-roles__question
         text: |-
-          Which would you try here?
+          When you make one fix as a pair, which is it?
           A: Two people edit different places at the same time
           B: One person drives, and both decide
           Decide on your answer, then click the stage to read the explanation.
@@ -542,7 +542,7 @@ scenes:
           - pura
         anchor: pair-programming-goal__question
         text: |-
-          Which would you try here?
+          Which goal is easier for the two of you to check?
           A: Run the G block once, and six stars appear
           B: Make the game feel nicer
           Decide on your answer, then click the stage to read the explanation.
@@ -822,7 +822,7 @@ scenes:
           - pura
         anchor: pair-programming-talk-edit__question
         text: |-
-          Which would you try here?
+          You want to increase the count. What do you say?
           A: Say nothing, and change both values
           B: Count to 6, spacing stays the same
           Decide on your answer, then click the stage to read the explanation.
@@ -1097,7 +1097,7 @@ scenes:
           - pura
         anchor: pair-programming-switch__question
         text: |-
-          Which would you try here?
+          When you swap roles, what do you hand over first?
           A: The change, what you checked, and the next step
           B: Just "I think it's done"
           Decide on your answer, then click the stage to read the explanation.
@@ -1381,7 +1381,7 @@ scenes:
           - pura
         anchor: pair-programming-disagree__question
         text: |-
-          Which would you try here?
+          How do you compare the ideas for the start position and the spacing?
           A: Change both at once and call it done
           B: Change one at a time, under the same conditions
           Decide on your answer, then click the stage to read the explanation.
@@ -1644,7 +1644,7 @@ scenes:
           - pura
         anchor: pair-programming-handoff__question
         text: |-
-          Which would you try here?
+          Which finishing note makes it easier to reproduce later?
           A: Ran the G block once, and six stars appeared
           B: I feel like it's mostly fixed
           Decide on your answer, then click the stage to read the explanation.
