@@ -2,17 +2,17 @@
   "version": 1,
   "course": "pair-programming",
   "app": {
-    "version": "4.0.138",
-    "baseSha256": "157e8c17c685a83bcb3416f335863f3403798d1fbec85538a2b85853f86a8bd0",
-    "runtimeSha256": "61addcfea22b96ecff2b40202ed679f014a422161335705afae6c6dbfb5377a8",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.138/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.139",
+    "baseSha256": "741dc32828892dcb468c03ba2f79fa1fd82edc233307660e05719a4a2b8b538a",
+    "runtimeSha256": "a9d9a3165428439bf9b6ea85ef9ab901fe87a1903ca4d0c318f4d24bc91dc014",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.139/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "pair-programming-roles-4.0.sb3",
-      "bytes": 97968,
-      "sha256": "8d3f910cf7ad2493b748c403552f7fbe2921798e722509f7f0a47104b980586e",
+      "bytes": 97967,
+      "sha256": "e1208a46b7407ef68aa4a1530a4123f6538e6574bbf165d7b88a03a68daf1fa1",
       "source": "docs/en/work/pair-programming-roles.k4.yml",
       "sourceSha256": "c8232168d2b9e32350b52e8f7101cf53c5db7279697154e03736ccaece7043e3",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "pair-programming-goal-4.0.sb3",
-      "bytes": 96493,
-      "sha256": "bcf5664c3a9f20bd0722cbffb9d519d1eec8fe75ddf6d411e4200f97e93d0a0a",
+      "bytes": 96494,
+      "sha256": "e910aaafaf3818d849d125d7b67d01d9111447d8386af24e122f0fd8e8ace010",
       "source": "docs/en/work/pair-programming-goal.k4.yml",
       "sourceSha256": "46c187113329c3c89ea5e664c7e9fca5f0f1eb832f01be5d663eed7eeabcdc98",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "pair-programming-talk-edit-4.0.sb3",
-      "bytes": 97179,
-      "sha256": "9f896696ab7e7d7f746d7fa6b317ae6d40cb89ca53067a0be849f483c0b74220",
+      "bytes": 97178,
+      "sha256": "994702bc3e57585ea50f5cebb29a73d7d5dc1459519f4b3edcdbfea40974ef6d",
       "source": "docs/en/work/pair-programming-talk-edit.k4.yml",
       "sourceSha256": "9b0b56cad3cb2db34fb0b66016c9a0b4aa8629f6931016dec7b99d3317fd4234",
       "sections": 4,
@@ -63,7 +63,7 @@
     {
       "filename": "pair-programming-switch-4.0.sb3",
       "bytes": 93660,
-      "sha256": "9a1d3cae112681ad2d401b8b2b9a95798d409d8a40cb43fcabca6d0d44c42bb6",
+      "sha256": "5d9f0bc02c986d201baed665a28c17bc4670eab754f145f05447b733c94d7bef",
       "source": "docs/en/work/pair-programming-switch.k4.yml",
       "sourceSha256": "30682e6d8f5b65eb154aef47667863e315e2de4e9683b43564dfc019fbca8355",
       "sections": 4,
@@ -80,7 +80,7 @@
     {
       "filename": "pair-programming-disagree-4.0.sb3",
       "bytes": 94004,
-      "sha256": "78dfb6d43249f8482f900a30504fa04d4bbc684f27bede7a74e251722f000ef5",
+      "sha256": "0c658bc9a8039f8bf60c7879919032d8d7386aaf5668335bd95f72add3086194",
       "source": "docs/en/work/pair-programming-disagree.k4.yml",
       "sourceSha256": "1448a40c188858fe548eae8c0b3c9bdf35f2a1a21f17f4730f2eb59dee3ef66e",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "pair-programming-handoff-4.0.sb3",
-      "bytes": 92059,
-      "sha256": "6f89739798a192be405469a654480c1de182b61cfe1ee460fb0dba8ddfe5530d",
+      "bytes": 92060,
+      "sha256": "05b53644f2998d1be44179c0c45973b1907478bb6af6501f91636dbca39ff7aa",
       "source": "docs/en/work/pair-programming-handoff.k4.yml",
       "sourceSha256": "f94d1c0797e595bd72e6b82b2259ba88a41ebc1e66a87884355abfd1583ec392",
       "sections": 4,
@@ -114,7 +114,7 @@
     {
       "filename": "pair-programming-4.0.sb3",
       "bytes": 163321,
-      "sha256": "f97ae98e9e79c6cc596eea46e8cfb77af8e0ef10a94e3207676c16f8aa4a5a2f",
+      "sha256": "c0ae3e6d8b13a3937fbd6a9caa0506858a883704681bb25048858eb0cae3dff8",
       "source": "docs/en/work/pair-programming.k4.yml",
       "sourceSha256": "fd364d88392f6f34a25dbe3a469345db82075b0e1284a6ad60c2bc8361196652",
       "sections": 24,
