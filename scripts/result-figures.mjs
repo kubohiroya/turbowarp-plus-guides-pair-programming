@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// 「操作した後」の図の定義。描くのは scripts/render-result-figures.mjs。
+// 「操作した後」の図の定義。描くのは `npm run figures:results`（共通テンプレート）。
 const run=label=>[['key','g'],['wait',900],['snap',label]],show=['表示した数','最後の間隔'];
 export const results={
  'pair-programming-roles':{'practice-3':{expect:{'表示した数':5},count:5,caption:'二人で確かめる結果：星は5個',alt:'Gの帽子と、赤い枠で囲まれた「星を並べる 5 60」。ステージに星が五つ並ぶ。',show,stage:true,

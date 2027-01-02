@@ -11,7 +11,7 @@ import {createRequire} from 'node:module';
 import {Catalog,readUnit} from '@kubohiroya/turbowarp-plus-guides-template/src/i18n.mjs';
 import {screens} from './screen-figures.mjs';
 import {screen} from './ui-svg.mjs';
-import {publish} from './attach-figure.mjs';
+import {publish} from '@kubohiroya/turbowarp-plus-guides-template/src/attach-figure.mjs';
 const {chromium}=await import('playwright').catch(()=>createRequire(import.meta.url)('playwright'));
 const editor=process.env.PLUS_EDITOR_URL||'https://kubohiroya.github.io/turbowarp-plus-editor/editor.html';
 const only=new Set(process.argv.slice(2).filter(a=>!a.startsWith('--'))),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
