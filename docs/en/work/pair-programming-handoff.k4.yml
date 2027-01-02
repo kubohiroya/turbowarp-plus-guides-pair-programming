@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: If we end a pair session with just "it's done", the next person will be stuck. A diary that only says "done" is no use to me the next day either.
+        text: If we end a pair session with just "it's done" and go home, the next person gets stuck. My diary once said only "done", and even I couldn't work it out the next day.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to pass on what you changed, what you checked and who took part, separately?
+        text: The person you were yesterday can feel like a stranger. So you want to pass on what you changed, what you checked and who took part, separately?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I also don't want to forget to check who pushes, and how to end the connection.
+        text: Yeah. And checking who pushes, and how to end the connection. I'll probably forget.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,7 +110,7 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can sort out the result, who took part and what is still unchecked, and share the history as far as needed.
+        text: Then let us learn to sort out the result, who took part and what is still unchecked, and share the history as far as needed.
         waitFor: advance
     - Moko.say:
         styles:
@@ -123,7 +123,7 @@ scenes:
           - pura
         anchor: feature-1
         text:
-          - "Let's write it so that "
+          - "You were. But let us write it so that "
           - span:
               text: the next reader can reproduce it
               style: keyword
@@ -137,37 +137,37 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: There was something else I wanted to talk about. Sound is for next time. I'll note that separately.
+        text: Oh, there was something else I wanted to talk about! The sparkly sound. But that's for next time. I'll note it separately.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: In the check screen for the joint commit, look at the stretch of work, the two roles, the representative, and the names and message that will actually be recorded.
+        text: In the check screen for the joint commit, please look at the stretch of work, the two roles, the representative, and the names and message that will actually be recorded.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: Can we do this with screen sharing? The text is so small here that I can't make out the count.
+        text: Can we do this with screen sharing? The text is so small here that I can't make out the count. It's like grains of rice.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: You can talk things over with screen sharing. The editor's pair feature is made for sharing one PC, so you can't control your partner's screen through it.
+        text: You can talk things over with screen sharing. However, the editor's pair feature is made for sharing one PC, so you cannot control your partner's screen through it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: When we swap, I'll check that my partner has opened the same version. We won't fix two copies separately at the same time.
+        text: Then when we swap, I'll check that my partner has opened the same version. No fixing two copies separately at the same time.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: The timeline keeps the swaps and each person's time. Before handing over the JSON, check the names and emails. If you push, check the representative and the destination too.
+        text: Yes. The timeline keeps the swaps and each person's time. Before handing over the JSON, please check the names and emails. If you push, please check the representative and the destination too.
         waitFor: advance
     - Moko.say:
         styles:
@@ -179,7 +179,7 @@ scenes:
         styles:
           - moko
         anchor: how
-        text: I want to try "Check and record at the end" for myself. What do I use, and what should I check?
+        text: I want to try "Check and record at the end", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -216,7 +216,7 @@ scenes:
         anchor: prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
@@ -225,7 +225,7 @@ scenes:
         point:
           block: call
           input: count
-        text: Check that the count of "line up stars" is 6 and run it. Write down the result and anything you haven't checked. Read the diff, and choose how much to record this time.
+        text: Please check that the count of "line up stars" is 6, and run it. Write down the result and anything you have not checked. Then please read the diff, and choose how much to record this time.
         figure:
           asset: result_handoff_practice_0
           alt: '"line up stars 6 60", outlined in red, and the stage after running it. Six stars are lined up, stars shown is 6.'
@@ -235,19 +235,19 @@ scenes:
         styles:
           - moko
         anchor: practice-1
-        text: I'll look back at the stretch of work and the roles in the timeline. If we leave another change for later, the next commit should also include the stretch it belongs to.
+        text: I'll look in the timeline for which stretch of work it was, and who had which role. If we leave another change for later, the next commit should also include the stretch it belongs to.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-2
-        text: In a real record, the representative becomes the author and committer. Check that the message lists both roles and the co-authors. Whoever pushes needs permission to do so, too.
+        text: In a real record, the representative becomes the author and committer. Please check that the message lists both roles and the co-authors. Please note that whoever pushes needs permission to do so, too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: We won't push today. We'll note the result and what to try next. When a real pair session is over, we end it, and on a shared computer we also check each person's connection.
+        text: No push today. I note the result and what to try next. When a real pair session is over, we end it properly. On a shared computer, we also check each person's connection.
         waitFor: advance
     - goto: more
   more:
@@ -286,31 +286,31 @@ scenes:
           Which finishing note makes it easier to reproduce later?
           A: Ran the G block once, and six stars appeared
           B: I feel like it's mostly fixed
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. If you record what you did and what happened, whoever takes over can check it too. Write any work that's left separately.
+        text: The answer is A. If you record what you did and what happened, whoever takes over can check it too. Please write any work that is left separately.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: The JSON of the work history includes names and emails. It has no credentials in it, but that doesn't mean it's fine to share with anyone.
+        text: Please remember this, because it is important. The JSON of the work history includes names and emails. It has no credentials in it, but that does not mean it is fine to share with anyone.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: Records are kept for each workspace. When we look back at our time, we leave out breaks, and don't count the same stretch twice.
+        text: Oh, records are kept for each workspace. When we look back at our time, we leave out breaks. And no counting the same stretch twice.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-2
-        text: Disconnecting doesn't delete the project, the history or past commits. Signing out in the editor, ending the proxy connection and revoking access on GitHub are separate things to check.
+        text: Disconnecting does not delete the project, the history or past commits. Signing out in the editor, ending the proxy connection and revoking access on GitHub are separate things, so please check each one.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -318,10 +318,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Try it out together at the end.
-          Record what you did and what happened.
-          Agree on where it's saved and who's next.
+          I'll run it and check for myself.
+          Run it once more together at the end.
+          Write what we did and what happened. Not just "done".
+          Agree on where it's saved and who's next!
         waitFor: advance
 bubbleStyles:
   pura:

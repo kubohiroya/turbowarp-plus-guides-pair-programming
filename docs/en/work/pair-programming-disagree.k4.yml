@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: The sixth star sticks out on the right, and we disagree about whether to reduce the spacing or move the starting position. Rock-paper-scissors is tempting, but let's try it and decide.
+        text: "The sixth star sticks out on the right, and we disagree: reduce the spacing, or move the starting position? Rock-paper-scissors would be quicker, but... shall we try it and decide?"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So instead of going by taste, you want to change one thing at a time and compare where both ends are?
+        text: Yes, let us try it. So instead of going by taste, you want to change one thing at a time and compare where both ends are?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. We want to keep six stars, and choose the idea that shows them all.
+        text: Yeah. Keep six stars. I want us to choose the idea that shows them all.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can try several ideas one at a time, compare them under the same conditions, and choose.
+        text: Certainly. Let us learn to try several ideas one at a time, compare them under the same conditions of observation, and choose.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: The stars look cramped. Let's shift everything a bit to the left. I'm all for left!
+        text: The stars look cramped. Let's shift everything a bit to the left. I'm on team left!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "I'd make the spacing a little smaller. To see whether six fit either way, let's first share "
+          - "My idea is to make the spacing a little smaller. To see whether six fit either way, let us first share "
           - span:
               text: what each of us expects
               style: keyword
@@ -137,19 +137,19 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: If we move the starting position left, the last star moves left too. I wonder if the first one will stick out on the left.
+        text: If we move the starting position left, the last star moves left too. But won't the first one stick out on the left then? I wonder.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: If we reduce the spacing, the first star stays where it is, and the last one moves in. Let's see that the stars don't overlap.
+        text: That is a good point. If we reduce the spacing, the first star stays where it is, and the last one moves in. To be safe, let us also see that the stars do not overlap.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: If we fix both at once, we both get our way!
+        text: One at a time is a pain. Let's fix both at once! We both get our way, and nobody argues!
         waitFor: advance
     - Pura.say:
         styles:
@@ -158,31 +158,31 @@ scenes:
         point:
           block: call
           input: gap
-        text: Then we won't know which one did it. First change only the spacing from 60 to 50, and try G. Then put it back, and try only the starting position.
+        text: That is peaceful, but then we will not know which one did it. First, please change only the spacing from 60 to 50, and try G. Then put it back, and try only the starting position.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: "What we compare: do six stars appear, do they overlap, and do they fit on the screen?"
+        text: "Then we look at three things: do six stars appear, do they overlap, and do they fit on the screen?"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: For an idea that takes longer to try, you could use a separate working branch. Record your changes before switching, and check where to come back to.
+        text: Yes. For an idea that takes longer to try, you could use a separate working branch. A Git branch is really just a small marker, and... excuse me. Please record your changes before switching, and check where to come back to.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: Being able to see what happened on the same screen helps more than winning the argument.
+        text: Looking at the same screen and saying "see, this is what happened" is way easier than winning an argument.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Disagree? Try it out" for myself. What do I use, and what should I check?
+        text: I want to try "Disagree? Try it out", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -219,7 +219,7 @@ scenes:
         anchor: prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
@@ -227,7 +227,7 @@ scenes:
         anchor: practice-0
         point:
           block: key
-        text: Run G with count 6 and spacing 60, and check together which star gets cut off.
+        text: Please run G with count 6 and spacing 60. Let us check together which star gets cut off.
         figure:
           asset: result_disagree_practice_0
           alt: The result of "line up stars 6 60". Six stars are lined up from left of center to the right, and the last star sticks out of the stage.
@@ -240,7 +240,7 @@ scenes:
         point:
           block: call
           input: gap
-        text: I'll change only the spacing from 60 to 50 and run it. I'll keep the count and the starting position, and write down whether we can see both ends.
+        text: I change only the spacing from 60 to 50, and run it! I haven't touched the count or the starting position. I'll write down whether we can see both ends.
         figure:
           asset: result_disagree_practice_1
           alt: The second value in the call is now 50, outlined in red. The six stars are closer together, all the way to the right edge.
@@ -252,7 +252,7 @@ scenes:
         anchor: practice-2
         point:
           block: def
-        text: Set the spacing back to 60, then change the starting position in the definition, x=-40, to another value and try it. Don't change two places at once.
+        text: "Now please set the spacing back to 60, then change the starting position in the definition, x=-40, to another value and try it. This is important, so once more: do not change two places at once."
         figure:
           asset: result_disagree_practice_2
           alt: '"go to x: -150 y: 0" in the definition is outlined in red. With the spacing still 60, all six stars are inside the stage.'
@@ -262,7 +262,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: We'll put the results of the two ideas side by side, and choose the one that meets our conditions. We'll undo the one we didn't pick, and check with the same G at the end.
+        text: We put the two results side by side, and choose the one that meets our conditions. We undo the one we didn't pick, and check with the same G at the end.
         waitFor: advance
     - goto: more
   more:
@@ -298,28 +298,28 @@ scenes:
           - pura
         anchor: question
         text: |-
-          How do you compare the ideas for the start position and the spacing?
+          How would you compare the ideas for the start position and the spacing?
           A: Change both at once and call it done
           B: Change one at a time, under the same conditions
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. If you change one value, use the same key and check the same things, you can both read the results.
+        text: The answer is B. If you change one value, use the same key and check the same things, you can both read the results.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: In a real Git project, you can start from the same point and prepare a branch for each idea to compare them. The swap screen can only move you to an existing branch. For this practice, just putting the number back is enough.
+        text: In a real Git project, you can start from the same point and prepare a branch for each idea to compare them. Please note that the swap screen can only move you to an existing branch. For this practice, just putting the number back is enough.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: We'll compare changing only the spacing with changing only the starting position, using the same G. Keeping six stars, which one lets us see them all?
+        text: Only the spacing changed, or only the starting position changed. We compare them with the same G. Still six stars, so which one shows them all?
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -327,9 +327,9 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Say what you think will happen.
-          Change one thing at a time and compare.
+          I'll run it and check for myself.
+          Say what you think will happen first.
+          Change one thing at a time. Don't add salt and sugar together!
           Choose the next step from what you saw.
         waitFor: advance
 bubbleStyles:

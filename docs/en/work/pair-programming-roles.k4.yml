@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: The two of us want to fix some code, but I'm not sure whether the account on the screen is the person doing the work. If Pura writes code under my account, I'll look like a genius.
+        text: We want to fix some code together, but is the account on the screen the person doing the work? If Pura writes code under my account, I'll look like a genius.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to separate who uses the keyboard from whose identity is used for commits and pushes?
+        text: I am honored. So you want to separate who uses the keyboard from whose identity is used for commits and pushes?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to check who does what, and whose name goes in the record.
+        text: Yeah. Who does what, and whose name goes in the record? That's what I want to know.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: "The driver is the one using the keyboard now, and the navigator checks alongside. You choose separately whose name the changes are recorded under: that person is the representative."
+        text: "The driver is the one using the keyboard now, and the navigator checks alongside. By the way, you choose separately whose name the changes are recorded under: that person is the representative."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: Pair programming! Pura gets the left half, and I get the right half. Let's plug in two mice!
+        text: Pair programming! Pura gets the left half, and I get the right half. With two mice we finish in half the time, then it's snack time!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "Today we'll do one job in one project together. You start from \"Pair programming\" in the Panels menu. Open a project folder under Git, and choose "
+          - 'We do not split it in half. We do one job in one project together. You start from "Pair programming" in the Panels menu. Please open a project folder under Git, and choose '
           - span:
               text: the two roles
               style: keyword
@@ -137,32 +137,32 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: Then I'm the driver. Is Pura the one eating snacks in the passenger seat?
+        text: Then I'm the driver. Is Pura the one eating snacks in the passenger seat? ...Actually, I want that job.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: I'd like the navigator to ask things like "Where is the script that makes the stars?" and "What tells us it's fixed?" When you record names, each person checks their own connection.
+        text: The passenger seat is a busy place. The navigator asks things like "Where is the script that makes the stars?" and "What tells us it's fixed?" When you record names, each person should check their own connection, please.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: So the driver just clicks where they're told?
+        text: So the driver just clicks where they're told? That sounds easy.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
         point: editor.account
-        text: The driver says what they're trying to do, and the navigator checks it. You can also manage accounts from the avatar at the upper right.
+        text: The driver has a job too. Please say what you are trying to do, and the navigator checks it. Just so you know, you can also manage accounts from the avatar at the upper right.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: Under the yellow G block, there's the script that lines up stars. I'll explain which number is the count.
+        text: Under the yellow G block, there's the script that lines up stars. I'll say which number is the count. Um...
         waitFor: advance
     - Pura.say:
         styles:
@@ -170,23 +170,23 @@ scenes:
         anchor: feature-7
         point:
           block: key
-        text: Follow it from the yellow hat in the lesson sprite to the call that lines up stars.
+        text: Please take your time. Let us follow it step by step, from the yellow hat in the lesson sprite to the call that lines up stars.
         figure:
           asset: blocks_roles_g_call
           alt: The "when g key pressed" script. Inside the if block is the call "line up stars 5 60". The hat and the call are outlined in red.
           caption: From the G hat to the call ("when g key pressed" and "line up stars 5 60" outlined in red)
         waitFor: advance
-    - Moko.say:
+    - Pura.say:
         styles:
-          - moko
+          - pura
         anchor: feature-8
-        text: You can practice reading the code without signing in. To make a real pair record or check identities, you get a project folder and the participants' connections ready.
+        text: You can practice reading the code without signing in. To make a real pair record or check identities, please get a project folder and the participants' connections ready.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Two people, one job" for myself. What do I use, and what should I check?
+        text: I want to try "Two people, one job", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -223,14 +223,14 @@ scenes:
         anchor: prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
         point: editor.pair
-        text: For practice, open the panel. In the menu bar, choose "Panels", then "Pair programming", then "Show in the drawer". It's fine if it asks you to open a project folder. You can close it for now and just agree on roles aloud.
+        text: For practice, please open the panel. In the menu bar, choose "Panels", then "Pair programming", then "Show in the drawer". It is fine if it asks you to open a project folder. You can close it for now and just agree on roles aloud.
         figure:
           asset: result_roles_practice_0
           alt: The "Pair programming" panel in the drawer on the right. It says the tools need a project folder, and the "Open project folder" button is outlined in red.
@@ -247,7 +247,7 @@ scenes:
           - pura
         anchor: practice-2
         point: editor.pair
-        text: Under "Pair programming", choose the driver and navigator, and look at the name at the top once you've started. If you only take part, you don't need to connect for push.
+        text: Under "Pair programming", please choose the driver and navigator, and look at the name at the top once you have started. If you only take part, you do not need to connect for push.
         waitFor: advance
     - Moko.say:
         styles:
@@ -255,7 +255,7 @@ scenes:
         anchor: practice-3
         point:
           block: call
-        text: From the G hat in the lesson sprite to "line up stars 5 60", the navigator explains where to look, and the driver selects it. We'll run it and both check that there are five.
+        text: The navigator says where to look, from the G hat down to "line up stars 5 60", and the driver selects it. Run it, and... five! We both counted.
         figure:
           asset: result_roles_practice_3
           alt: The G hat and "line up stars 5 60", outlined in red. Five stars are lined up on the stage.
@@ -296,28 +296,28 @@ scenes:
           - pura
         anchor: question
         text: |-
-          When you make one fix as a pair, which is it?
+          When you make one fix as a pair, which is better?
           A: Two people edit different places at the same time
           B: One person drives, and both decide
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. The driver works the keyboard, and the navigator keeps an eye on the goal and the checks. Both roles do the thinking.
+        text: The answer is B. The driver works the keyboard, and the navigator keeps an eye on the goal and the checks. It became popular through a method called Extreme Programming, and... ahem. Both roles do the thinking.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: The pair feature records work done on one PC, at one screen. It doesn't set up remote simultaneous editing, or a separate working tree for each person.
+        text: The pair feature records work done on one PC, at one screen. It does not set up remote simultaneous editing, or a separate working tree for each person.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: It suggests a representative from things like working time, but it doesn't change the one you've confirmed on its own. I'll check the identity shown.
+        text: It suggests a representative from things like working time. But it doesn't change the one we've confirmed on its own. I'll check the identity shown, too.
         waitFor: advance
     - Pura.say:
         styles:
@@ -331,10 +331,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Work with the same goal in view.
-          One person drives, and one checks.
-          Think together, and swap roles.
+          I'll run it and check for myself.
+          Keep the same goal in view together.
+          One person drives, and the other checks.
+          Both think. And when you get tired, swap roles!
         waitFor: advance
 bubbleStyles:
   pura:

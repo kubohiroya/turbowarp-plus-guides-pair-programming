@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: When I went to press the swap button, I worried that we'd lose our unfinished changes. It's scary, like dropping the baton in a relay.
+        text: If I press the swap button, won't our unfinished changes disappear? It's scary, like dropping the baton in a relay.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to choose between swapping with the changes kept as they are, and recording them before you swap?
+        text: I understand the worry. So you want to choose between swapping with the changes kept as they are, and recording them before you swap?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want the next person to understand where the work stands before we swap.
+        text: Yeah. And I want the next person to know "we're here now" before we swap.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can check where you are in the work and what is not recorded yet, and choose the way of swapping that fits.
+        text: That is very thoughtful. Then let us learn to check where you are in the work and what is an unrecorded change, and to choose the way of swapping that fits.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: Time to swap? Here you go! I probably changed something, so have a look.
+        text: Time to swap? Here you go! I probably changed something, so it's all yours! I'm off for a snack!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "Before I take over, tell me just three things. "
+          - "Before your snack, please tell me just three things. "
           - span:
               text: What did you change?
               style: keyword
@@ -144,49 +144,49 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: I set the count to 6. I ran G and counted the stars that appeared. Next, if the stars overlap, we'll look at the spacing.
+        text: Um, I set the count to 6. I ran G and counted the stars that appeared. Next, if the stars overlap, we look at the spacing. ...I said it all!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: That helps. Then Pura is the driver and Moko is the navigator. We've tested the fix, so this is a good place to swap.
+        text: That helps. Then I am the driver, and Moko is the navigator. We have tested the fix, so this is a good place to swap.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: Now it's my job to ask things like "If you touch the spacing, will the count change too?"
+        text: Now it's my job to ask things like "If you touch the spacing, will the count change too?" I'm good at asking!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: If you're in the middle of investigating, say how far you've got. "We can't reproduce it yet" is important information too.
+        text: I am counting on you. By the way, if you are in the middle of investigating, please say how far you have got. "We can't reproduce it yet" is important information too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: Can we swap by the clock?
+        text: Deciding is a pain. Can't we just swap by the clock?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: '"Swap roles" gives you three choices: carry on as you are, commit and then swap, or commit and switch to an existing branch.'
+        text: 'Yes, you can. "Swap roles" gives you three choices: carry on as you are, commit and then swap, or commit and switch to an existing branch.'
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: It's not just the mouse we hand over. We hand over where we are, too.
+        text: Oh, so handing over just the mouse won't do. We have to hand over "we're here now", too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Swap at a good stopping point" for myself. What do I use, and what should I check?
+        text: I want to try "Swap at a good stopping point", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -223,7 +223,7 @@ scenes:
         anchor: prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
@@ -231,7 +231,7 @@ scenes:
         anchor: practice-0
         point:
           block: key
-        text: This unit starts with a count of 6. Run the G script and check the count and the spacing of 60, then explain together what work is left.
+        text: This unit starts with a count of 6. Please run the G script and check the count and the spacing of 60, then explain to each other what work is left.
         figure:
           asset: result_switch_practice_0
           alt: '"line up stars 6 60", outlined in red, and the stage after running it. Six stars are lined up, stars shown is 6, and last spacing is 60.'
@@ -241,20 +241,20 @@ scenes:
         styles:
           - moko
         anchor: practice-1
-        text: To hand over the current changes, just swap. To keep what we have so far, commit and swap. To try another idea, commit and move to an existing branch. This time, we'll swap just by saying so.
+        text: To hand over the current changes, just swap. To keep what we have so far, commit and swap. To try another idea, commit and move to an existing branch. This time, we swap by just saying so!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-2
-        text: When you really record it, check what is being recorded and who the author is. If switching branches fails, check that the roles haven't changed, and whether the commit has already been made.
+        text: When you really record it, please check what is being recorded and who the author is. If switching branches fails, please check that the roles have not changed, and whether the commit has already been made.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
         point: editor.pair
-        text: After swapping, we'll both check the new driver's name and the current branch. We'll carry on once the new driver can explain the code with a count of 6 and what comes next.
+        text: After swapping, we both check the new driver's name and the current branch. Once the new driver can explain the code with a count of 6 and what comes next, we carry on!
         figure:
           asset: blocks_switch_g_6
           alt: The "when g key pressed" script. Inside the if block, "line up stars 6 60" is outlined in red. The count is 6 and the spacing is 60.
@@ -294,34 +294,34 @@ scenes:
           - pura
         anchor: question
         text: |-
-          When you swap roles, what do you hand over first?
+          When you swap roles, which do you hand over first?
           A: The change, what you checked, and the next step
           B: Just "I think it's done"
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. If you briefly share where the work stands, whoever takes over can carry on toward the same goal.
+        text: The answer is A. If you briefly share where the work stands, whoever takes over can carry on toward the same goal.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: If the swap fails, a commit that succeeded before it doesn't necessarily disappear. Don't record the same thing again without checking the result.
+        text: If the swap fails, a commit that succeeded before it does not necessarily disappear. To be safe, please do not record the same thing again without checking the result.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: Moving to another browser tab counts as a break. When we're back at the screen and both ready, we press "Resume".
+        text: Moving to another browser tab counts as a break. When we're back, we press "Resume" once we're both ready. And once my mouth isn't full of snacks.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-2
-        text: Changing the representative or the selected account is separate from swapping roles. It doesn't rewrite the author of past commits.
+        text: Changing the representative or the selected account is separate from swapping roles. It does not rewrite the author of past commits, either. The ID of a commit is calculated from its contents, and... oh, another time.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -329,10 +329,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
+          I'll run it and check for myself.
           Swap at a break in the work.
-          Put the change and the result into words.
-          Agree on what to look into next.
+          Say what we changed and how it went.
+          Agree on what to look into next, too!
         waitFor: advance
 bubbleStyles:
   pura:
