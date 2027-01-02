@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "見た目も速度も全部よくしたいと言ったら、相手と目標がずれた。「全部よくする」は、ぼくの新年の目標と同じくらい大きすぎた。"
+        text: "見た目も速度も全部よくしたいって言ったら、相手と目標がずれちゃった。食べ放題で「全部食べる」って言ったときと同じ失敗だ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: まず一つの操作について、前と後の違いを数字で合意したいのかな？
+        text: "欲ばりすぎましたね。まず一つの操作について、前と後の違いを数字で合意しておきたい、ということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。Gを一回動かすと星が5個から6個になることに絞りたい。
+        text: "うん。Gを一回動かすと、星が5個から6個になる。今日はそれだけ！"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,20 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 目標を一つの操作と見える結果で決めると、交代した後も同じ条件で試せるよ。ペア作業中なら、その目標をタイムラインのメモに残せるんだ。
+        text: "よい目標です。一つの操作と見える結果で決めると、交代した後も同じ条件で試せます。ちなみにペア作業中なら、その目標をタイムラインのメモに残せますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: ぼくの目標は、星をきれいにして、音もつけて、ゲームをだいたい百倍楽しくすること！
+        text: "でもほんとは、星をきれいにして、音もつけて、ゲームをだいたい百倍楽しくしたい！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "やりたいことが増えたね。今回は「Gのブロックを1回動かすと、"
+          - "夢がふくらみましたね。でも今回は「Gのブロックを1回動かすと、"
           - span: {text: "出てくる星が5個から6個になる", style: keyword}
-          - "」に絞ろう。"
+          - "」に絞りましょう。"
         figure:
           asset: figure_pair_programming_goal
           alt: "確かめられる目標の説明図"
@@ -80,43 +80,43 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: 六つ目の星に光る音は？
+        text: "六つ目の星だけ、キラーンって光る音は？ ダメ？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: 次の候補に書いておこう。目標を小さくすると、いま何を変えたかと、何が原因かを説明しやすい。
+        text: "ダメではありません。次の候補に書いておきましょう。目標を小さくすると、いま何を変えたかと、何が原因かを説明しやすいんです。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
         point: {block: key}
-        text: じゃあ最初にGのブロックを1回動かすね。出てきた星を数えてみる。
+        text: "じゃあ、まずGのブロックを1回動かすね。出てきた星は……いち、に、さん……。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: うん。変更前に数えれば、いまの動きと期待との差を二人で共有できる。練習データの初期値は5だよ。
+        text: "変更前に数えるのは、とてもよいことです。いまの動きと期待との差を、二人で共有できますから。練習データの初期値は5ですよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 直ったかどうかは「おおむね増えた」で判定！
+        text: "数えるの、めんどくさいな。直ったかどうかは「おおむね増えた」で判定しない？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: 6個になったか、間隔や消える動きは期待通りかを言葉で確かめよう。これを今回の作業区間の目標にする。休憩の時間は担当時間に入らないよ。
+        text: "6個になったか、間隔や消える動きは期待通りかを、言葉で確かめましょう。これが今回の作業区間の目標です。休憩の時間は担当時間に入りませんよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: 一回でできる目標と、あとで試すアイデアを分けるんだね。
+        text: "おやつは数に入らないんだ。じゃあ、一回でできる目標と、あとで試したいアイデアは別々に書いとくね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「確かめられる目標」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「確かめられる目標」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -130,18 +130,18 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: {block: key}
-        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
+        text: "練習はお一人でも、認証なしでもできます。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしてください。ちなみに「会話に戻る」を押すと、続きを読めますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: 今回の目標を「Gのかたまりを一回実行すると、表示した数が6になる」と二人で読もう。間隔と消える時間は今回の変更に含めない。
+        text: "今回の目標を、二人で声に出して読みましょう。「Gのかたまりを一回実行すると、表示した数が6になる」。念のため、間隔と消える時間は今回の変更に含めません。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: key}
-        text: 変更前のGをクリックし、表示した数5・間隔60をナビゲーターが読み上げるね。
+        text: "変更前のGをクリック！ ナビゲーターが読み上げるよ。「表示した数5、間隔60！」"
         figure:
           asset: blocks_goal_before
           alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。5が個数、60が間隔です。"
@@ -151,7 +151,7 @@ scenes:
         styles: [pura]
         anchor: practice-2
         point: {block: call, input: count}
-        text: ドライバーが呼び出しの5を6へ変更しよう。ナビゲーターは定義の中身や間隔まで変えていないか見る。
+        text: "では、ドライバーは呼び出しの5を6へ変更してください。ナビゲーターは、定義の中身や間隔まで変えていないかを見ましょう。"
         figure:
           asset: blocks_goal_change
           alt: "上は「gキーが押されたとき」の台本で、「星を並べる 5 60」の呼び出しが赤い枠です。下は「星を並べる」の定義で、枠はなく、ここは変えません。"
@@ -160,7 +160,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 同じGのかたまりを実行し、表示した数6と見た目を二人で確認するね。合意した条件と実際の結果を分けて残す。
+        text: "さっきと同じGのかたまりを実行したら、表示した数6！ 見た目も二人で見たよ。決めた条件と、ほんとの結果は、分けてメモしとく。"
         figure:
           asset: result_goal_practice_3
           alt: "呼び出しの一つ目の値が6に変わり、赤い枠で囲まれている。ステージに星が六つ並び、表示した数は6、最後の間隔は60。"
@@ -178,35 +178,35 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          二人で確認しやすい目標は？
+          二人で確認しやすい目標は、どちらでしょうか？
           A：Gのブロックを1回動かすと星が6個出る
           B：ゲームをいい感じに直す
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。Gのブロックを1回動かして、出てくる星を数えれば確認できる。音や別の演出は次の作業目標にできるね。
+        text: "答えはAです。Gのブロックを1回動かして、出てくる星を数えれば確認できます。機械にも数えられる目標なら自動テストにもできて……はい、音や別の演出は次の作業目標にしましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 講座の再生中は、キーボードを押すと会話が進むことがあるよ。黄色いブロックをクリックすれば、その下につながった処理だけを試せるよ。
+        text: "ご注意ください。講座の再生中は、キーボードを押すと会話が進むことがあります。黄色いブロックをクリックすれば、その下につながった処理だけを試せますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 「Gのブロックを1回動かすと星が6個出た」とメモするよ。いつ交代して、誰がどこまで確かめたかも、作業区間と一緒に振り返れるね。
+        text: "メモは「Gのブロックを1回動かすと星が6個出た」。いつ交代して、誰がどこまで確かめたかも、作業区間と一緒にあとで見られるの？ 便利！"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          変更前の動きを一緒に見る
-          操作と期待する結果を言葉にする
-          今回扱う変更を一つに絞る
+          ぼくも動かして確かめるね。
+          変える前に、いまの動きを二人で見とく
+          何をしたらどうなるか、口で言う
+          変えるのは一つだけ。百倍楽しくするのは、また今度！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

@@ -46,19 +46,19 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-roles__want
-        text: The two of us want to fix some code, but I'm not sure whether the account on the screen is the person doing the work. If Pura writes code under my account, I'll look like a genius.
+        text: We want to fix some code together, but is the account on the screen the person doing the work? If Pura writes code under my account, I'll look like a genius.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-roles__clarify
-        text: So you want to separate who uses the keyboard from whose identity is used for commits and pushes?
+        text: I am honored. So you want to separate who uses the keyboard from whose identity is used for commits and pushes?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-roles__answer
-        text: Yes. I want to check who does what, and whose name goes in the record.
+        text: Yeah. Who does what, and whose name goes in the record? That's what I want to know.
         waitFor: advance
     - goto: pair-programming-roles__feature
   pair-programming-roles__feature:
@@ -87,20 +87,20 @@ scenes:
         styles:
           - pura
         anchor: pair-programming-roles__capability
-        text: "The driver is the one using the keyboard now, and the navigator checks alongside. You choose separately whose name the changes are recorded under: that person is the representative."
+        text: "The driver is the one using the keyboard now, and the navigator checks alongside. By the way, you choose separately whose name the changes are recorded under: that person is the representative."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-roles__feature-0
-        text: Pair programming! Pura gets the left half, and I get the right half. Let's plug in two mice!
+        text: Pair programming! Pura gets the left half, and I get the right half. With two mice we finish in half the time, then it's snack time!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-roles__feature-1
         text:
-          - "Today we'll do one job in one project together. You start from \"Pair programming\" in the Panels menu. Open a project folder under Git, and choose "
+          - 'We do not split it in half. We do one job in one project together. You start from "Pair programming" in the Panels menu. Please open a project folder under Git, and choose '
           - span:
               text: the two roles
               style: keyword
@@ -114,32 +114,32 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-roles__feature-2
-        text: Then I'm the driver. Is Pura the one eating snacks in the passenger seat?
+        text: Then I'm the driver. Is Pura the one eating snacks in the passenger seat? ...Actually, I want that job.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-roles__feature-3
-        text: I'd like the navigator to ask things like "Where is the script that makes the stars?" and "What tells us it's fixed?" When you record names, each person checks their own connection.
+        text: The passenger seat is a busy place. The navigator asks things like "Where is the script that makes the stars?" and "What tells us it's fixed?" When you record names, each person should check their own connection, please.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-roles__feature-4
-        text: So the driver just clicks where they're told?
+        text: So the driver just clicks where they're told? That sounds easy.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-roles__feature-5
         point: editor.account
-        text: The driver says what they're trying to do, and the navigator checks it. You can also manage accounts from the avatar at the upper right.
+        text: The driver has a job too. Please say what you are trying to do, and the navigator checks it. Just so you know, you can also manage accounts from the avatar at the upper right.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-roles__feature-6
-        text: Under the yellow G block, there's the script that lines up stars. I'll explain which number is the count.
+        text: Under the yellow G block, there's the script that lines up stars. I'll say which number is the count. Um...
         waitFor: advance
     - Pura.say:
         styles:
@@ -147,23 +147,23 @@ scenes:
         anchor: pair-programming-roles__feature-7
         point:
           block: key
-        text: Follow it from the yellow hat in the lesson sprite to the call that lines up stars.
+        text: Please take your time. Let us follow it step by step, from the yellow hat in the lesson sprite to the call that lines up stars.
         figure:
           asset: blocks_roles_g_call
           alt: The "when g key pressed" script. Inside the if block is the call "line up stars 5 60". The hat and the call are outlined in red.
           caption: From the G hat to the call ("when g key pressed" and "line up stars 5 60" outlined in red)
         waitFor: advance
-    - Moko.say:
+    - Pura.say:
         styles:
-          - moko
+          - pura
         anchor: pair-programming-roles__feature-8
-        text: You can practice reading the code without signing in. To make a real pair record or check identities, you get a project folder and the participants' connections ready.
+        text: You can practice reading the code without signing in. To make a real pair record or check identities, please get a project folder and the participants' connections ready.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-roles__how
-        text: I want to try "Two people, one job" for myself. What do I use, and what should I check?
+        text: I want to try "Two people, one job", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: pair-programming-roles__practice
   pair-programming-roles__practice:
@@ -194,14 +194,14 @@ scenes:
         anchor: pair-programming-roles__prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-roles__practice-0
         point: editor.pair
-        text: For practice, open the panel. In the menu bar, choose "Panels", then "Pair programming", then "Show in the drawer". It's fine if it asks you to open a project folder. You can close it for now and just agree on roles aloud.
+        text: For practice, please open the panel. In the menu bar, choose "Panels", then "Pair programming", then "Show in the drawer". It is fine if it asks you to open a project folder. You can close it for now and just agree on roles aloud.
         figure:
           asset: result_roles_practice_0
           alt: The "Pair programming" panel in the drawer on the right. It says the tools need a project folder, and the "Open project folder" button is outlined in red.
@@ -218,7 +218,7 @@ scenes:
           - pura
         anchor: pair-programming-roles__practice-2
         point: editor.pair
-        text: Under "Pair programming", choose the driver and navigator, and look at the name at the top once you've started. If you only take part, you don't need to connect for push.
+        text: Under "Pair programming", please choose the driver and navigator, and look at the name at the top once you have started. If you only take part, you do not need to connect for push.
         waitFor: advance
     - Moko.say:
         styles:
@@ -226,7 +226,7 @@ scenes:
         anchor: pair-programming-roles__practice-3
         point:
           block: call
-        text: From the G hat in the lesson sprite to "line up stars 5 60", the navigator explains where to look, and the driver selects it. We'll run it and both check that there are five.
+        text: The navigator says where to look, from the G hat down to "line up stars 5 60", and the driver selects it. Run it, and... five! We both counted.
         figure:
           asset: result_roles_practice_3
           alt: The G hat and "line up stars 5 60", outlined in red. Five stars are lined up on the stage.
@@ -261,28 +261,28 @@ scenes:
           - pura
         anchor: pair-programming-roles__question
         text: |-
-          When you make one fix as a pair, which is it?
+          When you make one fix as a pair, which is better?
           A: Two people edit different places at the same time
           B: One person drives, and both decide
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-roles__explanation
-        text: B. The driver works the keyboard, and the navigator keeps an eye on the goal and the checks. Both roles do the thinking.
+        text: The answer is B. The driver works the keyboard, and the navigator keeps an eye on the goal and the checks. It became popular through a method called Extreme Programming, and... ahem. Both roles do the thinking.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-roles__caution-0
-        text: The pair feature records work done on one PC, at one screen. It doesn't set up remote simultaneous editing, or a separate working tree for each person.
+        text: The pair feature records work done on one PC, at one screen. It does not set up remote simultaneous editing, or a separate working tree for each person.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-roles__caution-1
-        text: It suggests a representative from things like working time, but it doesn't change the one you've confirmed on its own. I'll check the identity shown.
+        text: It suggests a representative from things like working time. But it doesn't change the one we've confirmed on its own. I'll check the identity shown, too.
         waitFor: advance
     - Pura.say:
         styles:
@@ -296,10 +296,10 @@ scenes:
           - moko
         anchor: pair-programming-roles__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Work with the same goal in view.
-          One person drives, and one checks.
-          Think together, and swap roles.
+          I'll run it and check for myself.
+          Keep the same goal in view together.
+          One person drives, and the other checks.
+          Both think. And when you get tired, swap roles!
         waitFor: advance
     - goto: pair-programming-goal__motivation
   pair-programming-goal__motivation:
@@ -328,19 +328,19 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-goal__want
-        text: I said I wanted to make the look, the speed and everything else better, and we ended up with different goals. "Make everything better" is about as big as my New Year's resolutions.
+        text: I said I wanted to make the look, the speed and everything else better, and we ended up with different goals. Same mistake as saying "I'll eat it all" at a buffet.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-goal__clarify
-        text: So for one operation first, you want to agree on the difference between before and after in numbers?
+        text: That was a bit too much at once. So for one operation first, you want to agree on the difference between before and after in numbers?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-goal__answer
-        text: "Yes. I want to stick to this: when we run G once, five stars become six."
+        text: Yeah. We run G once, and five stars become six. That's all for today!
         waitFor: advance
     - goto: pair-programming-goal__feature
   pair-programming-goal__feature:
@@ -369,20 +369,20 @@ scenes:
         styles:
           - pura
         anchor: pair-programming-goal__capability
-        text: If you set the goal as one operation and a result you can see, you can still test it the same way after swapping. During a pair session, you can leave the goal in the timeline as a note.
+        text: That is a good goal. If you set it as one operation and a result you can see, you can still test it the same way after swapping. By the way, during a pair session you can leave the goal in the timeline as a note.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-goal__feature-0
-        text: "My goals: make the stars pretty, add sound, and make the game about a hundred times more fun!"
+        text: But really, I want to make the stars pretty, add sound, and make the game about a hundred times more fun!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-goal__feature-1
         text:
-          - "That's a long wish list. This time, let's keep to \"run the G block once, and "
+          - 'What a big dream. But this time, let us keep to "run the G block once, and '
           - span:
               text: six stars appear instead of five
               style: keyword
@@ -396,13 +396,13 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-goal__feature-2
-        text: What about a sparkly sound for the sixth star?
+        text: What about a sparkly "ting!" just for the sixth star? No?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-goal__feature-3
-        text: Put it on the list for next time. With a small goal, it's easier to explain what you just changed and what caused what.
+        text: It is not a bad idea. Please put it on the list for next time. With a small goal, it is easier to explain what you just changed and what caused what.
         waitFor: advance
     - Moko.say:
         styles:
@@ -410,37 +410,37 @@ scenes:
         anchor: pair-programming-goal__feature-4
         point:
           block: key
-        text: Then I'll run the G block once first, and count the stars that appear.
+        text: Then first I run the G block once. The stars are... one, two, three...
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-goal__feature-5
-        text: Yes. If you count before the change, you both know how far it is from what you expect. The practice starts with 5.
+        text: It is very good to count before the change, because then you both know how far it is from what you expect. The practice starts with 5.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-goal__feature-6
-        text: "To decide whether it's fixed: \"it looks like there are more or less more\"!"
+        text: Counting is a pain. To decide whether it's fixed, can't we just say "there are more, more or less"?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-goal__feature-7
-        text: "Say it in words: are there six, and are the spacing and the way they disappear as expected? Make that the goal for this stretch of work. Breaks don't count toward anyone's time."
+        text: "Please say it in words: are there six, and are the spacing and the way they disappear as expected? That is the goal for this stretch of work. Breaks do not count toward anyone's time."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-goal__feature-8
-        text: So we separate a goal we can reach in one go from ideas to try later.
+        text: So snack time doesn't count. Then I'll write goals we can reach in one go and ideas to try later on separate lists.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-goal__how
-        text: I want to try "A goal you can check" for myself. What do I use, and what should I check?
+        text: I want to try "A goal you can check", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: pair-programming-goal__practice
   pair-programming-goal__practice:
@@ -471,13 +471,13 @@ scenes:
         anchor: pair-programming-goal__prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-goal__practice-0
-        text: "Read this goal together: \"Run the G script once, and stars shown becomes 6\". The spacing and the time before they disappear aren't part of this change."
+        text: 'Let us read this goal aloud together: "Run the G script once, and stars shown becomes 6". To be clear, the spacing and the time before they disappear are not part of this change.'
         waitFor: advance
     - Moko.say:
         styles:
@@ -485,7 +485,7 @@ scenes:
         anchor: pair-programming-goal__practice-1
         point:
           block: key
-        text: I'll click G before the change, and the navigator reads out stars shown 5 and spacing 60.
+        text: 'I click G before the change! And the navigator reads it out: "stars shown 5, spacing 60!"'
         figure:
           asset: blocks_goal_before
           alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. 5 is the count and 60 is the spacing.
@@ -498,7 +498,7 @@ scenes:
         point:
           block: call
           input: count
-        text: The driver changes the 5 in the call to 6. The navigator checks that the definition and the spacing haven't been changed too.
+        text: Now, driver, please change the 5 in the call to 6. Navigator, please check that the definition and the spacing have not been changed too.
         figure:
           asset: blocks_goal_change
           alt: 'The "when g key pressed" script is at the top, with the call "line up stars 5 60" outlined in red. Below is the definition of "line up stars", with no outline: it stays the same.'
@@ -508,7 +508,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-goal__practice-3
-        text: We'll run the same G script, and both check that stars shown is 6 and how it looks. We'll keep what we agreed separate from what actually happened.
+        text: We ran the same G script as before, and stars shown is 6! We both looked at the stars, too. I'll note what we agreed and what really happened separately.
         figure:
           asset: result_goal_practice_3
           alt: The first value in the call is now 6, outlined in red. Six stars are lined up on the stage, stars shown is 6 and last spacing is 60.
@@ -545,25 +545,25 @@ scenes:
           Which goal is easier for the two of you to check?
           A: Run the G block once, and six stars appear
           B: Make the game feel nicer
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-goal__explanation
-        text: A. You can check it by running the G block once and counting the stars. Sound and other effects can be the next goal.
+        text: The answer is A. You can check it by running the G block once and counting the stars. A goal that a machine can count can even become an automatic test, and... yes, sound and other effects can be the next goal.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-goal__caution-0
-        text: While the lesson is playing, pressing a key may move the conversation forward. If you click a yellow block, you can run just the script attached under it.
+        text: "Please be careful: while the lesson is playing, pressing a key may move the conversation forward. If you click a yellow block, you can run just the script attached under it."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-goal__caution-1
-        text: I'll note "ran the G block once, six stars appeared". Later we can look back at when we swapped, and who checked how much, along with the stretch of work.
+        text: My note says "ran the G block once, six stars appeared". And later we can also see when we swapped, and who checked how much, along with the stretch of work? Handy!
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -571,10 +571,10 @@ scenes:
           - moko
         anchor: pair-programming-goal__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
+          I'll run it and check for myself.
           Look at how it works together before the change.
-          Put the operation and the expected result into words.
-          Keep to one change at a time.
+          Say what we do and what should happen.
+          Change just one thing. A hundred times more fun can wait!
         waitFor: advance
     - goto: pair-programming-talk-edit__motivation
   pair-programming-talk-edit__motivation:
@@ -603,19 +603,19 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-talk-edit__want
-        text: I changed a number without a word, and my partner lost track of what I'd fixed. No more silent ninja fixes when we work as a pair.
+        text: I changed a number without a word, and my partner had no idea what I'd fixed. I thought it was cool, like a ninja.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-talk-edit__clarify
-        text: So you want the driver to announce the change, and the navigator to know where to look?
+        text: The ninja can rest for a while. So you want the driver to announce the change, and the navigator to know where to look?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-talk-edit__answer
-        text: Yes. I want to start by saying out loud which 5 becomes 6.
+        text: Yeah. I'll start by saying out loud which 5 becomes 6.
         waitFor: advance
     - goto: pair-programming-talk-edit__feature
   pair-programming-talk-edit__feature:
@@ -644,23 +644,24 @@ scenes:
         styles:
           - pura
         anchor: pair-programming-talk-edit__capability
-        text: If the person driving says where and what they'll change first, their partner can look at the same block and check. During a pair session, the driver's name appears in the menu bar.
+        text: That is a good way to start. If the person driving says where and what they will change first, their partner can look at the same block and check. By the way, during a pair session the driver's name appears in the menu bar.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-talk-edit__feature-0
-        text: This is Moko, your driver. To get more stars, um, I'm changing the spacing from 60 to 600!
+        text: This is Moko, your driver. To get more stars, um, I'm changing the spacing from 60 to 600! Extra large!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-talk-edit__feature-1
         text:
+          - "Thank you for saying it out loud. "
           - span:
               text: Count or spacing
               style: keyword
-          - ": which one do you think gives you six? Let's look at "
+          - ": which one do you think gives you six? Let us look at "
           - span:
               text: the definition of the block we're calling
               style: keyword
@@ -674,7 +675,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-talk-edit__feature-2
-        text: In "line up stars", the first is the count and the second is the spacing. Saying it out loud made it clear what to change.
+        text: In "line up stars", the first is the count and the second is the spacing. Oh, it's the first one I need to change! I noticed because I said it out loud.
         figure:
           asset: blocks_talk_edit_define
           alt: The "when g key pressed" script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars count spacing", with its hat outlined in red. The first input is the count and the second is the spacing.
@@ -685,13 +686,13 @@ scenes:
           - pura
         anchor: pair-programming-talk-edit__feature-3
         point: editor.pair
-        text: Once a pair session starts, the menu bar shows 👥 and the name of the current driver. Say the reason for each step out loud too, along with the name on the screen.
+        text: That is the power of speaking. Once a pair session starts, the menu bar shows 👥 and the name of the current driver. Along with the name on the screen, please say the reason for each step out loud too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-talk-edit__feature-4
-        text: So the count becomes 6, and the spacing stays 60. Pura, please check.
+        text: Let me say that again. The count becomes 6, and the spacing stays 60. Pura, keep an eye on me.
         waitFor: advance
     - Pura.say:
         styles:
@@ -699,31 +700,31 @@ scenes:
         anchor: pair-programming-talk-edit__feature-5
         point:
           block: key
-        text: After the change, click the yellow G block once. Count the stars as they appear, and see that it stops at six and that they disappear in the same way.
+        text: Yes, I am watching. After the change, please click the yellow G block once. Let us count the stars as they appear, and see that it stops at six and that they disappear in the same way.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-talk-edit__feature-6
-        text: If I fix everything in silence and then present it, I might forget why I changed something, and my partner can't tell me.
+        text: But isn't it a pain to say every little thing? I could fix it all in silence and present it at the end! ...Oh. If I forget why I changed something, nobody can tell me.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-talk-edit__feature-7
-        text: Sometimes it's quicker to look together after each change. For now, change just one number in a block.
+        text: That is right. Sometimes it is quicker to look together after each change. For now, let us change just one number in a block.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-talk-edit__feature-8
-        text: I'll open the lesson sprite. The player is the driver, and Pura on the screen is the navigator!
+        text: I'll open the lesson sprite. The player is the driver, and Pura on the screen is the navigator. I'm the cheering section!
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-talk-edit__how
-        text: I want to try "Say it out loud as you fix it" for myself. What do I use, and what should I check?
+        text: I want to try "Say it out loud as you fix it", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: pair-programming-talk-edit__practice
   pair-programming-talk-edit__practice:
@@ -754,13 +755,13 @@ scenes:
         anchor: pair-programming-talk-edit__prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-talk-edit__practice-0
-        text: 'The navigator explains the target and the purpose: "Change the count in the call from 5 to 6, and leave the spacing at 60."'
+        text: 'First, navigator, please explain the target and the purpose: "Change the count in the call from 5 to 6, and leave the spacing at 60."'
         waitFor: advance
     - Moko.say:
         styles:
@@ -769,7 +770,7 @@ scenes:
         point:
           block: call
           input: count
-        text: The driver selects the lesson sprite, points at the first number in the G call, and then changes it.
+        text: The driver selects the lesson sprite, points at the first number in the G call and says "Here!", and then changes it!
         figure:
           asset: blocks_talk_edit_call
           alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. Only the first number, 5, changes. 60 stays as it is.
@@ -781,7 +782,7 @@ scenes:
         anchor: pair-programming-talk-edit__practice-2
         point:
           block: def
-        text: The navigator reads how the changed slot matches the definition. Then run G once and check that stars shown is 6.
+        text: Navigator, please read how the changed slot matches the definition. Then run G once, and check together that stars shown is 6.
         figure:
           asset: result_talk_edit_practice_2
           alt: The first value in the call, 6, is outlined in red. Six stars are lined up on the stage, stars shown is 6 and last spacing is 60.
@@ -791,7 +792,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-talk-edit__practice-3
-        text: If the result is different, I'll first say what value we got. I won't grab the controls. We'll read the starting state and the changed place again together.
+        text: If the result is different, I'll first say what value we got. No grabbing the mouse. We read the starting state and the changed place again together.
         waitFor: advance
     - broadcastMessageAndWait: pair-programming-talk-edit__check lesson action
     - goto: pair-programming-talk-edit__more
@@ -822,29 +823,29 @@ scenes:
           - pura
         anchor: pair-programming-talk-edit__question
         text: |-
-          You want to increase the count. What do you say?
+          You want to increase the count. Which is the better way to say it?
           A: Say nothing, and change both values
           B: Count to 6, spacing stays the same
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-talk-edit__explanation
-        text: B. If you say what you'll change and what you'll keep, your partner can check what you do.
+        text: The answer is B. If you say what you will change and what you will keep, your partner can check what you do.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-talk-edit__caution-0
         point: editor.pair
-        text: If the name at the top is cut short, hover over the button to see both roles. If you see the pause mark, resume before you go on.
+        text: If the name at the top is cut short, please hover over the button to see both roles. The 👥 is a single character, number U+1F465, and... oh. If you see the pause mark, please resume before you go on.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-talk-edit__caution-1
-        text: This unit starts with 5 again. The code we fixed in the last unit isn't necessarily carried over.
+        text: Huh, it starts with 5 again. The code we fixed in the last unit isn't always carried over. I'll look at it first.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -852,10 +853,10 @@ scenes:
           - moko
         anchor: pair-programming-talk-edit__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Say briefly what you mean to do.
-          Ask about anything you don't understand.
-          After one change, try it out together.
+          I'll run it and check for myself.
+          Say briefly what I mean to do.
+          Don't get it? Ask right away.
+          After one change, run it together. No more ninja!
         waitFor: advance
     - goto: pair-programming-switch__motivation
   pair-programming-switch__motivation:
@@ -884,19 +885,19 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-switch__want
-        text: When I went to press the swap button, I worried that we'd lose our unfinished changes. It's scary, like dropping the baton in a relay.
+        text: If I press the swap button, won't our unfinished changes disappear? It's scary, like dropping the baton in a relay.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-switch__clarify
-        text: So you want to choose between swapping with the changes kept as they are, and recording them before you swap?
+        text: I understand the worry. So you want to choose between swapping with the changes kept as they are, and recording them before you swap?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-switch__answer
-        text: Yes. I want the next person to understand where the work stands before we swap.
+        text: Yeah. And I want the next person to know "we're here now" before we swap.
         waitFor: advance
     - goto: pair-programming-switch__feature
   pair-programming-switch__feature:
@@ -925,20 +926,20 @@ scenes:
         styles:
           - pura
         anchor: pair-programming-switch__capability
-        text: You can check where you are in the work and what is not recorded yet, and choose the way of swapping that fits.
+        text: That is very thoughtful. Then let us learn to check where you are in the work and what is an unrecorded change, and to choose the way of swapping that fits.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-switch__feature-0
-        text: Time to swap? Here you go! I probably changed something, so have a look.
+        text: Time to swap? Here you go! I probably changed something, so it's all yours! I'm off for a snack!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-switch__feature-1
         text:
-          - "Before I take over, tell me just three things. "
+          - "Before your snack, please tell me just three things. "
           - span:
               text: What did you change?
               style: keyword
@@ -959,49 +960,49 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-switch__feature-2
-        text: I set the count to 6. I ran G and counted the stars that appeared. Next, if the stars overlap, we'll look at the spacing.
+        text: Um, I set the count to 6. I ran G and counted the stars that appeared. Next, if the stars overlap, we look at the spacing. ...I said it all!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-switch__feature-3
-        text: That helps. Then Pura is the driver and Moko is the navigator. We've tested the fix, so this is a good place to swap.
+        text: That helps. Then I am the driver, and Moko is the navigator. We have tested the fix, so this is a good place to swap.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-switch__feature-4
-        text: Now it's my job to ask things like "If you touch the spacing, will the count change too?"
+        text: Now it's my job to ask things like "If you touch the spacing, will the count change too?" I'm good at asking!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-switch__feature-5
-        text: If you're in the middle of investigating, say how far you've got. "We can't reproduce it yet" is important information too.
+        text: I am counting on you. By the way, if you are in the middle of investigating, please say how far you have got. "We can't reproduce it yet" is important information too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-switch__feature-6
-        text: Can we swap by the clock?
+        text: Deciding is a pain. Can't we just swap by the clock?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-switch__feature-7
-        text: '"Swap roles" gives you three choices: carry on as you are, commit and then swap, or commit and switch to an existing branch.'
+        text: 'Yes, you can. "Swap roles" gives you three choices: carry on as you are, commit and then swap, or commit and switch to an existing branch.'
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-switch__feature-8
-        text: It's not just the mouse we hand over. We hand over where we are, too.
+        text: Oh, so handing over just the mouse won't do. We have to hand over "we're here now", too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-switch__how
-        text: I want to try "Swap at a good stopping point" for myself. What do I use, and what should I check?
+        text: I want to try "Swap at a good stopping point", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: pair-programming-switch__practice
   pair-programming-switch__practice:
@@ -1032,7 +1033,7 @@ scenes:
         anchor: pair-programming-switch__prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
@@ -1040,7 +1041,7 @@ scenes:
         anchor: pair-programming-switch__practice-0
         point:
           block: key
-        text: This unit starts with a count of 6. Run the G script and check the count and the spacing of 60, then explain together what work is left.
+        text: This unit starts with a count of 6. Please run the G script and check the count and the spacing of 60, then explain to each other what work is left.
         figure:
           asset: result_switch_practice_0
           alt: '"line up stars 6 60", outlined in red, and the stage after running it. Six stars are lined up, stars shown is 6, and last spacing is 60.'
@@ -1050,20 +1051,20 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-switch__practice-1
-        text: To hand over the current changes, just swap. To keep what we have so far, commit and swap. To try another idea, commit and move to an existing branch. This time, we'll swap just by saying so.
+        text: To hand over the current changes, just swap. To keep what we have so far, commit and swap. To try another idea, commit and move to an existing branch. This time, we swap by just saying so!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-switch__practice-2
-        text: When you really record it, check what is being recorded and who the author is. If switching branches fails, check that the roles haven't changed, and whether the commit has already been made.
+        text: When you really record it, please check what is being recorded and who the author is. If switching branches fails, please check that the roles have not changed, and whether the commit has already been made.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-switch__practice-3
         point: editor.pair
-        text: After swapping, we'll both check the new driver's name and the current branch. We'll carry on once the new driver can explain the code with a count of 6 and what comes next.
+        text: After swapping, we both check the new driver's name and the current branch. Once the new driver can explain the code with a count of 6 and what comes next, we carry on!
         figure:
           asset: blocks_switch_g_6
           alt: The "when g key pressed" script. Inside the if block, "line up stars 6 60" is outlined in red. The count is 6 and the spacing is 60.
@@ -1097,34 +1098,34 @@ scenes:
           - pura
         anchor: pair-programming-switch__question
         text: |-
-          When you swap roles, what do you hand over first?
+          When you swap roles, which do you hand over first?
           A: The change, what you checked, and the next step
           B: Just "I think it's done"
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-switch__explanation
-        text: A. If you briefly share where the work stands, whoever takes over can carry on toward the same goal.
+        text: The answer is A. If you briefly share where the work stands, whoever takes over can carry on toward the same goal.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-switch__caution-0
-        text: If the swap fails, a commit that succeeded before it doesn't necessarily disappear. Don't record the same thing again without checking the result.
+        text: If the swap fails, a commit that succeeded before it does not necessarily disappear. To be safe, please do not record the same thing again without checking the result.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-switch__caution-1
-        text: Moving to another browser tab counts as a break. When we're back at the screen and both ready, we press "Resume".
+        text: Moving to another browser tab counts as a break. When we're back, we press "Resume" once we're both ready. And once my mouth isn't full of snacks.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-switch__caution-2
-        text: Changing the representative or the selected account is separate from swapping roles. It doesn't rewrite the author of past commits.
+        text: Changing the representative or the selected account is separate from swapping roles. It does not rewrite the author of past commits, either. The ID of a commit is calculated from its contents, and... oh, another time.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1132,10 +1133,10 @@ scenes:
           - moko
         anchor: pair-programming-switch__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
+          I'll run it and check for myself.
           Swap at a break in the work.
-          Put the change and the result into words.
-          Agree on what to look into next.
+          Say what we changed and how it went.
+          Agree on what to look into next, too!
         waitFor: advance
     - goto: pair-programming-disagree__motivation
   pair-programming-disagree__motivation:
@@ -1164,19 +1165,19 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-disagree__want
-        text: The sixth star sticks out on the right, and we disagree about whether to reduce the spacing or move the starting position. Rock-paper-scissors is tempting, but let's try it and decide.
+        text: "The sixth star sticks out on the right, and we disagree: reduce the spacing, or move the starting position? Rock-paper-scissors would be quicker, but... shall we try it and decide?"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-disagree__clarify
-        text: So instead of going by taste, you want to change one thing at a time and compare where both ends are?
+        text: Yes, let us try it. So instead of going by taste, you want to change one thing at a time and compare where both ends are?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-disagree__answer
-        text: Yes. We want to keep six stars, and choose the idea that shows them all.
+        text: Yeah. Keep six stars. I want us to choose the idea that shows them all.
         waitFor: advance
     - goto: pair-programming-disagree__feature
   pair-programming-disagree__feature:
@@ -1205,20 +1206,20 @@ scenes:
         styles:
           - pura
         anchor: pair-programming-disagree__capability
-        text: You can try several ideas one at a time, compare them under the same conditions, and choose.
+        text: Certainly. Let us learn to try several ideas one at a time, compare them under the same conditions of observation, and choose.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-disagree__feature-0
-        text: The stars look cramped. Let's shift everything a bit to the left. I'm all for left!
+        text: The stars look cramped. Let's shift everything a bit to the left. I'm on team left!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-disagree__feature-1
         text:
-          - "I'd make the spacing a little smaller. To see whether six fit either way, let's first share "
+          - "My idea is to make the spacing a little smaller. To see whether six fit either way, let us first share "
           - span:
               text: what each of us expects
               style: keyword
@@ -1232,19 +1233,19 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-disagree__feature-2
-        text: If we move the starting position left, the last star moves left too. I wonder if the first one will stick out on the left.
+        text: If we move the starting position left, the last star moves left too. But won't the first one stick out on the left then? I wonder.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-disagree__feature-3
-        text: If we reduce the spacing, the first star stays where it is, and the last one moves in. Let's see that the stars don't overlap.
+        text: That is a good point. If we reduce the spacing, the first star stays where it is, and the last one moves in. To be safe, let us also see that the stars do not overlap.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-disagree__feature-4
-        text: If we fix both at once, we both get our way!
+        text: One at a time is a pain. Let's fix both at once! We both get our way, and nobody argues!
         waitFor: advance
     - Pura.say:
         styles:
@@ -1253,31 +1254,31 @@ scenes:
         point:
           block: call
           input: gap
-        text: Then we won't know which one did it. First change only the spacing from 60 to 50, and try G. Then put it back, and try only the starting position.
+        text: That is peaceful, but then we will not know which one did it. First, please change only the spacing from 60 to 50, and try G. Then put it back, and try only the starting position.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-disagree__feature-6
-        text: "What we compare: do six stars appear, do they overlap, and do they fit on the screen?"
+        text: "Then we look at three things: do six stars appear, do they overlap, and do they fit on the screen?"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-disagree__feature-7
-        text: For an idea that takes longer to try, you could use a separate working branch. Record your changes before switching, and check where to come back to.
+        text: Yes. For an idea that takes longer to try, you could use a separate working branch. A Git branch is really just a small marker, and... excuse me. Please record your changes before switching, and check where to come back to.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-disagree__feature-8
-        text: Being able to see what happened on the same screen helps more than winning the argument.
+        text: Looking at the same screen and saying "see, this is what happened" is way easier than winning an argument.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-disagree__how
-        text: I want to try "Disagree? Try it out" for myself. What do I use, and what should I check?
+        text: I want to try "Disagree? Try it out", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: pair-programming-disagree__practice
   pair-programming-disagree__practice:
@@ -1308,7 +1309,7 @@ scenes:
         anchor: pair-programming-disagree__prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
@@ -1316,7 +1317,7 @@ scenes:
         anchor: pair-programming-disagree__practice-0
         point:
           block: key
-        text: Run G with count 6 and spacing 60, and check together which star gets cut off.
+        text: Please run G with count 6 and spacing 60. Let us check together which star gets cut off.
         figure:
           asset: result_disagree_practice_0
           alt: The result of "line up stars 6 60". Six stars are lined up from left of center to the right, and the last star sticks out of the stage.
@@ -1329,7 +1330,7 @@ scenes:
         point:
           block: call
           input: gap
-        text: I'll change only the spacing from 60 to 50 and run it. I'll keep the count and the starting position, and write down whether we can see both ends.
+        text: I change only the spacing from 60 to 50, and run it! I haven't touched the count or the starting position. I'll write down whether we can see both ends.
         figure:
           asset: result_disagree_practice_1
           alt: The second value in the call is now 50, outlined in red. The six stars are closer together, all the way to the right edge.
@@ -1341,7 +1342,7 @@ scenes:
         anchor: pair-programming-disagree__practice-2
         point:
           block: def
-        text: Set the spacing back to 60, then change the starting position in the definition, x=-40, to another value and try it. Don't change two places at once.
+        text: "Now please set the spacing back to 60, then change the starting position in the definition, x=-40, to another value and try it. This is important, so once more: do not change two places at once."
         figure:
           asset: result_disagree_practice_2
           alt: '"go to x: -150 y: 0" in the definition is outlined in red. With the spacing still 60, all six stars are inside the stage.'
@@ -1351,7 +1352,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-disagree__practice-3
-        text: We'll put the results of the two ideas side by side, and choose the one that meets our conditions. We'll undo the one we didn't pick, and check with the same G at the end.
+        text: We put the two results side by side, and choose the one that meets our conditions. We undo the one we didn't pick, and check with the same G at the end.
         waitFor: advance
     - goto: pair-programming-disagree__more
   pair-programming-disagree__more:
@@ -1381,28 +1382,28 @@ scenes:
           - pura
         anchor: pair-programming-disagree__question
         text: |-
-          How do you compare the ideas for the start position and the spacing?
+          How would you compare the ideas for the start position and the spacing?
           A: Change both at once and call it done
           B: Change one at a time, under the same conditions
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-disagree__explanation
-        text: B. If you change one value, use the same key and check the same things, you can both read the results.
+        text: The answer is B. If you change one value, use the same key and check the same things, you can both read the results.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-disagree__caution-0
-        text: In a real Git project, you can start from the same point and prepare a branch for each idea to compare them. The swap screen can only move you to an existing branch. For this practice, just putting the number back is enough.
+        text: In a real Git project, you can start from the same point and prepare a branch for each idea to compare them. Please note that the swap screen can only move you to an existing branch. For this practice, just putting the number back is enough.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-disagree__caution-1
-        text: We'll compare changing only the spacing with changing only the starting position, using the same G. Keeping six stars, which one lets us see them all?
+        text: Only the spacing changed, or only the starting position changed. We compare them with the same G. Still six stars, so which one shows them all?
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1410,9 +1411,9 @@ scenes:
           - moko
         anchor: pair-programming-disagree__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Say what you think will happen.
-          Change one thing at a time and compare.
+          I'll run it and check for myself.
+          Say what you think will happen first.
+          Change one thing at a time. Don't add salt and sugar together!
           Choose the next step from what you saw.
         waitFor: advance
     - goto: pair-programming-handoff__motivation
@@ -1442,19 +1443,19 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-handoff__want
-        text: If we end a pair session with just "it's done", the next person will be stuck. A diary that only says "done" is no use to me the next day either.
+        text: If we end a pair session with just "it's done" and go home, the next person gets stuck. My diary once said only "done", and even I couldn't work it out the next day.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-handoff__clarify
-        text: So you want to pass on what you changed, what you checked and who took part, separately?
+        text: The person you were yesterday can feel like a stranger. So you want to pass on what you changed, what you checked and who took part, separately?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-handoff__answer
-        text: Yes. I also don't want to forget to check who pushes, and how to end the connection.
+        text: Yeah. And checking who pushes, and how to end the connection. I'll probably forget.
         waitFor: advance
     - goto: pair-programming-handoff__feature
   pair-programming-handoff__feature:
@@ -1483,7 +1484,7 @@ scenes:
         styles:
           - pura
         anchor: pair-programming-handoff__capability
-        text: You can sort out the result, who took part and what is still unchecked, and share the history as far as needed.
+        text: Then let us learn to sort out the result, who took part and what is still unchecked, and share the history as far as needed.
         waitFor: advance
     - Moko.say:
         styles:
@@ -1496,7 +1497,7 @@ scenes:
           - pura
         anchor: pair-programming-handoff__feature-1
         text:
-          - "Let's write it so that "
+          - "You were. But let us write it so that "
           - span:
               text: the next reader can reproduce it
               style: keyword
@@ -1510,37 +1511,37 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-handoff__feature-2
-        text: There was something else I wanted to talk about. Sound is for next time. I'll note that separately.
+        text: Oh, there was something else I wanted to talk about! The sparkly sound. But that's for next time. I'll note it separately.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-handoff__feature-3
-        text: In the check screen for the joint commit, look at the stretch of work, the two roles, the representative, and the names and message that will actually be recorded.
+        text: In the check screen for the joint commit, please look at the stretch of work, the two roles, the representative, and the names and message that will actually be recorded.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-handoff__feature-4
-        text: Can we do this with screen sharing? The text is so small here that I can't make out the count.
+        text: Can we do this with screen sharing? The text is so small here that I can't make out the count. It's like grains of rice.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-handoff__feature-5
-        text: You can talk things over with screen sharing. The editor's pair feature is made for sharing one PC, so you can't control your partner's screen through it.
+        text: You can talk things over with screen sharing. However, the editor's pair feature is made for sharing one PC, so you cannot control your partner's screen through it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-handoff__feature-6
-        text: When we swap, I'll check that my partner has opened the same version. We won't fix two copies separately at the same time.
+        text: Then when we swap, I'll check that my partner has opened the same version. No fixing two copies separately at the same time.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-handoff__feature-7
-        text: The timeline keeps the swaps and each person's time. Before handing over the JSON, check the names and emails. If you push, check the representative and the destination too.
+        text: Yes. The timeline keeps the swaps and each person's time. Before handing over the JSON, please check the names and emails. If you push, please check the representative and the destination too.
         waitFor: advance
     - Moko.say:
         styles:
@@ -1552,7 +1553,7 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-handoff__how
-        text: I want to try "Check and record at the end" for myself. What do I use, and what should I check?
+        text: I want to try "Check and record at the end", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: pair-programming-handoff__practice
   pair-programming-handoff__practice:
@@ -1583,7 +1584,7 @@ scenes:
         anchor: pair-programming-handoff__prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
@@ -1592,7 +1593,7 @@ scenes:
         point:
           block: call
           input: count
-        text: Check that the count of "line up stars" is 6 and run it. Write down the result and anything you haven't checked. Read the diff, and choose how much to record this time.
+        text: Please check that the count of "line up stars" is 6, and run it. Write down the result and anything you have not checked. Then please read the diff, and choose how much to record this time.
         figure:
           asset: result_handoff_practice_0
           alt: '"line up stars 6 60", outlined in red, and the stage after running it. Six stars are lined up, stars shown is 6.'
@@ -1602,19 +1603,19 @@ scenes:
         styles:
           - moko
         anchor: pair-programming-handoff__practice-1
-        text: I'll look back at the stretch of work and the roles in the timeline. If we leave another change for later, the next commit should also include the stretch it belongs to.
+        text: I'll look in the timeline for which stretch of work it was, and who had which role. If we leave another change for later, the next commit should also include the stretch it belongs to.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-handoff__practice-2
-        text: In a real record, the representative becomes the author and committer. Check that the message lists both roles and the co-authors. Whoever pushes needs permission to do so, too.
+        text: In a real record, the representative becomes the author and committer. Please check that the message lists both roles and the co-authors. Please note that whoever pushes needs permission to do so, too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-handoff__practice-3
-        text: We won't push today. We'll note the result and what to try next. When a real pair session is over, we end it, and on a shared computer we also check each person's connection.
+        text: No push today. I note the result and what to try next. When a real pair session is over, we end it properly. On a shared computer, we also check each person's connection.
         waitFor: advance
     - goto: pair-programming-handoff__more
   pair-programming-handoff__more:
@@ -1647,31 +1648,31 @@ scenes:
           Which finishing note makes it easier to reproduce later?
           A: Ran the G block once, and six stars appeared
           B: I feel like it's mostly fixed
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-handoff__explanation
-        text: A. If you record what you did and what happened, whoever takes over can check it too. Write any work that's left separately.
+        text: The answer is A. If you record what you did and what happened, whoever takes over can check it too. Please write any work that is left separately.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-handoff__caution-0
-        text: The JSON of the work history includes names and emails. It has no credentials in it, but that doesn't mean it's fine to share with anyone.
+        text: Please remember this, because it is important. The JSON of the work history includes names and emails. It has no credentials in it, but that does not mean it is fine to share with anyone.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pair-programming-handoff__caution-1
-        text: Records are kept for each workspace. When we look back at our time, we leave out breaks, and don't count the same stretch twice.
+        text: Oh, records are kept for each workspace. When we look back at our time, we leave out breaks. And no counting the same stretch twice.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pair-programming-handoff__caution-2
-        text: Disconnecting doesn't delete the project, the history or past commits. Signing out in the editor, ending the proxy connection and revoking access on GitHub are separate things to check.
+        text: Disconnecting does not delete the project, the history or past commits. Signing out in the editor, ending the proxy connection and revoking access on GitHub are separate things, so please check each one.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1679,10 +1680,10 @@ scenes:
           - moko
         anchor: pair-programming-handoff__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Try it out together at the end.
-          Record what you did and what happened.
-          Agree on where it's saved and who's next.
+          I'll run it and check for myself.
+          Run it once more together at the end.
+          Write what we did and what happened. Not just "done".
+          Agree on where it's saved and who's next!
         waitFor: advance
 bubbleStyles:
   pura:

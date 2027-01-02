@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I changed a number without a word, and my partner lost track of what I'd fixed. No more silent ninja fixes when we work as a pair.
+        text: I changed a number without a word, and my partner had no idea what I'd fixed. I thought it was cool, like a ninja.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want the driver to announce the change, and the navigator to know where to look?
+        text: The ninja can rest for a while. So you want the driver to announce the change, and the navigator to know where to look?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to start by saying out loud which 5 becomes 6.
+        text: Yeah. I'll start by saying out loud which 5 becomes 6.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,23 +110,24 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: If the person driving says where and what they'll change first, their partner can look at the same block and check. During a pair session, the driver's name appears in the menu bar.
+        text: That is a good way to start. If the person driving says where and what they will change first, their partner can look at the same block and check. By the way, during a pair session the driver's name appears in the menu bar.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: This is Moko, your driver. To get more stars, um, I'm changing the spacing from 60 to 600!
+        text: This is Moko, your driver. To get more stars, um, I'm changing the spacing from 60 to 600! Extra large!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
+          - "Thank you for saying it out loud. "
           - span:
               text: Count or spacing
               style: keyword
-          - ": which one do you think gives you six? Let's look at "
+          - ": which one do you think gives you six? Let us look at "
           - span:
               text: the definition of the block we're calling
               style: keyword
@@ -140,7 +141,7 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: In "line up stars", the first is the count and the second is the spacing. Saying it out loud made it clear what to change.
+        text: In "line up stars", the first is the count and the second is the spacing. Oh, it's the first one I need to change! I noticed because I said it out loud.
         figure:
           asset: blocks_talk_edit_define
           alt: The "when g key pressed" script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars count spacing", with its hat outlined in red. The first input is the count and the second is the spacing.
@@ -151,13 +152,13 @@ scenes:
           - pura
         anchor: feature-3
         point: editor.pair
-        text: Once a pair session starts, the menu bar shows 👥 and the name of the current driver. Say the reason for each step out loud too, along with the name on the screen.
+        text: That is the power of speaking. Once a pair session starts, the menu bar shows 👥 and the name of the current driver. Along with the name on the screen, please say the reason for each step out loud too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: So the count becomes 6, and the spacing stays 60. Pura, please check.
+        text: Let me say that again. The count becomes 6, and the spacing stays 60. Pura, keep an eye on me.
         waitFor: advance
     - Pura.say:
         styles:
@@ -165,31 +166,31 @@ scenes:
         anchor: feature-5
         point:
           block: key
-        text: After the change, click the yellow G block once. Count the stars as they appear, and see that it stops at six and that they disappear in the same way.
+        text: Yes, I am watching. After the change, please click the yellow G block once. Let us count the stars as they appear, and see that it stops at six and that they disappear in the same way.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: If I fix everything in silence and then present it, I might forget why I changed something, and my partner can't tell me.
+        text: But isn't it a pain to say every little thing? I could fix it all in silence and present it at the end! ...Oh. If I forget why I changed something, nobody can tell me.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: Sometimes it's quicker to look together after each change. For now, change just one number in a block.
+        text: That is right. Sometimes it is quicker to look together after each change. For now, let us change just one number in a block.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: I'll open the lesson sprite. The player is the driver, and Pura on the screen is the navigator!
+        text: I'll open the lesson sprite. The player is the driver, and Pura on the screen is the navigator. I'm the cheering section!
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Say it out loud as you fix it" for myself. What do I use, and what should I check?
+        text: I want to try "Say it out loud as you fix it", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -226,13 +227,13 @@ scenes:
         anchor: prepare
         point:
           block: key
-        text: You can do the practice on your own, without signing in. To watch the stars, press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" in the code area. "Show chat" brings you back here.
+        text: You can do this practice alone, and without signing in. To see the stars move, please press "Stage" at the upper right of the conversation, and click the yellow "when g key pressed" hat in the code. By the way, "Show chat" brings you back to read on.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: 'The navigator explains the target and the purpose: "Change the count in the call from 5 to 6, and leave the spacing at 60."'
+        text: 'First, navigator, please explain the target and the purpose: "Change the count in the call from 5 to 6, and leave the spacing at 60."'
         waitFor: advance
     - Moko.say:
         styles:
@@ -241,7 +242,7 @@ scenes:
         point:
           block: call
           input: count
-        text: The driver selects the lesson sprite, points at the first number in the G call, and then changes it.
+        text: The driver selects the lesson sprite, points at the first number in the G call and says "Here!", and then changes it!
         figure:
           asset: blocks_talk_edit_call
           alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. Only the first number, 5, changes. 60 stays as it is.
@@ -253,7 +254,7 @@ scenes:
         anchor: practice-2
         point:
           block: def
-        text: The navigator reads how the changed slot matches the definition. Then run G once and check that stars shown is 6.
+        text: Navigator, please read how the changed slot matches the definition. Then run G once, and check together that stars shown is 6.
         figure:
           asset: result_talk_edit_practice_2
           alt: The first value in the call, 6, is outlined in red. Six stars are lined up on the stage, stars shown is 6 and last spacing is 60.
@@ -263,7 +264,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: If the result is different, I'll first say what value we got. I won't grab the controls. We'll read the starting state and the changed place again together.
+        text: If the result is different, I'll first say what value we got. No grabbing the mouse. We read the starting state and the changed place again together.
         waitFor: advance
     - broadcastMessageAndWait: check lesson action
     - goto: more
@@ -300,29 +301,29 @@ scenes:
           - pura
         anchor: question
         text: |-
-          You want to increase the count. What do you say?
+          You want to increase the count. Which is the better way to say it?
           A: Say nothing, and change both values
           B: Count to 6, spacing stays the same
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. If you say what you'll change and what you'll keep, your partner can check what you do.
+        text: The answer is B. If you say what you will change and what you will keep, your partner can check what you do.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
         point: editor.pair
-        text: If the name at the top is cut short, hover over the button to see both roles. If you see the pause mark, resume before you go on.
+        text: If the name at the top is cut short, please hover over the button to see both roles. The 👥 is a single character, number U+1F465, and... oh. If you see the pause mark, please resume before you go on.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: This unit starts with 5 again. The code we fixed in the last unit isn't necessarily carried over.
+        text: Huh, it starts with 5 again. The code we fixed in the last unit isn't always carried over. I'll look at it first.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -330,10 +331,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Say briefly what you mean to do.
-          Ask about anything you don't understand.
-          After one change, try it out together.
+          I'll run it and check for myself.
+          Say briefly what I mean to do.
+          Don't get it? Ask right away.
+          After one change, run it together. No more ninja!
         waitFor: advance
 bubbleStyles:
   pura:

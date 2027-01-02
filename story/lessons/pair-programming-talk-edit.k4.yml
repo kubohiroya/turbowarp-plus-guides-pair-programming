@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "黙って数値を変えたら、相手が何を直したか分からなくなった。忍者みたいに黙って直すのは、ペアではやめておこう。"
+        text: "黙って数値を変えたら、どこを直したのって相手が困っちゃった。忍者みたいでかっこいいと思ったのに。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: ドライバーが変更を宣言し、ナビゲーターが見る場所を共有したいのかな？
+        text: "忍者はしばらくお休みですね。ドライバーが変更を宣言し、ナビゲーターが見る場所を共有したい、ということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: そう。「どの5を6にするか」から声に出して確認したい。
+        text: "うん。「どの5を6にするか」から、ちゃんと声に出す。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,21 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できるよ。ペア作業中はメニューバーにドライバーの名前が出るんだ。
+        text: "よい始め方です。操作する人が場所と変更を先に言うと、相手は同じブロックを見て確認できます。ちなみに、ペア作業中はメニューバーにドライバーの名前が出ますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: ドライバーのモコです。星を増やすために、えーと、間隔を60から600にします！
+        text: "ドライバーのモコです。星を増やすために、えーと、間隔を60から600にします！ 大盛り！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
+          - "声に出してくれて助かりました。"
           - span: {text: "個数と間隔", style: keyword}
-          - "、どっちを変えると六つ出ると思う？ "
+          - "、どちらを変えると六つ出ると思いますか？ "
           - span: {text: "呼び出しブロックの定義", style: keyword}
-          - "を見てみよう。"
+          - "を見てみましょう。"
         figure:
           asset: figure_pair_programming_talk_edit
           alt: "声に出しながら直すの説明図"
@@ -81,7 +82,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: 「星を並べる」の最初は個数。二つ目は間隔。口に出したら、何を変えるかはっきりしたよ。
+        text: "「星を並べる」の最初が個数で、二つ目が間隔。あっ、変えるの、最初のほうだ！ 口に出したら気がついた。"
         figure:
           asset: blocks_talk_edit_define
           alt: "上は「gキーが押されたとき」の台本で「星を並べる 5 60」が赤い枠、下は「星を並べる 個数 間隔」の定義で帽子が赤い枠です。最初の入力が個数、二つ目が間隔です。"
@@ -91,38 +92,38 @@ scenes:
         styles: [pura]
         anchor: feature-3
         point: editor.pair
-        text: ペア作業を始めると、メニューバーに 👥 と、いま操作しているドライバーの名前が出る。操作の理由は、名前の表示と一緒に声でも伝えよう。
+        text: "声の力ですね。ペア作業を始めると、メニューバーに 👥 と、いま操作しているドライバーの名前が出ます。名前の表示と一緒に、操作の理由も声で伝えてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: では個数を6に、間隔は60のまま。プラ、確認してね。
+        text: "じゃあ言い直し。個数を6に、間隔は60のまま。プラ、見ててね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
         point: {block: key}
-        text: 変えたら黄色いGのブロックを一度クリックしよう。星が出るたびに数えて、6個で止まるか、消える動きは同じか見よう。
+        text: "はい、見ています。変えたら、黄色いGのブロックを一度クリックしてください。星が出るたびに数えて、6個で止まるか、消える動きは同じかを見ましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 無言で全部直してから発表すると、なぜ変えたか忘れても相手は教えてくれないね。
+        text: "でも、いちいち言うのめんどくさくない？ 無言で全部直して最後に発表！ ……あ、なんで変えたか忘れても、誰も教えてくれないのか。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: 一つ変えたときに一緒に見る方が早いこともある。今はブロックの数値を一つだけ変えてみよう。
+        text: "そうなんです。一つ変えたときに一緒に見る方が、早いこともありますよ。今は、ブロックの数値を一つだけ変えてみましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: 講座用スプライトを開くよ。遊ぶ人はドライバー役、画面のプラはナビゲーター役！
+        text: "講座用スプライトを開くよ。遊ぶ人がドライバー役で、画面のプラがナビゲーター役。ぼくは応援！"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「声に出しながら直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「声に出しながら直す」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -136,18 +137,18 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: {block: key}
-        text: 練習は一人でも認証なしでできるよ。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしよう。「会話に戻る」で続きを読めるよ。
+        text: "練習はお一人でも、認証なしでもできます。星の動きを見るときは、会話の右上の「ステージ」を押して、コード画面の黄色い「g キーが押されたとき」をクリックしてください。ちなみに「会話に戻る」を押すと、続きを読めますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: ナビゲーターが「呼び出しの個数5を6へ、間隔60はそのまま」と対象と目的を説明しよう。
+        text: "まずナビゲーターが、対象と目的を説明してください。「呼び出しの個数5を6へ、間隔60はそのまま」です。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: call, input: count}
-        text: ドライバーが講座用スプライトを選び、Gの呼び出しの最初の数値を指してから変更するね。
+        text: "ドライバーは講座用スプライトを選んで、Gの呼び出しの最初の数値を「ここ！」って指してから、変更！"
         figure:
           asset: blocks_talk_edit_call
           alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。変えるのは最初の5で、60はそのままです。"
@@ -157,7 +158,7 @@ scenes:
         styles: [pura]
         anchor: practice-2
         point: {block: def}
-        text: ナビゲーターは変更した入力欄と定義の対応を読み、Gを一回実行して表示した数6を確認しよう。
+        text: "ナビゲーターは、変更した入力欄と定義の対応を読んでください。そのあとGを一回実行して、表示した数6を確認しましょう。"
         figure:
           asset: result_talk_edit_practice_2
           alt: "呼び出しの一つ目の値6が赤い枠で囲まれている。ステージに星が六つ並び、表示した数は6、最後の間隔は60。"
@@ -166,7 +167,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 結果が違ったら、どの値になったかを先に伝えるね。相手の操作を奪わず、初期状態と変更した場所を一緒に読み直す。
+        text: "結果が違ったら、「いくつになった」って先に言うね。横からマウスを取っちゃダメ。最初の状態と、変えた場所を、一緒に読み直す。"
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
     - goto: more
@@ -181,36 +182,36 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          個数を増やしたいとき、何を伝える？
+          個数を増やしたいとき、伝え方はどちらがよいでしょうか？
           A：何も言わず、二つの値を変える
           B：個数を6、間隔はそのまま
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。何を変えるかと、何を保つかを声に出すと、相手が操作を確かめられる。
+        text: "答えはBです。何を変えるかと、何を保つかを声に出すと、相手が操作を確かめられます。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
         point: editor.pair
-        text: 上の名前が省略されていたら、ボタンにポインターを合わせて二人の役割を見よう。休憩の印が出ていたら、再開してから続きを話そう。
+        text: "上の名前が省略されていたら、ボタンにポインターを合わせて二人の役割を見てください。👥は一つの文字で、番号はU+1F465……おっと。休憩の印が出ていたら、再開してから続きを話しましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: この単元も初期値5から始まる。前の単元で直したコードが自動的に引き継がれるとは限らない。
+        text: "あれ、また初期値5からだ。前の単元で直したコード、いつも引き継がれるわけじゃないんだね。最初に見とこう。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          操作の意図を短く話す
-          わからないところは質問する
-          一つ変更したら一緒に試運転する
+          ぼくも動かして確かめるね。
+          何をするつもりか、短く言う
+          分かんないとこは、すぐ聞く
+          一つ変えたら、一緒に動かす。忍者は卒業！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
